@@ -1,0 +1,5 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 41928.29it/s]
+result | split=dev n=18 chunks=w200 expansion=True
+strategy                    Hit@5                   MRR               nDCG@10        EvidenceCov@10  med ms
+auto             0.72 [0.50,0.89]      0.32 [0.24,0.40]      0.39 [0.29,0.48]      0.74 [0.57,0.89]     8.2
+saved experiments/results/b_retrieval_dev_w200_rec1.json

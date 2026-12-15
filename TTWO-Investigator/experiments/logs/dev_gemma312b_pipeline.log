@@ -1,0 +1,27 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 49947.13it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 27694.22it/s]
+1/19 Q002 answered               0 steps  20.6s | "Take-Two's GAAP net revenue in Q2 FY2027 was $1.50 billion [3][6]. This was a decrease com"
+2/19 Q003 answered               0 steps  16.6s | 'Take-Two reported a GAAP net loss of $54 million for its fiscal second quarter 2027 [1][2]'
+3/19 Q005 answered_after_retry   0 steps  32.6s | 'Take-Two projects Net Bookings to range from $3.35 to $3.5 billion for Q3 fiscal 2027 [1]['
+4/19 Q017 answered               0 steps  14.4s | "Take-Two Interactive's principal executive offices are located at 110 West 44th Street, Ne"
+5/19 Q021 answered               0 steps   9.6s | 'Rockstar Games, Inc. is incorporated in Delaware [1][2][3].'
+6/19 Q023 answered               0 steps  15.4s | 'The label 2K publishes Borderlands 4 [1][2][3]. It was planned for PS5, Xbox Series X|S, a'
+7/19 Q026 answered               0 steps  22.2s | 'The planned release date for Grand Theft Auto VI has changed multiple times [1][2][3]. Ini'
+8/19 Q030 answered               0 steps  13.8s | "Take-Two's Net Bookings in Q4 fiscal 2025 were $1.58 billion [1][4]. Total Net Bookings gr"
+9/19 Q033 answered_after_retry   0 steps  30.7s | "NBA 2K27 fell short of Take-Two's sales expectations [1]. This was partly because the laun"
+10/19 Q040 answered_after_retry   0 steps  36.1s | "GTA 6's first-day sales outperformed GTA V's by nearly five times [1]. GTA V achieved sale"
+11/19 Q041 abstained              0 steps  30.6s | 'I cannot answer this reliably from the documents.'
+12/19 Q046 answered               0 steps  11.6s | 'Recurrent consumer spending fell 9% in Q2 FY2027 [1][4]. However, passage states recurrent'
+13/19 Q049 abstained              0 steps  28.7s | 'I cannot answer this reliably from the documents.'
+14/19 Q050 abstained              0 steps  32.9s | 'I cannot answer this reliably from the documents.'
+15/19 Q054 answered               0 steps  12.5s | "Take-Two's Total Net Bookings grew 17% in the fourth quarter of fiscal 2025, reaching $1.5"
+16/19 Q061 abstained              0 steps  24.2s | 'I cannot answer this reliably from the documents.'
+17/19 Q064 answered               0 steps  13.8s | 'NBA 2K27 has sold over 4 million units so far [1][4]. Zelnick stated that NBA 2K27 achieve'
+18/19 Q067 abstained              0 steps  25.5s | 'I cannot answer this reliably from the documents.'
+19/19 Q069 abstained              0 steps  29.9s | 'I cannot answer this reliably from the documents.'
+pipeline (live)                      {'number_recall_all': 0.525, 'all_numbers_right': 0.353, 'term_recall_all': 0.436, 'false_abstention_rate': 0.278, 'correct_declines': '1/1', 'median_seconds': 22.2, 'answerable_shown': '13/18', 'shown_all_numbers': 6, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.743}
+pipeline: TriGate balanced           {'number_recall_all': 0.525, 'all_numbers_right': 0.353, 'term_recall_all': 0.436, 'false_abstention_rate': 0.278, 'correct_declines': '1/1', 'median_seconds': 22.2, 'answerable_shown': '13/18', 'shown_all_numbers': 6, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.743}
+pipeline: draft, no gate             {'number_recall_all': 0.844, 'all_numbers_right': 0.6, 'term_recall_all': 0.595, 'false_abstention_rate': 0, 'correct_declines': '0/1', 'median_seconds': 7.49, 'answerable_shown': '18/18', 'shown_all_numbers': 9, 'shown_no_numbers': 0, 'mean_number_recall_among_shown': 0.844}
+pipeline: old verifier + short fix   {'number_recall_all': 0.627, 'all_numbers_right': 0.412, 'term_recall_all': 0.529, 'false_abstention_rate': 0.222, 'correct_declines': '1/1', 'median_seconds': 16.21, 'answerable_shown': '14/18', 'shown_all_numbers': 7, 'shown_no_numbers': 0, 'mean_number_recall_among_shown': 0.821}
+agent: warm start, no PoolRank       {'number_recall_all': 0.678, 'all_numbers_right': 0.467, 'term_recall_all': 0.472, 'false_abstention_rate': 0.167, 'correct_declines': '1/1', 'median_seconds': 22.5, 'answerable_shown': '15/18', 'shown_all_numbers': 7, 'shown_no_numbers': 0, 'mean_number_recall_among_shown': 0.847}
+agent actions: {'stage1': 19, 'stage2': 9} | status: {'answered': 10, 'answered_after_retry': 3, 'abstained': 6} | mean tool steps: 0.0

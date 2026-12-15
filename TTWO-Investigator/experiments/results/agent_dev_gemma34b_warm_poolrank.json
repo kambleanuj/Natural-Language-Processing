@@ -1,0 +1,1419 @@
+{
+ "warm_start": true,
+ "poolrank": true,
+ "system": "agent",
+ "label": "dev",
+ "llm": "gemma3:4b",
+ "summary": {
+  "agent": {
+   "n": 19,
+   "n_answerable": 18,
+   "n_not_answerable": 1,
+   "number_recall": 0.717,
+   "term_recall": 0.446,
+   "number_recall_all": 0.422,
+   "term_recall_all": 0.273,
+   "all_numbers_right": 0.294,
+   "supported_share": null,
+   "verifier_pass_rate_answered": 0,
+   "false_abstention_rate": 0.389,
+   "correct_declines": "1/1",
+   "median_seconds": 10.3,
+   "p90_seconds": 12.8,
+   "answerable_shown": "11/18",
+   "shown_all_numbers": 5,
+   "shown_no_numbers": 1,
+   "mean_number_recall_among_shown": 0.717
+  },
+  "pipeline: TriGate balanced": {
+   "n": 19,
+   "n_answerable": 18,
+   "n_not_answerable": 1,
+   "number_recall": 0.667,
+   "term_recall": 0.471,
+   "number_recall_all": 0.431,
+   "term_recall_all": 0.314,
+   "all_numbers_right": 0.294,
+   "supported_share": null,
+   "verifier_pass_rate_answered": 0,
+   "false_abstention_rate": 0.333,
+   "correct_declines": "1/1",
+   "median_seconds": 5.18,
+   "p90_seconds": 10.7,
+   "answerable_shown": "12/18",
+   "shown_all_numbers": 5,
+   "shown_no_numbers": 1,
+   "mean_number_recall_among_shown": 0.667
+  },
+  "pipeline: draft, no gate": {
+   "n": 19,
+   "n_answerable": 18,
+   "n_not_answerable": 1,
+   "number_recall": 0.683,
+   "term_recall": 0.434,
+   "number_recall_all": 0.683,
+   "term_recall_all": 0.434,
+   "all_numbers_right": 0.467,
+   "supported_share": null,
+   "verifier_pass_rate_answered": 0,
+   "false_abstention_rate": 0,
+   "correct_declines": "0/1",
+   "median_seconds": 2.11,
+   "p90_seconds": 2.6,
+   "answerable_shown": "18/18",
+   "shown_all_numbers": 7,
+   "shown_no_numbers": 1,
+   "mean_number_recall_among_shown": 0.683
+  },
+  "pipeline: old verifier + short fix": {
+   "n": 19,
+   "n_answerable": 18,
+   "n_not_answerable": 1,
+   "number_recall": 0.628,
+   "term_recall": 0.388,
+   "number_recall_all": 0.51,
+   "term_recall_all": 0.32,
+   "all_numbers_right": 0.312,
+   "supported_share": null,
+   "verifier_pass_rate_answered": 0,
+   "false_abstention_rate": 0.167,
+   "correct_declines": "0/1",
+   "median_seconds": 4.01,
+   "p90_seconds": 9.03,
+   "answerable_shown": "15/18",
+   "shown_all_numbers": 5,
+   "shown_no_numbers": 1,
+   "mean_number_recall_among_shown": 0.628
+  },
+  "agent: warm start, no PoolRank": {
+   "n": 19,
+   "n_answerable": 18,
+   "n_not_answerable": 1,
+   "number_recall": 0.646,
+   "term_recall": 0.445,
+   "number_recall_all": 0.344,
+   "term_recall_all": 0.272,
+   "all_numbers_right": 0.2,
+   "supported_share": null,
+   "verifier_pass_rate_answered": 0,
+   "false_abstention_rate": 0.389,
+   "correct_declines": "1/1",
+   "median_seconds": 9.4,
+   "p90_seconds": 18.8,
+   "answerable_shown": "11/18",
+   "shown_all_numbers": 3,
+   "shown_no_numbers": 1,
+   "mean_number_recall_among_shown": 0.646
+  }
+ },
+ "agent_actions": {
+  "warm_start": 19,
+  "answer": 10,
+  "read": 3,
+  "decline": 1,
+  "search": 2
+ },
+ "agent_status": {
+  "answered": 8,
+  "answered_after_retry": 3,
+  "abstained": 8
+ },
+ "agent_mean_tool_steps": 0.26,
+ "rows": {
+  "agent": [
+   {
+    "id": "Q002",
+    "declined": false,
+    "seconds": 4.7,
+    "number_recall": 1.0,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s GAAP net revenue in Q2 FY2027 was $1.5 billion, down 15.4% year-over-year [2][5]. This compares to $1.77 billion a year earlier [3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q003",
+    "declined": false,
+    "seconds": 3.2,
+    "number_recall": 0.25,
+    "term_recall": 0.25,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$54 million [1][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q005",
+    "declined": false,
+    "seconds": 10.3,
+    "number_recall": 1.0,
+    "term_recall": 0.167,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$3.35 billion to $3.5 billion [1][2][4].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q017",
+    "declined": false,
+    "seconds": 3.6,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "110 West 44th Street, New York, New York 10036 [1][2][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q021",
+    "declined": false,
+    "seconds": 3.1,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Delaware [4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q023",
+    "declined": false,
+    "seconds": 12.5,
+    "number_recall": 0.667,
+    "term_recall": 0.75,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "2K publishes Borderlands 4 and it was planned for release on PS5, Xbox Series X|S, PC, and Switch 2 [1][2][3].",
+    "status": "answered_after_retry",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q026",
+    "declined": false,
+    "seconds": 4.5,
+    "number_recall": 1.0,
+    "term_recall": 0.167,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The planned release date of GTA VI was initially set for May 26, 2026, then changed to March 26, 2026, subsequently moved to May 26, 2026, and finally to November 19, 2026 [1][3][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q030",
+    "declined": false,
+    "seconds": 4.0,
+    "number_recall": 0.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s Net Bookings in Q4 fiscal 2025 were $1.582 billion, up 13% year-over-year [1][4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q033",
+    "declined": true,
+    "seconds": 15.6,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q040",
+    "declined": true,
+    "seconds": 11.7,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q041",
+    "declined": true,
+    "seconds": 12.8,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start",
+     "decline"
+    ]
+   },
+   {
+    "id": "Q046",
+    "declined": false,
+    "seconds": 3.3,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "9%, 9%, 9% [2][3][4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q049",
+    "declined": true,
+    "seconds": 15.7,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q050",
+    "declined": true,
+    "seconds": 10.8,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q054",
+    "declined": false,
+    "seconds": 3.8,
+    "number_recall": 0.75,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Total Net Bookings* grew 17% to $1.58 billion, as compared to $1.35 billion during last year\u2019s fiscal fourth quarter [5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q061",
+    "declined": true,
+    "seconds": 10.7,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q064",
+    "declined": false,
+    "seconds": 11.6,
+    "number_recall": 1.0,
+    "term_recall": 0.143,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "4 million [1][2][3].",
+    "status": "answered_after_retry",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q067",
+    "declined": true,
+    "seconds": 9.9,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q069",
+    "declined": true,
+    "seconds": 12.2,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "answer"
+    ]
+   }
+  ],
+  "pipeline: TriGate balanced": [
+   {
+    "id": "Q002",
+    "declined": false,
+    "seconds": 4.7,
+    "number_recall": 1.0,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s GAAP net revenue in Q2 FY2027 was $1.5 billion, down 15.4% year-over-year [2][5]. This compares to $1.77 billion a year earlier [3].",
+    "stage": 1,
+    "gate_score": 0.922,
+    "score1": 0.922
+   },
+   {
+    "id": "Q003",
+    "declined": false,
+    "seconds": 3.19,
+    "number_recall": 0.25,
+    "term_recall": 0.25,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$54 million [1][3].",
+    "stage": 1,
+    "gate_score": 0.984,
+    "score1": 0.984
+   },
+   {
+    "id": "Q005",
+    "declined": true,
+    "seconds": 7.43,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.132,
+    "score1": 0.15
+   },
+   {
+    "id": "Q017",
+    "declined": false,
+    "seconds": 3.62,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "110 West 44th Street, New York, New York 10036 [1][2][3].",
+    "stage": 1,
+    "gate_score": 0.609,
+    "score1": 0.609
+   },
+   {
+    "id": "Q021",
+    "declined": false,
+    "seconds": 3.14,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Delaware [4].",
+    "stage": 1,
+    "gate_score": 0.938,
+    "score1": 0.938
+   },
+   {
+    "id": "Q023",
+    "declined": false,
+    "seconds": 8.43,
+    "number_recall": 0.667,
+    "term_recall": 0.75,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "2K publishes Borderlands 4 and it was planned for PS5, Xbox Series X|S, PC and Switch 2 [2][4][7].",
+    "stage": 2,
+    "gate_score": 0.681,
+    "score1": 0.268
+   },
+   {
+    "id": "Q026",
+    "declined": false,
+    "seconds": 4.53,
+    "number_recall": 1.0,
+    "term_recall": 0.167,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The planned release date of GTA VI was initially set for May 26, 2026, then changed to March 26, 2026, subsequently moved to May 26, 2026, and finally to November 19, 2026 [1][3][3].",
+    "stage": 1,
+    "gate_score": 0.894,
+    "score1": 0.894
+   },
+   {
+    "id": "Q030",
+    "declined": false,
+    "seconds": 3.97,
+    "number_recall": 0.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s Net Bookings in Q4 fiscal 2025 were $1.582 billion, up 13% year-over-year [1][4].",
+    "stage": 1,
+    "gate_score": 0.87,
+    "score1": 0.87
+   },
+   {
+    "id": "Q033",
+    "declined": false,
+    "seconds": 13.06,
+    "number_recall": 1.0,
+    "term_recall": 0.636,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The sequential decline in performance was expected, and NBA 2K27 sold 4 million copies, falling short of Take-Two\u2019s sales expectations [1][2][3]. The launch window was unusually busy, with numerous entertainment experiences competing for players\u2019 attention [1][2][3]. Take-Two said NBA 2K27 had the second-highest net bookings launch in the series\u2019 history, but still fell short of its forecast for the period [4][5].",
+    "stage": 2,
+    "gate_score": 0.633,
+    "score1": 0.055
+   },
+   {
+    "id": "Q040",
+    "declined": true,
+    "seconds": 9.46,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.357,
+    "score1": 0.278
+   },
+   {
+    "id": "Q041",
+    "declined": true,
+    "seconds": 13.7,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.283,
+    "score1": 0.026
+   },
+   {
+    "id": "Q046",
+    "declined": false,
+    "seconds": 3.33,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "9%, 9%, 9% [2][3][4].",
+    "stage": 1,
+    "gate_score": 0.835,
+    "score1": 0.835
+   },
+   {
+    "id": "Q049",
+    "declined": false,
+    "seconds": 7.62,
+    "number_recall": 0.167,
+    "term_recall": 0.125,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s stock initially fell but then turned higher [1][7].",
+    "stage": 2,
+    "gate_score": 0.806,
+    "score1": 0.276
+   },
+   {
+    "id": "Q050",
+    "declined": true,
+    "seconds": 4.8,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.0,
+    "score1": 0.331
+   },
+   {
+    "id": "Q054",
+    "declined": false,
+    "seconds": 3.77,
+    "number_recall": 0.75,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Total Net Bookings* grew 17% to $1.58 billion, as compared to $1.35 billion during last year\u2019s fiscal fourth quarter [5].",
+    "stage": 1,
+    "gate_score": 0.987,
+    "score1": 0.987
+   },
+   {
+    "id": "Q061",
+    "declined": true,
+    "seconds": 5.18,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.0,
+    "score1": 0.216
+   },
+   {
+    "id": "Q064",
+    "declined": false,
+    "seconds": 6.23,
+    "number_recall": 1.0,
+    "term_recall": 0.286,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "4 million units [1][3].",
+    "stage": 2,
+    "gate_score": 0.607,
+    "score1": 0.02
+   },
+   {
+    "id": "Q067",
+    "declined": true,
+    "seconds": 6.59,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.491,
+    "score1": 0.084
+   },
+   {
+    "id": "Q069",
+    "declined": true,
+    "seconds": 10.7,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.014,
+    "score1": 0.062
+   }
+  ],
+  "pipeline: draft, no gate": [
+   {
+    "id": "Q002",
+    "declined": false,
+    "seconds": 2.53,
+    "number_recall": 1.0,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s GAAP net revenue in Q2 FY2027 was $1.5 billion, down 15.4% year-over-year [2][5]. This compares to $1.77 billion a year earlier [3]."
+   },
+   {
+    "id": "Q003",
+    "declined": false,
+    "seconds": 1.49,
+    "number_recall": 0.25,
+    "term_recall": 0.25,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$54 million [1][3]"
+   },
+   {
+    "id": "Q005",
+    "declined": false,
+    "seconds": 2.12,
+    "number_recall": 1.0,
+    "term_recall": 0.167,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The Q3 FY2027 guidance is $3.35 billion to $3.5 billion [2], and $3.27 billion to $3.42 billion on a GAAP basis [6]. [2][6]"
+   },
+   {
+    "id": "Q017",
+    "declined": false,
+    "seconds": 1.97,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "110 West 44th Street, New York, New York 10036 [1]"
+   },
+   {
+    "id": "Q021",
+    "declined": false,
+    "seconds": 1.43,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Delaware [4]"
+   },
+   {
+    "id": "Q023",
+    "declined": false,
+    "seconds": 1.95,
+    "number_recall": 0.667,
+    "term_recall": 0.75,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "2K publishes Borderlands 4 and it was planned for PS5, Xbox Series X|S, PC [2], [3], [6]."
+   },
+   {
+    "id": "Q026",
+    "declined": false,
+    "seconds": 2.6,
+    "number_recall": 1.0,
+    "term_recall": 0.167,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The planned release date of GTA VI was initially set for May 26, 2026 [1], then changed to March 26, 2026 [3], subsequently moved to May 26, 2026 [3], and finally to November 19, 2026 [6][7]."
+   },
+   {
+    "id": "Q030",
+    "declined": false,
+    "seconds": 2.17,
+    "number_recall": 0.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s Net Bookings in Q4 fiscal 2025 were $1.582 billion, up 13% year-over-year [1]. [4]"
+   },
+   {
+    "id": "Q033",
+    "declined": false,
+    "seconds": 3.15,
+    "number_recall": 1.0,
+    "term_recall": 0.545,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The sequential decline in performance was expected [1], NBA 2K27 sold 4 million copies, falling short of Take-Two\u2019s sales expectations and impacting the fiscal year 2027 ended September 30 [1][3], and it delivered the second-highest Net Bookings performance in series history but fell short of internal projections [3][4]. The launch window was unusually crowded [5], competing with other entertainment experiences [5]."
+   },
+   {
+    "id": "Q040",
+    "declined": false,
+    "seconds": 2.34,
+    "number_recall": 0.25,
+    "term_recall": 0.444,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA VI\u2019s first-day sales are worth 2.2 times the copies and nearly three times the revenue of GTA V\u2019s first 24 hours [3]. [4]"
+   },
+   {
+    "id": "Q041",
+    "declined": false,
+    "seconds": 5.32,
+    "number_recall": 0.667,
+    "term_recall": 0.667,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Based on the evidence passages, GTA V\u2019s sell-in grew significantly between November 2025 and November 2026. Passage 6 states that \u201cTake-Two Interactive have revealed that Grand Theft Auto V has now surpassed 220 million copies as expected. It hit 215m in May and had not progressed to 220m in August despite Grand Theft Auto V normally selling around 5 million copies every month for the past decade or so.\u201d Furthermore, passage 7 states that \u201cAnalyst firms like Sensor Tower fill in the gap with estimates, and the group prognosticates that GTA 6 has made over $1 billion already via pre-sales on PlayStation and Xbox. Sony did Sensor Tower estimates Grand Theft Auto VI pre-orders have reached $1 billion and 10.31 million units net of returns, with PlayStation accounting for 75% of sales.\u201d [6][7]"
+   },
+   {
+    "id": "Q046",
+    "declined": false,
+    "seconds": 1.48,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "9% [2], 9% [3], 9% [4]"
+   },
+   {
+    "id": "Q049",
+    "declined": false,
+    "seconds": 2.18,
+    "number_recall": 0.167,
+    "term_recall": 0.375,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive\u2019s stock was up nearly 4% at 215.09 in after-hours trading [6], and it closed at 207.40 during the regular session [6]. [6]"
+   },
+   {
+    "id": "Q050",
+    "declined": false,
+    "seconds": 1.74,
+    "number_recall": null,
+    "term_recall": 0.182,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Yes, GTA 6 achieved record retail sales of $3.79 billion within the first 24 hours of its release [1]."
+   },
+   {
+    "id": "Q054",
+    "declined": false,
+    "seconds": 2.11,
+    "number_recall": 0.75,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Total Net Bookings* grew 17% to $1.58 billion, as compared to $1.35 billion during last year\u2019s fiscal fourth quarter. [5]"
+   },
+   {
+    "id": "Q061",
+    "declined": false,
+    "seconds": 1.91,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "According to Take-Two, the reported take for GTA 6 exceeds the cost, with a reported development cost of $1 billion or more [1][2]."
+   },
+   {
+    "id": "Q064",
+    "declined": false,
+    "seconds": 1.57,
+    "number_recall": 1.0,
+    "term_recall": 0.286,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "According to [1] and [6], NBA 2K27 has sold over 4 million units so far."
+   },
+   {
+    "id": "Q067",
+    "declined": false,
+    "seconds": 1.56,
+    "number_recall": 1.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "81% of total Net Bookings came from recurrent consumer spending [2]."
+   },
+   {
+    "id": "Q069",
+    "declined": false,
+    "seconds": 2.14,
+    "number_recall": null,
+    "term_recall": 0.111,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The risks Take-Two pointed to before GTA VI\u2019s launch in the Q2 FY2027 call include an unusually crowded launch window [6] and a 9% decline in recurring consumer spending [2]. [5]"
+   }
+  ],
+  "pipeline: old verifier + short fix": [
+   {
+    "id": "Q002",
+    "declined": false,
+    "seconds": 8.85,
+    "number_recall": 0.5,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s GAAP net revenue for Q2 FY2027 was $1.497 billion [3]. This compares to $1.77 billion a year earlier [1]."
+   },
+   {
+    "id": "Q003",
+    "declined": false,
+    "seconds": 3.19,
+    "number_recall": 0.25,
+    "term_recall": 0.25,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$54 million [1][3]"
+   },
+   {
+    "id": "Q005",
+    "declined": false,
+    "seconds": 4.01,
+    "number_recall": 1.0,
+    "term_recall": 0.167,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The Q3 FY2027 guidance is $3.35 billion to $3.5 billion [2], and $3.27 billion to $3.42 billion on a GAAP basis [6]. [2][6]"
+   },
+   {
+    "id": "Q017",
+    "declined": false,
+    "seconds": 3.62,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "110 West 44th Street, New York, New York 10036 [1]"
+   },
+   {
+    "id": "Q021",
+    "declined": true,
+    "seconds": 4.91,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q023",
+    "declined": false,
+    "seconds": 4.09,
+    "number_recall": 0.667,
+    "term_recall": 0.75,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "2K publishes Borderlands 4 and it was planned for PS5, Xbox Series X|S, PC [2], [3], [6]."
+   },
+   {
+    "id": "Q026",
+    "declined": true,
+    "seconds": 9.03,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q030",
+    "declined": false,
+    "seconds": 3.97,
+    "number_recall": 0.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s Net Bookings in Q4 fiscal 2025 were $1.582 billion, up 13% year-over-year [1]. [4]"
+   },
+   {
+    "id": "Q033",
+    "declined": false,
+    "seconds": 5.59,
+    "number_recall": 1.0,
+    "term_recall": 0.545,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The sequential decline in performance was expected [1], NBA 2K27 sold 4 million copies, falling short of Take-Two\u2019s sales expectations and impacting the fiscal year 2027 ended September 30 [1][3], and it delivered the second-highest Net Bookings performance in series history but fell short of internal projections [3][4]. The launch window was unusually crowded [5], competing with other entertainment experiences [5]."
+   },
+   {
+    "id": "Q040",
+    "declined": true,
+    "seconds": 9.46,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q041",
+    "declined": false,
+    "seconds": 13.7,
+    "number_recall": 0.333,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Between November 2025 and November 2026, Grand Theft Auto V\u2019s sell-in increased by 5+ million copies [1][3]. Additionally, Red Dead Redemption 2 sold an extra 2 million copies in the last 3 months [1]."
+   },
+   {
+    "id": "Q046",
+    "declined": false,
+    "seconds": 3.33,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "9% [2], 9% [3], 9% [4]"
+   },
+   {
+    "id": "Q049",
+    "declined": false,
+    "seconds": 4.07,
+    "number_recall": 0.167,
+    "term_recall": 0.375,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive\u2019s stock was up nearly 4% at 215.09 in after-hours trading [6], and it closed at 207.40 during the regular session [6]. [6]"
+   },
+   {
+    "id": "Q050",
+    "declined": false,
+    "seconds": 3.21,
+    "number_recall": null,
+    "term_recall": 0.182,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Yes, GTA 6 achieved record retail sales of $3.79 billion within the first 24 hours of its release [1]."
+   },
+   {
+    "id": "Q054",
+    "declined": false,
+    "seconds": 3.77,
+    "number_recall": 0.75,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Total Net Bookings* grew 17% to $1.58 billion, as compared to $1.35 billion during last year\u2019s fiscal fourth quarter. [5]"
+   },
+   {
+    "id": "Q061",
+    "declined": false,
+    "seconds": 3.59,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "According to Take-Two, the reported take for GTA 6 exceeds the cost, with a reported development cost of $1 billion or more [1][2]."
+   },
+   {
+    "id": "Q064",
+    "declined": false,
+    "seconds": 2.98,
+    "number_recall": 1.0,
+    "term_recall": 0.286,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "According to [1] and [6], NBA 2K27 has sold over 4 million units so far."
+   },
+   {
+    "id": "Q067",
+    "declined": false,
+    "seconds": 3.12,
+    "number_recall": 1.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "81% of total Net Bookings came from recurrent consumer spending [2]."
+   },
+   {
+    "id": "Q069",
+    "declined": false,
+    "seconds": 4.14,
+    "number_recall": null,
+    "term_recall": 0.111,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The risks Take-Two pointed to before GTA VI\u2019s launch in the Q2 FY2027 call include an unusually crowded launch window [6] and a 9% decline in recurring consumer spending [2]. [5]"
+   }
+  ],
+  "agent: warm start, no PoolRank": [
+   {
+    "id": "Q002",
+    "declined": false,
+    "seconds": 7.2,
+    "number_recall": 1.0,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s GAAP net revenue in Q2 FY2027 was $1.5 billion, down 15.4% year-over-year [2][5]. This compares to $1.77 billion a year earlier [3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q003",
+    "declined": false,
+    "seconds": 3.2,
+    "number_recall": 0.25,
+    "term_recall": 0.25,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$54 million [1][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q005",
+    "declined": true,
+    "seconds": 10.5,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q017",
+    "declined": false,
+    "seconds": 3.6,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "110 West 44th Street, New York, New York 10036 [1][2][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q021",
+    "declined": false,
+    "seconds": 3.1,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Delaware [4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q023",
+    "declined": false,
+    "seconds": 11.5,
+    "number_recall": 0.667,
+    "term_recall": 0.75,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "2K publishes Borderlands 4 and it was planned for release on PS5, Xbox Series X|S, PC, and Switch 2 [1][3][4].",
+    "status": "answered_after_retry",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q026",
+    "declined": false,
+    "seconds": 4.5,
+    "number_recall": 1.0,
+    "term_recall": 0.167,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The planned release date of GTA VI was initially set for May 26, 2026, then changed to March 26, 2026, subsequently moved to May 26, 2026, and finally to November 19, 2026 [1][3][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q030",
+    "declined": false,
+    "seconds": 4.0,
+    "number_recall": 0.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s Net Bookings in Q4 fiscal 2025 were $1.582 billion, up 13% year-over-year [1][4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q033",
+    "declined": true,
+    "seconds": 18.9,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 4,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "answer",
+     "answer",
+     "answer",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q040",
+    "declined": true,
+    "seconds": 21.9,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 4,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "calculate",
+     "calculate",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q041",
+    "declined": true,
+    "seconds": 18.8,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 2,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "calculate",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q046",
+    "declined": false,
+    "seconds": 3.4,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "9%, 9%, 9% [2][3][4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q049",
+    "declined": true,
+    "seconds": 15.0,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 4,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "answer",
+     "answer",
+     "answer",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q050",
+    "declined": false,
+    "seconds": 9.4,
+    "number_recall": null,
+    "term_recall": 0.182,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Yes, GTA 6 achieved record retail sales of $3.79 billion within the first 24 hours of its release [1].",
+    "status": "answered_after_retry",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q054",
+    "declined": false,
+    "seconds": 3.8,
+    "number_recall": 0.75,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Total Net Bookings* grew 17% to $1.58 billion, as compared to $1.35 billion during last year\u2019s fiscal fourth quarter [5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q061",
+    "declined": true,
+    "seconds": 11.1,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 2,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q064",
+    "declined": true,
+    "seconds": 11.5,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 2,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q067",
+    "declined": true,
+    "seconds": 8.1,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 1,
+    "actions": [
+     "warm_start",
+     "search",
+     "decline"
+    ]
+   },
+   {
+    "id": "Q069",
+    "declined": false,
+    "seconds": 14.3,
+    "number_recall": null,
+    "term_recall": 0.111,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The following passages contain relevant information [2][4][6]. Take-Two pointed to an unusually crowded launch window and expected post-launch content to lift engagement and bookings later in the year [6]. Additionally, NBA 2K27 sold 4 million copies, falling short of Take-Two\u2019s sales expectations [4].",
+    "status": "answered_after_retry",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "answer"
+    ]
+   }
+  ]
+ }
+}

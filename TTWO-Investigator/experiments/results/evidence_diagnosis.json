@@ -1,0 +1,122 @@
+{
+ "gemma34b": {
+  "label": "bank (automatic labels), NOT the evaluation questions",
+  "answerable_rows": 91,
+  "gold_in_stage1_prompt": 36,
+  "gold_in_fixed_prompt": 46,
+  "gold_in_agent_prompt": 31,
+  "gold_in_any_prompt": 48,
+  "fixed_correct_when_gold_in_its_prompt": "21/46",
+  "fixed_correct_when_gold_not_in_its_prompt": "1/45",
+  "agent_correct_when_gold_in_its_prompt": "15/31",
+  "neither_cases": {
+   "neither: WRITER miss (gold passage was in a prompt)": 20,
+   "neither: SEARCH miss (no prompt had a gold passage)": 42,
+   "neither: no gold chunk in corpus": 1
+  },
+  "gold_rank_within_k_any_retriever": {
+   "6": 48,
+   "12": 68,
+   "20": 74,
+   "40": 79
+  },
+  "gold_rank_within_k_by_retriever": {
+   "auto": {
+    "6": 33,
+    "12": 48,
+    "20": 59,
+    "40": 72
+   },
+   "hybrid": {
+    "6": 34,
+    "12": 51,
+    "20": 57,
+    "40": 63
+   },
+   "bm25": {
+    "6": 41,
+    "12": 54,
+    "20": 58,
+    "40": 65
+   },
+   "dense": {
+    "6": 14,
+    "12": 23,
+    "20": 33,
+    "40": 56
+   }
+  },
+  "by_stratum": {
+   "fact": {
+    "n": 1,
+    "gold_in_any_prompt": 0
+   },
+   "qa": {
+    "n": 6,
+    "gold_in_any_prompt": 4
+   },
+   "xbrl": {
+    "n": 84,
+    "gold_in_any_prompt": 44
+   }
+  }
+ },
+ "gemma312b": {
+  "label": "bank (automatic labels), NOT the evaluation questions",
+  "answerable_rows": 82,
+  "gold_in_stage1_prompt": 20,
+  "gold_in_fixed_prompt": 36,
+  "gold_in_agent_prompt": 19,
+  "gold_in_any_prompt": 40,
+  "fixed_correct_when_gold_in_its_prompt": "24/36",
+  "fixed_correct_when_gold_not_in_its_prompt": "0/46",
+  "agent_correct_when_gold_in_its_prompt": "12/19",
+  "neither_cases": {
+   "neither: WRITER miss (gold passage was in a prompt)": 11,
+   "neither: SEARCH miss (no prompt had a gold passage)": 42,
+   "neither: no gold chunk in corpus": 1
+  },
+  "gold_rank_within_k_any_retriever": {
+   "6": 43,
+   "12": 58,
+   "20": 67,
+   "40": 74
+  },
+  "gold_rank_within_k_by_retriever": {
+   "auto": {
+    "6": 20,
+    "12": 42,
+    "20": 50,
+    "40": 62
+   },
+   "hybrid": {
+    "6": 22,
+    "12": 35,
+    "20": 49,
+    "40": 60
+   },
+   "bm25": {
+    "6": 35,
+    "12": 44,
+    "20": 55,
+    "40": 67
+   },
+   "dense": {
+    "6": 5,
+    "12": 13,
+    "20": 21,
+    "40": 36
+   }
+  },
+  "by_stratum": {
+   "qa": {
+    "n": 8,
+    "gold_in_any_prompt": 5
+   },
+   "xbrl": {
+    "n": 74,
+    "gold_in_any_prompt": 35
+   }
+  }
+ }
+}

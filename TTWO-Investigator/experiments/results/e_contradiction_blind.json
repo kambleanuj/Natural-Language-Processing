@@ -1,0 +1,647 @@
+{
+ "n": 60,
+ "label_counts": {
+  "different_period": 33,
+  "unrelated": 9,
+  "consistent": 14,
+  "different_scope": 1,
+  "different_entity": 1,
+  "terminology": 2
+ },
+ "accuracy_6way": {
+  "mean": 0.1373,
+  "lo": 0.0588,
+  "hi": 0.2353,
+  "n": 51
+ },
+ "contradiction": {
+  "tp": 0,
+  "fp": 6,
+  "fn": 0,
+  "precision": 0.0,
+  "recall": null
+ },
+ "lookalikes_flagged": "3/37",
+ "unrelated_flagged": "0/9",
+ "confusion": {
+  "different_period->different_scope": 18,
+  "unrelated->terminology": 4,
+  "consistent->different_scope": 9,
+  "unrelated->different_period": 2,
+  "different_period->consistent": 1,
+  "unrelated->different_scope": 3,
+  "different_scope->insufficient": 1,
+  "consistent->terminology": 1,
+  "different_period->different_period": 7,
+  "different_entity->terminology": 1,
+  "different_period->terminology": 4,
+  "different_period->contradiction": 3,
+  "terminology->consistent": 1,
+  "consistent->different_period": 1,
+  "consistent->contradiction": 3,
+  "terminology->different_scope": 1
+ },
+ "rows": [
+  {
+   "pair_id": "B001",
+   "stratum": "S3",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: game/game:grand_theft_auto_vi vs series/label:2k"
+   ]
+  },
+  {
+   "pair_id": "B002",
+   "stratum": "S4",
+   "gold": "unrelated",
+   "confidence": "low",
+   "pred": "terminology",
+   "reasons": [
+    "related but different metrics: metric:gaap_net_revenue vs metric:net_bookings"
+   ]
+  },
+  {
+   "pair_id": "B003",
+   "stratum": "S6",
+   "gold": "consistent",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: label/label:rockstar_games vs game/game:grand_theft_auto_vi"
+   ]
+  },
+  {
+   "pair_id": "B004",
+   "stratum": "S5",
+   "gold": "unrelated",
+   "confidence": "high",
+   "pred": "different_period",
+   "reasons": [
+    "different periods: ['Q2'] vs ['FY2027']"
+   ]
+  },
+  {
+   "pair_id": "B005",
+   "stratum": "S4",
+   "gold": "unrelated",
+   "confidence": "high",
+   "pred": "terminology",
+   "reasons": [
+    "related but different metrics: metric:gaap_net_revenue vs metric:revenue_unspecified"
+   ]
+  },
+  {
+   "pair_id": "B006",
+   "stratum": "S1",
+   "gold": "consistent",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different measures: metric:recurrent_consumer_spending vs metric:net_bookings"
+   ]
+  },
+  {
+   "pair_id": "B007",
+   "stratum": "S1",
+   "gold": "different_period",
+   "confidence": "low",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: label/label:2k vs series/game:nba_2k"
+   ]
+  },
+  {
+   "pair_id": "B008",
+   "stratum": "S2",
+   "gold": "consistent",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: game/game:match_factory vs series/game:nba_2k"
+   ]
+  },
+  {
+   "pair_id": "B009",
+   "stratum": "S3",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: company/org:take_two_interactive_software_inc vs game/game:grand_theft_auto_vi"
+   ]
+  },
+  {
+   "pair_id": "B010",
+   "stratum": "S6",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: game/game:grand_theft_auto_vi vs label/label:rockstar_games"
+   ]
+  },
+  {
+   "pair_id": "B011",
+   "stratum": "S2",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different measures: metric:gaap_net_revenue vs metric:recurrent_consumer_spending"
+   ]
+  },
+  {
+   "pair_id": "B012",
+   "stratum": "S5",
+   "gold": "different_period",
+   "confidence": "low",
+   "pred": "consistent",
+   "reasons": [
+    "1 comparable value(s) agree within rounding"
+   ]
+  },
+  {
+   "pair_id": "B013",
+   "stratum": "S5",
+   "gold": "unrelated",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: game/game:color_block_jam vs game/game:grand_theft_auto_vi"
+   ]
+  },
+  {
+   "pair_id": "B014",
+   "stratum": "S5",
+   "gold": "different_scope",
+   "confidence": "low",
+   "pred": "insufficient",
+   "reasons": [
+    "no comparable numbers; NLI contradiction 0.01, entailment 0.00",
+    "nothing comparable extracted"
+   ]
+  },
+  {
+   "pair_id": "B015",
+   "stratum": "S3",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: company/org:take_two_interactive_software_inc vs series/game:grand_theft_auto"
+   ]
+  },
+  {
+   "pair_id": "B016",
+   "stratum": "S6",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: game/game:grand_theft_auto_vi vs label/label:rockstar_games"
+   ]
+  },
+  {
+   "pair_id": "B017",
+   "stratum": "S1",
+   "gold": "consistent",
+   "confidence": "high",
+   "pred": "terminology",
+   "reasons": [
+    "same metric on different bases: bookings vs gaap"
+   ]
+  },
+  {
+   "pair_id": "B018",
+   "stratum": "S3",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: company/org:take_two_interactive_software_inc vs series/game:nba_2k"
+   ]
+  },
+  {
+   "pair_id": "B019",
+   "stratum": "S6",
+   "gold": "consistent",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: game/game:grand_theft_auto_vi vs label/label:rockstar_games"
+   ]
+  },
+  {
+   "pair_id": "B020",
+   "stratum": "S2",
+   "gold": "consistent",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: series/game:nba_2k vs company/org:take_two_interactive_software_inc"
+   ]
+  },
+  {
+   "pair_id": "B021",
+   "stratum": "S3",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_period",
+   "reasons": [
+    "different periods: ['FY2027', 'Q1'] vs ['FY2026', 'Q2']"
+   ]
+  },
+  {
+   "pair_id": "B022",
+   "stratum": "S5",
+   "gold": "different_entity",
+   "confidence": "high",
+   "pred": "terminology",
+   "reasons": [
+    "related but different metrics: metric:revenue_unspecified vs metric:gaap_net_revenue"
+   ]
+  },
+  {
+   "pair_id": "B023",
+   "stratum": "S4",
+   "gold": "different_period",
+   "confidence": "low",
+   "pred": "terminology",
+   "reasons": [
+    "related but different metrics: metric:net_bookings vs metric:gaap_net_revenue"
+   ]
+  },
+  {
+   "pair_id": "B024",
+   "stratum": "S4",
+   "gold": "unrelated",
+   "confidence": "high",
+   "pred": "terminology",
+   "reasons": [
+    "related but different metrics: metric:gaap_net_revenue vs metric:revenue_unspecified"
+   ]
+  },
+  {
+   "pair_id": "B025",
+   "stratum": "S5",
+   "gold": "different_period",
+   "confidence": "low",
+   "pred": "contradiction",
+   "reasons": [
+    "changes differ beyond rounding: +22.90% vs +10.00% (tolerance 0.50)"
+   ]
+  },
+  {
+   "pair_id": "B026",
+   "stratum": "S6",
+   "gold": "unrelated",
+   "confidence": "low",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: label/label:2k vs series/label:2k"
+   ]
+  },
+  {
+   "pair_id": "B027",
+   "stratum": "S5",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_period",
+   "reasons": [
+    "different periods: ['Q2'] vs ['Q3']"
+   ]
+  },
+  {
+   "pair_id": "B028",
+   "stratum": "S1",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: company/org:take_two_interactive_software_inc vs series/game:grand_theft_auto"
+   ]
+  },
+  {
+   "pair_id": "B029",
+   "stratum": "S4",
+   "gold": "different_period",
+   "confidence": "low",
+   "pred": "terminology",
+   "reasons": [
+    "related but different metrics: metric:net_bookings vs metric:gaap_net_revenue"
+   ]
+  },
+  {
+   "pair_id": "B030",
+   "stratum": "S2",
+   "gold": "terminology",
+   "confidence": "low",
+   "pred": "consistent",
+   "reasons": [
+    "1 comparable value(s) agree within rounding"
+   ]
+  },
+  {
+   "pair_id": "B031",
+   "stratum": "S6",
+   "gold": "different_period",
+   "confidence": "low",
+   "pred": "different_period",
+   "reasons": [
+    "different periods: ['FY2027', 'Q1'] vs ['FY2027', 'Q2']"
+   ]
+  },
+  {
+   "pair_id": "B032",
+   "stratum": "S2",
+   "gold": "consistent",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: series/game:nba_2k vs game/game:toon_blast"
+   ]
+  },
+  {
+   "pair_id": "B033",
+   "stratum": "S1",
+   "gold": "consistent",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: company/org:take_two_interactive_software_inc vs series/game:nba_2k"
+   ]
+  },
+  {
+   "pair_id": "B034",
+   "stratum": "S6",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_period",
+   "reasons": [
+    "different periods: ['FY2026', 'Q2'] vs ['FY2026', 'Q4']"
+   ]
+  },
+  {
+   "pair_id": "B035",
+   "stratum": "S6",
+   "gold": "consistent",
+   "confidence": "low",
+   "pred": "different_period",
+   "reasons": [
+    "plan or forecast stated 274 days apart: the later statement (Take-Two Interactive (Investor Relations), 2026-08-07) updates the earlier one"
+   ]
+  },
+  {
+   "pair_id": "B036",
+   "stratum": "S2",
+   "gold": "consistent",
+   "confidence": "high",
+   "pred": "contradiction",
+   "reasons": [
+    "changes differ beyond rounding: +80.00% vs +5.00% (tolerance 0.50)"
+   ]
+  },
+  {
+   "pair_id": "B037",
+   "stratum": "S1",
+   "gold": "unrelated",
+   "confidence": "high",
+   "pred": "terminology",
+   "reasons": [
+    "related but different metrics: metric:revenue_unspecified vs metric:gaap_net_revenue"
+   ]
+  },
+  {
+   "pair_id": "B038",
+   "stratum": "S3",
+   "gold": "different_period",
+   "confidence": "low",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: game/game:wwe_2k25 vs game/game:nba_2k25"
+   ]
+  },
+  {
+   "pair_id": "B039",
+   "stratum": "S1",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_period",
+   "reasons": [
+    "plan or forecast stated 84 days apart: the later statement (Take-Two Interactive (Investor Relations), 2025-08-07) updates the earlier one"
+   ]
+  },
+  {
+   "pair_id": "B040",
+   "stratum": "S1",
+   "gold": "consistent",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: company/org:take_two_interactive_software_inc vs series/game:nba_2k"
+   ]
+  },
+  {
+   "pair_id": "B041",
+   "stratum": "S1",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: series/game:borderlands vs company/org:take_two_interactive_software_inc"
+   ]
+  },
+  {
+   "pair_id": "B042",
+   "stratum": "S3",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: series/game:nba_2k vs company/org:take_two_interactive_software_inc"
+   ]
+  },
+  {
+   "pair_id": "B043",
+   "stratum": "S2",
+   "gold": "consistent",
+   "confidence": "low",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: company/org:take_two_interactive_software_inc vs series/game:grand_theft_auto"
+   ]
+  },
+  {
+   "pair_id": "B044",
+   "stratum": "S1",
+   "gold": "consistent",
+   "confidence": "low",
+   "pred": "contradiction",
+   "reasons": [
+    "changes differ beyond rounding: +8.00% vs +96.88% (tolerance 0.50)"
+   ]
+  },
+  {
+   "pair_id": "B045",
+   "stratum": "S6",
+   "gold": "unrelated",
+   "confidence": "low",
+   "pred": "different_period",
+   "reasons": [
+    "different periods: ['FY2024', 'Q4'] vs ['FY2025', 'Q4']"
+   ]
+  },
+  {
+   "pair_id": "B046",
+   "stratum": "S2",
+   "gold": "different_period",
+   "confidence": "low",
+   "pred": "different_scope",
+   "reasons": [
+    "different measures: metric:recurrent_consumer_spending vs metric:net_bookings"
+   ]
+  },
+  {
+   "pair_id": "B047",
+   "stratum": "S2",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_period",
+   "reasons": [
+    "different periods: ['Q2'] vs ['FY2026']"
+   ]
+  },
+  {
+   "pair_id": "B048",
+   "stratum": "S6",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "terminology",
+   "reasons": [
+    "related but different metrics: metric:net_bookings vs metric:gaap_net_revenue"
+   ]
+  },
+  {
+   "pair_id": "B049",
+   "stratum": "S4",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: game/game:nba_2k27 vs game/game:nba_2k24"
+   ]
+  },
+  {
+   "pair_id": "B050",
+   "stratum": "S4",
+   "gold": "unrelated",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different measures: metric:recurrent_consumer_spending vs metric:revenue_unspecified"
+   ]
+  },
+  {
+   "pair_id": "B051",
+   "stratum": "S4",
+   "gold": "different_period",
+   "confidence": "low",
+   "pred": "terminology",
+   "reasons": [
+    "related but different metrics: metric:net_bookings vs metric:gaap_net_revenue"
+   ]
+  },
+  {
+   "pair_id": "B052",
+   "stratum": "S3",
+   "gold": "different_period",
+   "confidence": "low",
+   "pred": "different_scope",
+   "reasons": [
+    "different measures: metric:net_bookings vs metric:recurrent_consumer_spending"
+   ]
+  },
+  {
+   "pair_id": "B053",
+   "stratum": "S1",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "contradiction",
+   "reasons": [
+    "values differ beyond rounding: 1.34e+09 vs 1.53e+09 USD (tolerance 5e+06)"
+   ]
+  },
+  {
+   "pair_id": "B054",
+   "stratum": "S4",
+   "gold": "terminology",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: company/org:take_two_interactive_software_inc vs game/game:nba_2k25"
+   ]
+  },
+  {
+   "pair_id": "B055",
+   "stratum": "S2",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_period",
+   "reasons": [
+    "plan or forecast stated 89 days apart: the later statement (Take-Two Interactive (Investor Relations), 2026-02-03) updates the earlier one"
+   ]
+  },
+  {
+   "pair_id": "B056",
+   "stratum": "S3",
+   "gold": "consistent",
+   "confidence": "high",
+   "pred": "contradiction",
+   "reasons": [
+    "changes differ beyond rounding: +14.00% vs -100.00% (tolerance 0.50)"
+   ]
+  },
+  {
+   "pair_id": "B057",
+   "stratum": "S5",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "contradiction",
+   "reasons": [
+    "changes differ beyond rounding: -9.00% vs -82.50% (tolerance 0.50)"
+   ]
+  },
+  {
+   "pair_id": "B058",
+   "stratum": "S4",
+   "gold": "different_period",
+   "confidence": "low",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: label/label:zynga vs series/game:nba_2k24"
+   ]
+  },
+  {
+   "pair_id": "B059",
+   "stratum": "S1",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: series/game:nba_2k vs game/game:nba_2k26"
+   ]
+  },
+  {
+   "pair_id": "B060",
+   "stratum": "S3",
+   "gold": "different_period",
+   "confidence": "high",
+   "pred": "different_scope",
+   "reasons": [
+    "different scope: company/org:take_two_interactive_software_inc vs series/game:grand_theft_auto"
+   ]
+  }
+ ]
+}

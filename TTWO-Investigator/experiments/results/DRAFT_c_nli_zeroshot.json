@@ -1,0 +1,171 @@
+{
+ "label": "DRAFT - labels not verified",
+ "model": "cross-encoder/nli-deberta-v3-xsmall@a150876415327c80daeff35ca6f68f5ed8cf5c24",
+ "n": 21,
+ "systems": {
+  "majority_never": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 5,
+   "precision": null,
+   "recall": 0.0,
+   "false_alarms_on_lookalikes": "0/11",
+   "false_alarms_on_consistent": "0/5"
+  },
+  "number_mismatch": {
+   "tp": 5,
+   "fp": 13,
+   "fn": 0,
+   "precision": 0.278,
+   "recall": 1.0,
+   "false_alarms_on_lookalikes": "11/11",
+   "false_alarms_on_consistent": "2/5"
+  },
+  "nli_0.5_with_prefix": {
+   "tp": 4,
+   "fp": 13,
+   "fn": 1,
+   "precision": 0.235,
+   "recall": 0.8,
+   "false_alarms_on_lookalikes": "9/11",
+   "false_alarms_on_consistent": "4/5"
+  },
+  "nli_0.5": {
+   "tp": 3,
+   "fp": 9,
+   "fn": 2,
+   "precision": 0.25,
+   "recall": 0.6,
+   "false_alarms_on_lookalikes": "8/11",
+   "false_alarms_on_consistent": "1/5"
+  }
+ },
+ "per_pair": [
+  {
+   "pair_id": "Q043-1",
+   "label6": "contradiction",
+   "p_contradiction": 0.011,
+   "p_entailment": 0.002
+  },
+  {
+   "pair_id": "Q044-2",
+   "label6": "contradiction",
+   "p_contradiction": 0.994,
+   "p_entailment": 0.002
+  },
+  {
+   "pair_id": "Q045-3",
+   "label6": "consistent",
+   "p_contradiction": 0.778,
+   "p_entailment": 0.007
+  },
+  {
+   "pair_id": "Q045-4",
+   "label6": "contradiction",
+   "p_contradiction": 0.9,
+   "p_entailment": 0.038
+  },
+  {
+   "pair_id": "Q046-5",
+   "label6": "terminology",
+   "p_contradiction": 0.988,
+   "p_entailment": 0.003
+  },
+  {
+   "pair_id": "Q047-6",
+   "label6": "consistent",
+   "p_contradiction": 0.002,
+   "p_entailment": 0.963
+  },
+  {
+   "pair_id": "Q047-7",
+   "label6": "different_scope",
+   "p_contradiction": 0.994,
+   "p_entailment": 0.002
+  },
+  {
+   "pair_id": "Q048-8",
+   "label6": "different_scope",
+   "p_contradiction": 0.934,
+   "p_entailment": 0.001
+  },
+  {
+   "pair_id": "Q049-9",
+   "label6": "different_period",
+   "p_contradiction": 0.992,
+   "p_entailment": 0.003
+  },
+  {
+   "pair_id": "Q050-10",
+   "label6": "terminology",
+   "p_contradiction": 0.0,
+   "p_entailment": 0.993
+  },
+  {
+   "pair_id": "Q051-11",
+   "label6": "different_entity",
+   "p_contradiction": 0.899,
+   "p_entailment": 0.003
+  },
+  {
+   "pair_id": "Q051-12",
+   "label6": "different_entity",
+   "p_contradiction": 0.993,
+   "p_entailment": 0.002
+  },
+  {
+   "pair_id": "Q052-13",
+   "label6": "different_period",
+   "p_contradiction": 0.575,
+   "p_entailment": 0.054
+  },
+  {
+   "pair_id": "Q053-14",
+   "label6": "consistent",
+   "p_contradiction": 0.001,
+   "p_entailment": 0.99
+  },
+  {
+   "pair_id": "Q053-15",
+   "label6": "contradiction",
+   "p_contradiction": 0.107,
+   "p_entailment": 0.694
+  },
+  {
+   "pair_id": "Q054-16",
+   "label6": "terminology",
+   "p_contradiction": 0.204,
+   "p_entailment": 0.203
+  },
+  {
+   "pair_id": "Q054-17",
+   "label6": "contradiction",
+   "p_contradiction": 0.971,
+   "p_entailment": 0.004
+  },
+  {
+   "pair_id": "Q055-18",
+   "label6": "different_scope",
+   "p_contradiction": 0.87,
+   "p_entailment": 0.015
+  },
+  {
+   "pair_id": "Q056-19",
+   "label6": "different_period",
+   "p_contradiction": 0.003,
+   "p_entailment": 0.939
+  },
+  {
+   "pair_id": "Q057-20",
+   "label6": "consistent",
+   "p_contradiction": 0.005,
+   "p_entailment": 0.001
+  },
+  {
+   "pair_id": "Q058-21",
+   "label6": "consistent",
+   "p_contradiction": 0.001,
+   "p_entailment": 0.973
+  }
+ ]
+}

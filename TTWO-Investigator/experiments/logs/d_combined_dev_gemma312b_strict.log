@@ -1,0 +1,40 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 17071.29it/s]
+Q026 temporal      ALL 1.00 | best single 0.50 | mean drop-one 0.75 | depends: True
+Q033 semantic      ALL 1.00 | best single 1.00 | mean drop-one 1.00 | depends: False
+Q040 multi_hop     ALL 0.75 | best single 0.50 | mean drop-one 0.38 | depends: True
+Q041 multi_hop     ALL 0.67 | best single 0.33 | mean drop-one 0.17 | depends: True
+Q046 contradiction ALL 1.00 | best single 0.50 | mean drop-one 0.50 | depends: True
+Q049 contradiction ALL 0.50 | best single 0.33 | mean drop-one 0.33 | depends: True
+Q050 contradiction ALL 0.18 | best single 0.27 | mean drop-one 0.27 | depends: False
+Q054 contradiction ALL 0.75 | best single 0.75 | mean drop-one 0.67 | depends: False
+{
+ "n_questions": 8,
+ "all": {
+  "mean": 0.7311,
+  "lo": 0.5351,
+  "hi": 0.9062,
+  "n": 8
+ },
+ "best_single": {
+  "mean": 0.5236,
+  "lo": 0.3806,
+  "hi": 0.6904,
+  "n": 8
+ },
+ "mean_drop_one": {
+  "mean": 0.5081,
+  "lo": 0.3363,
+  "hi": 0.6956,
+  "n": 8
+ },
+ "all_minus_best_single": {
+  "diff": 0.2075,
+  "lo": 0.0616,
+  "hi": 0.3543,
+  "p_bootstrap": 0.0036,
+  "wins": 5,
+  "losses": 1,
+  "ties": 2
+ },
+ "depends_on_combined": "5/8"
+}

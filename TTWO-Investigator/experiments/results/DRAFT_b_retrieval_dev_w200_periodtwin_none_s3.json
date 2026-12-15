@@ -1,0 +1,1456 @@
+{
+ "label": "DRAFT pipeline check - queries not verified, NOT a result",
+ "run_utc": "2026-12-11T23:30:24+00:00",
+ "snapshot": "snap_2026-12-11b",
+ "code_hash": "f9b0cb99ef75",
+ "split": "dev",
+ "chunk_file": "chunks_w200_o40.jsonl",
+ "k": 10,
+ "query_expansion": true,
+ "dense_model": "periodtwin_none_s3",
+ "n_queries_in_split": 19,
+ "n_evaluated": 18,
+ "n_not_answerable_skipped": 1,
+ "bootstrap": {
+  "B": 10000,
+  "seed": 0
+ },
+ "summary": {
+  "dense": {
+   "overall": {
+    "Hit@1": {
+     "mean": 0.0556,
+     "lo": 0.0,
+     "hi": 0.1667,
+     "n": 18
+    },
+    "Hit@5": {
+     "mean": 0.3333,
+     "lo": 0.1111,
+     "hi": 0.5556,
+     "n": 18
+    },
+    "Recall@10": {
+     "mean": 0.3635,
+     "lo": 0.169,
+     "hi": 0.5714,
+     "n": 18
+    },
+    "MRR": {
+     "mean": 0.184,
+     "lo": 0.0759,
+     "hi": 0.3148,
+     "n": 18
+    },
+    "nDCG@10": {
+     "mean": 0.2128,
+     "lo": 0.0951,
+     "hi": 0.3492,
+     "n": 18
+    },
+    "EvidenceCoverage@10": {
+     "mean": 0.3843,
+     "lo": 0.1898,
+     "hi": 0.5926,
+     "n": 18
+    },
+    "AllEvidence@10": {
+     "mean": 0.2778,
+     "lo": 0.1111,
+     "hi": 0.5,
+     "n": 18
+    }
+   },
+   "by_type": {
+    "contradiction": {
+     "MRR": 0.25,
+     "Hit@5": 0.5,
+     "EvidenceCoverage@10": 0.4167
+    },
+    "exact": {
+     "MRR": 0.0,
+     "Hit@5": 0.0,
+     "EvidenceCoverage@10": 0.0
+    },
+    "multi_hop": {
+     "MRR": 0.5,
+     "Hit@5": 0.5,
+     "EvidenceCoverage@10": 0.5
+    },
+    "numeric": {
+     "MRR": 0.1111,
+     "Hit@5": 0.25,
+     "EvidenceCoverage@10": 0.5
+    },
+    "relationship": {
+     "MRR": 0.25,
+     "Hit@5": 0.5,
+     "EvidenceCoverage@10": 0.5
+    },
+    "semantic": {
+     "MRR": 0.0,
+     "Hit@5": 0.0,
+     "EvidenceCoverage@10": 0.0
+    },
+    "temporal": {
+     "MRR": 0.1833,
+     "Hit@5": 0.5,
+     "EvidenceCoverage@10": 0.625
+    }
+   },
+   "latency_ms": {
+    "median": 4.8,
+    "p95": 6.9
+   }
+  },
+  "auto": {
+   "overall": {
+    "Hit@1": {
+     "mean": 0.1667,
+     "lo": 0.0,
+     "hi": 0.3333,
+     "n": 18
+    },
+    "Hit@5": {
+     "mean": 0.8333,
+     "lo": 0.6667,
+     "hi": 1.0,
+     "n": 18
+    },
+    "Recall@10": {
+     "mean": 0.6079,
+     "lo": 0.4302,
+     "hi": 0.7778,
+     "n": 18
+    },
+    "MRR": {
+     "mean": 0.437,
+     "lo": 0.3,
+     "hi": 0.5833,
+     "n": 18
+    },
+    "nDCG@10": {
+     "mean": 0.4534,
+     "lo": 0.3094,
+     "hi": 0.6037,
+     "n": 18
+    },
+    "EvidenceCoverage@10": {
+     "mean": 0.6806,
+     "lo": 0.5,
+     "hi": 0.8476,
+     "n": 18
+    },
+    "AllEvidence@10": {
+     "mean": 0.5556,
+     "lo": 0.3333,
+     "hi": 0.7778,
+     "n": 18
+    }
+   },
+   "by_type": {
+    "contradiction": {
+     "MRR": 0.375,
+     "Hit@5": 1.0,
+     "EvidenceCoverage@10": 0.75
+    },
+    "exact": {
+     "MRR": 0.75,
+     "Hit@5": 1.0,
+     "EvidenceCoverage@10": 1.0
+    },
+    "multi_hop": {
+     "MRR": 0.25,
+     "Hit@5": 0.5,
+     "EvidenceCoverage@10": 0.25
+    },
+    "numeric": {
+     "MRR": 0.5833,
+     "Hit@5": 0.75,
+     "EvidenceCoverage@10": 0.75
+    },
+    "relationship": {
+     "MRR": 0.5,
+     "Hit@5": 1.0,
+     "EvidenceCoverage@10": 1.0
+    },
+    "semantic": {
+     "MRR": 0.1,
+     "Hit@5": 0.5,
+     "EvidenceCoverage@10": 0.25
+    },
+    "temporal": {
+     "MRR": 0.4167,
+     "Hit@5": 1.0,
+     "EvidenceCoverage@10": 0.625
+    }
+   },
+   "latency_ms": {
+    "median": 7.95,
+    "p95": 9.5
+   }
+  }
+ },
+ "paired_comparisons": {
+  "auto_vs_dense": {
+   "MRR": {
+    "diff": 0.2531,
+    "lo": 0.0796,
+    "hi": 0.4414,
+    "p_bootstrap": 0.0038,
+    "wins": 11,
+    "losses": 2,
+    "ties": 5
+   },
+   "EvidenceCoverage@10": {
+    "diff": 0.2963,
+    "lo": 0.1019,
+    "hi": 0.5,
+    "p_bootstrap": 0.0028,
+    "wins": 8,
+    "losses": 1,
+    "ties": 9
+   }
+  }
+ },
+ "per_query": {
+  "dense": {
+   "Q002": {
+    "MRR": 0.0,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 0.0,
+    "Recall@10": 0.0,
+    "nDCG@10": 0.0,
+    "EvidenceCoverage@10": 0.0,
+    "AllEvidence@10": 0.0
+   },
+   "Q003": {
+    "MRR": 0.3333333333333333,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 1.0,
+    "nDCG@3": 0.5,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 1.0,
+    "nDCG@5": 0.5,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.5,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q005": {
+    "MRR": 0.1111111111111111,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.3010299956639812,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q017": {
+    "MRR": 0.0,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 0.0,
+    "Recall@10": 0.0,
+    "nDCG@10": 0.0,
+    "EvidenceCoverage@10": 0.0,
+    "AllEvidence@10": 0.0
+   },
+   "Q021": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 1.0,
+    "nDCG@3": 0.6309297535714575,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 1.0,
+    "nDCG@5": 0.6309297535714575,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.6309297535714575,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q023": {
+    "MRR": 0.0,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 0.0,
+    "Recall@10": 0.0,
+    "nDCG@10": 0.0,
+    "EvidenceCoverage@10": 0.0,
+    "AllEvidence@10": 0.0
+   },
+   "Q026": {
+    "MRR": 0.16666666666666666,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.14285714285714285,
+    "nDCG@10": 0.09791292534996782,
+    "EvidenceCoverage@10": 0.25,
+    "AllEvidence@10": 0.0
+   },
+   "Q030": {
+    "MRR": 0.2,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.5,
+    "nDCG@5": 0.23719771276929622,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.430624116386567,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q033": {
+    "MRR": 0.0,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 0.0,
+    "Recall@10": 0.0,
+    "nDCG@10": 0.0,
+    "EvidenceCoverage@10": 0.0,
+    "AllEvidence@10": 0.0
+   },
+   "Q040": {
+    "MRR": 1.0,
+    "Hit@1": 1.0,
+    "Recall@1": 0.5,
+    "nDCG@1": 1.0,
+    "EvidenceCoverage@1": 0.5,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 1.0,
+    "nDCG@3": 1.0,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 1.0,
+    "nDCG@5": 1.0,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 1.0,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q041": {
+    "MRR": 0.0,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 0.0,
+    "Recall@10": 0.0,
+    "nDCG@10": 0.0,
+    "EvidenceCoverage@10": 0.0,
+    "AllEvidence@10": 0.0
+   },
+   "Q046": {
+    "MRR": 0.3333333333333333,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.5,
+    "nDCG@3": 0.3065735963827292,
+    "EvidenceCoverage@3": 0.5,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.5,
+    "nDCG@5": 0.3065735963827292,
+    "EvidenceCoverage@5": 0.5,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.5,
+    "nDCG@10": 0.3065735963827292,
+    "EvidenceCoverage@10": 0.5,
+    "AllEvidence@10": 0.0
+   },
+   "Q049": {
+    "MRR": 0.0,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 0.0,
+    "Recall@10": 0.0,
+    "nDCG@10": 0.0,
+    "EvidenceCoverage@10": 0.0,
+    "AllEvidence@10": 0.0
+   },
+   "Q050": {
+    "MRR": 0.16666666666666666,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.5,
+    "nDCG@10": 0.21840743681816419,
+    "EvidenceCoverage@10": 0.5,
+    "AllEvidence@10": 0.0
+   },
+   "Q054": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.2,
+    "nDCG@3": 0.2960819109658652,
+    "EvidenceCoverage@3": 0.3333333333333333,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.4,
+    "nDCG@5": 0.34519134224686937,
+    "EvidenceCoverage@5": 0.6666666666666666,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.4,
+    "nDCG@10": 0.34519134224686937,
+    "EvidenceCoverage@10": 0.6666666666666666,
+    "AllEvidence@10": 0.0
+   },
+   "Q064": {
+    "MRR": 0.0,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 0.0,
+    "Recall@10": 0.0,
+    "nDCG@10": 0.0,
+    "EvidenceCoverage@10": 0.0,
+    "AllEvidence@10": 0.0
+   },
+   "Q067": {
+    "MRR": 0.0,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 0.0,
+    "Recall@10": 0.0,
+    "nDCG@10": 0.0,
+    "EvidenceCoverage@10": 0.0,
+    "AllEvidence@10": 0.0
+   },
+   "Q069": {
+    "MRR": 0.0,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 0.0,
+    "Recall@10": 0.0,
+    "nDCG@10": 0.0,
+    "EvidenceCoverage@10": 0.0,
+    "AllEvidence@10": 0.0
+   }
+  },
+  "auto": {
+   "Q002": {
+    "MRR": 0.0,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 0.0,
+    "Recall@10": 0.0,
+    "nDCG@10": 0.0,
+    "EvidenceCoverage@10": 0.0,
+    "AllEvidence@10": 0.0
+   },
+   "Q003": {
+    "MRR": 0.3333333333333333,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 1.0,
+    "nDCG@3": 0.5,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 1.0,
+    "nDCG@5": 0.5,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.5,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q005": {
+    "MRR": 1.0,
+    "Hit@1": 1.0,
+    "Recall@1": 1.0,
+    "nDCG@1": 1.0,
+    "EvidenceCoverage@1": 1.0,
+    "AllEvidence@1": 1.0,
+    "Hit@3": 1.0,
+    "Recall@3": 1.0,
+    "nDCG@3": 1.0,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 1.0,
+    "nDCG@5": 1.0,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 1.0,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q017": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.5,
+    "nDCG@3": 0.38685280723454163,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.5,
+    "nDCG@5": 0.38685280723454163,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.5,
+    "nDCG@10": 0.38685280723454163,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q021": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 1.0,
+    "nDCG@3": 0.6309297535714575,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 1.0,
+    "nDCG@5": 0.6309297535714575,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.6309297535714575,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q023": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.3333333333333333,
+    "nDCG@3": 0.5307212739772434,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.5,
+    "nDCG@5": 0.5296347172140421,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.6666666666666666,
+    "nDCG@10": 0.580334993363223,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q026": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.14285714285714285,
+    "nDCG@3": 0.2960819109658652,
+    "EvidenceCoverage@3": 0.25,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.14285714285714285,
+    "nDCG@5": 0.21398626473452756,
+    "EvidenceCoverage@5": 0.25,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.14285714285714285,
+    "nDCG@10": 0.17342765698823948,
+    "EvidenceCoverage@10": 0.25,
+    "AllEvidence@10": 0.0
+   },
+   "Q030": {
+    "MRR": 0.3333333333333333,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.5,
+    "nDCG@3": 0.3065735963827292,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 1.0,
+    "nDCG@5": 0.5706417189553201,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.5706417189553201,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q033": {
+    "MRR": 0.2,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.5,
+    "nDCG@5": 0.23719771276929622,
+    "EvidenceCoverage@5": 0.5,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.5,
+    "nDCG@10": 0.23719771276929622,
+    "EvidenceCoverage@10": 0.5,
+    "AllEvidence@10": 0.0
+   },
+   "Q040": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.5,
+    "nDCG@3": 0.38685280723454163,
+    "EvidenceCoverage@3": 0.5,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.5,
+    "nDCG@5": 0.38685280723454163,
+    "EvidenceCoverage@5": 0.5,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.5,
+    "nDCG@10": 0.38685280723454163,
+    "EvidenceCoverage@10": 0.5,
+    "AllEvidence@10": 0.0
+   },
+   "Q041": {
+    "MRR": 0.0,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 0.0,
+    "Recall@10": 0.0,
+    "nDCG@10": 0.0,
+    "EvidenceCoverage@10": 0.0,
+    "AllEvidence@10": 0.0
+   },
+   "Q046": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.5,
+    "nDCG@3": 0.38685280723454163,
+    "EvidenceCoverage@3": 0.5,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.5,
+    "nDCG@5": 0.38685280723454163,
+    "EvidenceCoverage@5": 0.5,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.6052602440527057,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q049": {
+    "MRR": 0.3333333333333333,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.3333333333333333,
+    "nDCG@3": 0.23463936301137822,
+    "EvidenceCoverage@3": 0.5,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.3333333333333333,
+    "nDCG@5": 0.23463936301137822,
+    "EvidenceCoverage@5": 0.5,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.3333333333333333,
+    "nDCG@10": 0.23463936301137822,
+    "EvidenceCoverage@10": 0.5,
+    "AllEvidence@10": 0.0
+   },
+   "Q050": {
+    "MRR": 0.3333333333333333,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.5,
+    "nDCG@3": 0.3065735963827292,
+    "EvidenceCoverage@3": 0.5,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.5,
+    "nDCG@5": 0.3065735963827292,
+    "EvidenceCoverage@5": 0.5,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.5,
+    "nDCG@10": 0.3065735963827292,
+    "EvidenceCoverage@10": 0.5,
+    "AllEvidence@10": 0.0
+   },
+   "Q054": {
+    "MRR": 0.3333333333333333,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.2,
+    "nDCG@3": 0.23463936301137822,
+    "EvidenceCoverage@3": 0.3333333333333333,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.6,
+    "nDCG@5": 0.4468535299918563,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.8,
+    "nDCG@10": 0.5489509251147678,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q064": {
+    "MRR": 1.0,
+    "Hit@1": 1.0,
+    "Recall@1": 1.0,
+    "nDCG@1": 1.0,
+    "EvidenceCoverage@1": 1.0,
+    "AllEvidence@1": 1.0,
+    "Hit@3": 1.0,
+    "Recall@3": 1.0,
+    "nDCG@3": 1.0,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 1.0,
+    "nDCG@5": 1.0,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 1.0,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q067": {
+    "MRR": 1.0,
+    "Hit@1": 1.0,
+    "Recall@1": 1.0,
+    "nDCG@1": 1.0,
+    "EvidenceCoverage@1": 1.0,
+    "AllEvidence@1": 1.0,
+    "Hit@3": 1.0,
+    "Recall@3": 1.0,
+    "nDCG@3": 1.0,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 1.0,
+    "nDCG@5": 1.0,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 1.0,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q069": {
+    "MRR": 0.0,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 0.0,
+    "Recall@10": 0.0,
+    "nDCG@10": 0.0,
+    "EvidenceCoverage@10": 0.0,
+    "AllEvidence@10": 0.0
+   }
+  }
+ },
+ "auto_details": [
+  {
+   "id": "Q002",
+   "type": "numeric",
+   "query": "What was Take-Two's GAAP net revenue in Q2 FY2027, and how did it compare with a year earlier?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 2.0
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "a financial metric is named -> metric facts used",
+    "time constraint ['q2 fy2027'] -> time filter / ordering",
+    "query expanded with: second quarter; fiscal 2027 fiscal year 2027"
+   ],
+   "MRR": 0.0,
+   "EvidenceCoverage@10": 0.0,
+   "top3": [
+    "Take-Two Interactive 2026-11-09 prepared_remarks",
+    "Take-Two Interactive 2026-11-09 prepared_remarks",
+    "KuCoin 2026-11-09 news_article"
+   ]
+  },
+  {
+   "id": "Q003",
+   "type": "numeric",
+   "query": "What GAAP net loss did Take-Two report for its fiscal second quarter 2027?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 2.0
+   },
+   "reasons": [
+    "a financial metric is named -> metric facts used",
+    "time constraint ['second quarter 2027'] -> time filter / ordering",
+    "query expanded with: second quarter; fiscal 2027 fiscal year 2027"
+   ],
+   "MRR": 0.3333333333333333,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "KuCoin 2026-11-09 news_article",
+    "KuCoin 2026-11-09 news_article",
+    "SEC EDGAR (Take-Two  2026-11-09 8-K/EX-99.1"
+   ]
+  },
+  {
+   "id": "Q005",
+   "type": "numeric",
+   "query": "What Net Bookings guidance did Take-Two give for Q3 fiscal 2027?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 2.0
+   },
+   "reasons": [
+    "a financial metric is named -> metric facts used",
+    "time constraint ['q3 fiscal 2027'] -> time filter / ordering",
+    "query expanded with: third quarter; fiscal 2027 fiscal year 2027"
+   ],
+   "MRR": 1.0,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "Take-Two Interactive 2026-11-09 earnings_presentation",
+    "SEC EDGAR (Take-Two  2026-11-09 8-K/EX-99.1",
+    "SEC EDGAR (Take-Two  2026-11-09 8-K/EX-99.1"
+   ]
+  },
+  {
+   "id": "Q017",
+   "type": "exact",
+   "query": "What is the address of Take-Two's principal executive offices?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 1.0
+   },
+   "reasons": [],
+   "MRR": 0.5,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "SEC EDGAR (Take-Two  2024-05-22 10-K",
+    "SEC EDGAR (Take-Two  2024-04-01 8-K",
+    "SEC EDGAR (Take-Two  2024-04-16 8-K"
+   ]
+  },
+  {
+   "id": "Q021",
+   "type": "relationship",
+   "query": "In which jurisdiction is Rockstar Games, Inc. incorporated?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 1.0
+   },
+   "reasons": [],
+   "MRR": 0.5,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "SEC EDGAR (Take-Two  2024-05-22 10-K/EX-21.1",
+    "SEC EDGAR (Take-Two  2026-05-22 10-K/EX-21.1",
+    "SEC EDGAR (Take-Two  2025-05-20 10-K/EX-21.1"
+   ]
+  },
+  {
+   "id": "Q023",
+   "type": "relationship",
+   "query": "Which label publishes Borderlands 4 and on which platforms was it planned?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 2.0
+   },
+   "reasons": [
+    "relationship wording or several entities -> entity/relation retriever weighted up"
+   ],
+   "MRR": 0.5,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "SEC EDGAR (Take-Two  2024-11-06 8-K/EX-99.1",
+    "SEC EDGAR (Take-Two  2025-08-07 8-K/EX-99.1",
+    "SEC EDGAR (Take-Two  2025-05-15 8-K/EX-99.1"
+   ]
+  },
+  {
+   "id": "Q026",
+   "type": "temporal",
+   "query": "How did the planned release date of GTA VI change over time?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 1.5
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "release/delay question about a game -> release_date facts used",
+    "time constraint  timeline -> time filter / ordering"
+   ],
+   "MRR": 0.5,
+   "EvidenceCoverage@10": 0.25,
+   "top3": [
+    "heise online 2025-05-02 news_article",
+    "The Shortcut 2025-05-02 news_article",
+    "The Shortcut 2025-05-02 news_article"
+   ]
+  },
+  {
+   "id": "Q030",
+   "type": "temporal",
+   "query": "What were Take-Two's Net Bookings in Q4 fiscal 2025 and how much did they grow?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 2.0
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "a financial metric is named -> metric facts used",
+    "time constraint ['q4 fiscal 2025'] -> time filter / ordering",
+    "query expanded with: fourth quarter; fiscal 2025 fiscal year 2025"
+   ],
+   "MRR": 0.3333333333333333,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "Take-Two Interactive 2025-05-15 earnings_release",
+    "SEC EDGAR (Take-Two  2025-05-15 8-K/EX-99.1",
+    "SEC EDGAR (Take-Two  2025-05-15 8-K/EX-99.1"
+   ]
+  },
+  {
+   "id": "Q033",
+   "type": "semantic",
+   "query": "Why did NBA 2K27 fall short of Take-Two's expectations?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 2.0
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "relationship wording or several entities -> entity/relation retriever weighted up"
+   ],
+   "MRR": 0.2,
+   "EvidenceCoverage@10": 0.5,
+   "top3": [
+    "Take-Two Interactive 2026-11-09 prepared_remarks",
+    "GamesBeat 2026-11-09 news_article",
+    "Take-Two Interactive 2026-08-07 prepared_remarks"
+   ]
+  },
+  {
+   "id": "Q040",
+   "type": "multi_hop",
+   "query": "How does GTA VI's first-day sales compare with GTA V's first 24 hours?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 2.0
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "relationship wording or several entities -> entity/relation retriever weighted up"
+   ],
+   "MRR": 0.5,
+   "EvidenceCoverage@10": 0.5,
+   "top3": [
+    "Take-Two Interactive 2026-08-07 investor_presentation",
+    "Yahoo Finance 2026-11-12 news_article",
+    "Take-Two Interactive 2025-08-07 investor_presentation"
+   ]
+  },
+  {
+   "id": "Q041",
+   "type": "multi_hop",
+   "query": "How did GTA V's sell-in grow between November 2025 and November 2026?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 1.0
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "time constraint ['november 2025'] -> time filter / ordering"
+   ],
+   "MRR": 0.0,
+   "EvidenceCoverage@10": 0.0,
+   "top3": [
+    "RockstarINTEL 2025-11-06 news_article",
+    "GameSpot 2025-11-06 news_article",
+    "RockstarINTEL 2025-11-06 news_article"
+   ]
+  },
+  {
+   "id": "Q046",
+   "type": "contradiction",
+   "query": "Did recurrent consumer spending fall 5% or 9% in Q2 FY2027?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 2.0
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "a financial metric is named -> metric facts used",
+    "time constraint ['q2 fy2027'] -> time filter / ordering",
+    "query expanded with: second quarter; fiscal 2027 fiscal year 2027"
+   ],
+   "MRR": 0.5,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "Take-Two Interactive 2026-11-09 earnings_presentation",
+    "SEC EDGAR (Take-Two  2026-11-09 8-K/EX-99.1",
+    "Take-Two Interactive 2026-11-09 prepared_remarks"
+   ]
+  },
+  {
+   "id": "Q049",
+   "type": "contradiction",
+   "query": "Did Take-Two's stock fall or rise around the Q2 FY2027 report?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 1.0
+   },
+   "reasons": [
+    "time constraint ['q2 fy2027'] -> time filter / ordering",
+    "query expanded with: second quarter; fiscal 2027 fiscal year 2027"
+   ],
+   "MRR": 0.3333333333333333,
+   "EvidenceCoverage@10": 0.5,
+   "top3": [
+    "Take-Two Interactive 2026-11-09 earnings_presentation",
+    "SEC EDGAR (Take-Two  2026-11-09 8-K/EX-99.1",
+    "Investor's Business  2026-11-09 news_article"
+   ]
+  },
+  {
+   "id": "Q050",
+   "type": "contradiction",
+   "query": "Was GTA VI's $3.79 billion day-one figure revenue?",
+   "weights": {
+    "bm25": 2.0,
+    "dense": 0.75,
+    "lsa": 0.0,
+    "structured": 2.0
+   },
+   "reasons": [
+    "exact terms/codes/amounts in the query -> lexical BM25 weighted up",
+    "a financial metric is named -> metric facts used"
+   ],
+   "MRR": 0.3333333333333333,
+   "EvidenceCoverage@10": 0.5,
+   "top3": [
+    "Arabic Trader 2026-11-21 news_article",
+    "GamingBolt 2026-11-12 news_article",
+    "Esquire India 2026-11-24 news_article"
+   ]
+  },
+  {
+   "id": "Q054",
+   "type": "contradiction",
+   "query": "By what percentage did Take-Two's Net Bookings grow in Q4 fiscal 2025?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 2.0
+   },
+   "reasons": [
+    "a financial metric is named -> metric facts used",
+    "time constraint ['q4 fiscal 2025'] -> time filter / ordering",
+    "query expanded with: fourth quarter; fiscal 2025 fiscal year 2025"
+   ],
+   "MRR": 0.3333333333333333,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "SEC EDGAR (Take-Two  2025-05-15 8-K/EX-99.1",
+    "Take-Two Interactive 2025-05-15 earnings_release",
+    "SEC EDGAR (Take-Two  2025-05-15 8-K/EX-99.1"
+   ]
+  },
+  {
+   "id": "Q064",
+   "type": "exact",
+   "query": "How many units did NBA 2K27 sell in its launch period, according to Zelnick?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 2.5
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "relationship wording or several entities -> entity/relation retriever weighted up",
+    "release/delay question about a game -> release_date facts used"
+   ],
+   "MRR": 1.0,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "Investor's Business  2026-11-09 news_article",
+    "Take-Two Interactive 2026-11-09 prepared_remarks",
+    "GamesBeat 2026-11-09 news_article"
+   ]
+  },
+  {
+   "id": "Q067",
+   "type": "numeric",
+   "query": "What share of Take-Two's Q2 FY2027 Net Bookings came from recurrent consumer spending?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 2.0
+   },
+   "reasons": [
+    "a financial metric is named -> metric facts used",
+    "time constraint ['q2 fy2027'] -> time filter / ordering",
+    "query expanded with: second quarter; fiscal 2027 fiscal year 2027"
+   ],
+   "MRR": 1.0,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "SEC EDGAR (Take-Two  2026-11-09 8-K/EX-99.1",
+    "Take-Two Interactive 2026-11-09 earnings_presentation",
+    "Take-Two Interactive 2026-11-09 earnings_presentation"
+   ]
+  },
+  {
+   "id": "Q069",
+   "type": "semantic",
+   "query": "What risks did Take-Two point to before GTA VI's launch in the Q2 FY2027 call?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 2.5
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "relationship wording or several entities -> entity/relation retriever weighted up",
+    "release/delay question about a game -> release_date facts used",
+    "time constraint ['q2 fy2027'] -> time filter / ordering",
+    "query expanded with: second quarter; fiscal 2027 fiscal year 2027"
+   ],
+   "MRR": 0.0,
+   "EvidenceCoverage@10": 0.0,
+   "top3": [
+    "GamesBeat 2026-11-09 news_article",
+    "KuCoin 2026-11-09 news_article",
+    "Inven Global 2026-11-09 news_article"
+   ]
+  }
+ ]
+}

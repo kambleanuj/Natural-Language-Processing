@@ -1,0 +1,35 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 19587.13it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 28597.21it/s]
+20/418 7.8s each | qa When did Take-Two Interactive complete the Zynga Acquisition -> '[2][5]' {'correct': False, 'how': 'span words 0.00'}
+40/418 7.5s each | xbrl What was Take-Two's accrued software development royalties a -> '(3) Software development costs and licenses $ 2,101.8 [3]' {'correct': False, 'how': 'wrong value'}
+60/418 7.7s each | xbrl What was Take-Two's accounts payable as of March 31, 2024? -> '$195.9 [1, 3]' {'correct': True, 'how': 'unit_missing'}
+80/418 7.4s each | xbrl What was Take-Two's GAAP net revenue in FY2026? -> '$6,550 to $6,600 [1] and $6,380 to $6,480 [2] and $6,100 to $6,200 [3]' {'correct': False, 'how': 'wrong value'}
+100/418 7.6s each | xbrl How much goodwill did Take-Two have on June 30, 2026? -> '$3,545.2 [2]' {'correct': False, 'how': 'wrong value'}
+120/418 7.9s each | qa What Metacritic score did Xbox Series X reviewers give WWE 2 -> '84 [1]' {'correct': True, 'how': 'span words 1.00'}
+140/418 7.8s each | xbrl Can you tell me Take-Two's depreciation and amortization exp -> '$229.4 [1] $198.5 [1] $229.4 [3] $229.4 [1]' {'correct': True, 'how': 'unit_missing'}
+160/418 7.8s each | un_past How much interest expense on debt did Take-Two report for th -> 'INSUFFICIENT EVIDENCE: <what is missing>' None
+180/418 7.7s each | un_removed How much total stockholders' equity did Take-Two have on Dec -> '$5,991.5 [4], $5,667.9 [2], $5,798.5 [6]' {'correct': False, 'how': 'wrong value'}
+200/418 7.6s each | xbrl Can you tell me Take-Two's loss before income taxes for fisc -> 'The loss income before income taxes for fiscal year 2024 was $(3,702.8' {'correct': True, 'how': 'unit_missing'}
+220/418 7.6s each | xbrl How much total current liabilities did Take-Two have on Sept -> '3,306.8 [2], 3,615.8 [2]' {'correct': True, 'how': 'unit_missing'}
+240/418 7.4s each | xbrl Total cost of revenue of Take-Two for Q2 FY2024? -> 'INSUFFICIENT EVIDENCE: <what is missing>' {'correct': False, 'how': 'no value'}
+260/418 7.4s each | un_past Can you tell me Take-Two's recurrent consumer spending for Q -> 'INSUFFICIENT EVIDENCE: <what is missing>' None
+280/418 7.5s each | xbrl How much depreciation and amortization expense did Take-Two  -> 'Based on evidence [1] and [2], depreciation and amortization expense f' {'correct': False, 'how': 'wrong value'}
+300/418 7.4s each | qa What stock symbol is Take-Two Interactive Software publicly  -> 'The Company’s common stock is publicly traded on NASDAQ under the symb' {'correct': True, 'how': 'span words 1.00'}
+320/418 7.4s each | xbrl What was Take-Two's accounts payable as of September 30, 202 -> '$213.5 [1]' {'correct': True, 'how': 'unit_missing'}
+340/418 7.5s each | xbrl Total operating expenses of Take-Two for fiscal first quarte -> 'Total operating expenses for fiscal first quarter 2026 were $923.4 mil' {'correct': True, 'how': 'exact'}
+360/418 7.5s each | un_past Total operating expenses of Take-Two for the fourth quarter  -> 'INSUFFICIENT EVIDENCE: <what is missing>' None
+380/418 7.5s each | un_past Can you tell me Take-Two's general and administrative expens -> 'INSUFFICIENT EVIDENCE: <what is missing>' None
+400/418 7.4s each | xbrl What was Take-Two's income tax provision or benefit in the s -> 'Provision for income taxes was $(33.4) to $(33.4) [2] and $(27) to $(2' {'correct': False, 'how': 'wrong value'}
+COLLECT_DONE
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 14693.02it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 12010.91it/s]
+CLAIMS_DONE 578
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 16291.58it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 14875.77it/s]
+COLLECT_DONE
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 38506.48it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 29011.42it/s]
+20/50 7.1s each | test How did Take-Two's full-time headcount change from March 202 -> 'The full-time headcount increased from 8,894 [3] to 9,639 [3] and then' None
+40/50 8.0s each | test How much had GTA VI pre-orders earned on PlayStation versus  -> 'According to [1] and [5], GTA 6 pre-orders have reached $1 billion via' None
+COLLECT_DONE
+CHAIN4_DONE

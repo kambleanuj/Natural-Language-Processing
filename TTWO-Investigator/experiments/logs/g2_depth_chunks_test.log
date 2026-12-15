@@ -1,0 +1,12 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13449.56it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 25209.66it/s]
+chunks|strategy                            k=1                   k=3                   k=5                  k=10                  k=20
+chunks_w200_o40|bm25      0.26 cov /   136 tok  0.40 cov /   404 tok  0.46 cov /   700 tok  0.55 cov /  1415 tok  0.64 cov /  2797 tok
+chunks_w200_o40|dense     0.10 cov /   161 tok  0.23 cov /   455 tok  0.25 cov /   767 tok  0.34 cov /  1565 tok  0.39 cov /  3181 tok
+chunks_w200_o40|auto      0.15 cov /   154 tok  0.30 cov /   465 tok  0.40 cov /   743 tok  0.47 cov /  1577 tok  0.68 cov /  3133 tok
+chunks_w400_o60|bm25      0.30 cov /   189 tok  0.37 cov /   679 tok  0.41 cov /  1093 tok  0.56 cov /  2182 tok  0.63 cov /  4099 tok
+chunks_w400_o60|dense     0.10 cov /   173 tok  0.26 cov /   623 tok  0.30 cov /  1043 tok  0.39 cov /  2141 tok  0.44 cov /  4764 tok
+chunks_w400_o60|auto      0.21 cov /   288 tok  0.33 cov /   716 tok  0.44 cov /  1129 tok  0.57 cov /  2366 tok  0.71 cov /  4898 tok
+
+equal text budget (auto): w200@10 vs w400@5 -> {'coverage': 0.474, 'hit': 0.644, 'tokens_median': 1577} vs {'coverage': 0.437, 'hit': 0.622, 'tokens_median': 1129}
+                          w200@20 vs w400@10 -> {'coverage': 0.678, 'hit': 0.844, 'tokens_median': 3133} vs {'coverage': 0.567, 'hit': 0.733, 'tokens_median': 2366}

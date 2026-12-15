@@ -1,0 +1,32 @@
+{
+ "50": {
+  "MRR": 0.126,
+  "EvidenceCov@10": 0.237,
+  "explained_variance": 0.301,
+  "fit_s": 0.2
+ },
+ "100": {
+  "MRR": 0.146,
+  "EvidenceCov@10": 0.278,
+  "explained_variance": 0.423,
+  "fit_s": 0.2
+ },
+ "200": {
+  "MRR": 0.211,
+  "EvidenceCov@10": 0.348,
+  "explained_variance": 0.567,
+  "fit_s": 0.4
+ },
+ "400": {
+  "MRR": 0.296,
+  "EvidenceCov@10": 0.4,
+  "explained_variance": 0.719,
+  "fit_s": 0.7
+ },
+ "800": {
+  "MRR": 0.293,
+  "EvidenceCov@10": 0.437,
+  "explained_variance": 0.866,
+  "fit_s": 1.5
+ }
+}

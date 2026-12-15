@@ -1,0 +1,3494 @@
+{
+ "warm_start": false,
+ "poolrank": true,
+ "system": "pipeline",
+ "label": "LATER LOOK at the test set",
+ "llm": "gemma3:12b",
+ "summary": {
+  "pipeline (live)": {
+   "n": 50,
+   "n_answerable": 45,
+   "n_not_answerable": 5,
+   "number_recall": 0.667,
+   "term_recall": 0.535,
+   "number_recall_all": 0.479,
+   "term_recall_all": 0.395,
+   "all_numbers_right": 0.359,
+   "supported_share": null,
+   "verifier_pass_rate_answered": 0,
+   "false_abstention_rate": 0.244,
+   "correct_declines": "5/5",
+   "median_seconds": 17.0,
+   "p90_seconds": 34.4,
+   "answerable_shown": "34/45",
+   "shown_all_numbers": 14,
+   "shown_no_numbers": 3,
+   "mean_number_recall_among_shown": 0.667
+  },
+  "pipeline: TriGate balanced": {
+   "n": 50,
+   "n_answerable": 45,
+   "n_not_answerable": 5,
+   "number_recall": 0.74,
+   "term_recall": 0.581,
+   "number_recall_all": 0.532,
+   "term_recall_all": 0.429,
+   "all_numbers_right": 0.41,
+   "supported_share": null,
+   "verifier_pass_rate_answered": 0,
+   "false_abstention_rate": 0.244,
+   "correct_declines": "5/5",
+   "median_seconds": 16.34,
+   "p90_seconds": 34.77,
+   "answerable_shown": "34/45",
+   "shown_all_numbers": 16,
+   "shown_no_numbers": 1,
+   "mean_number_recall_among_shown": 0.74
+  },
+  "pipeline: draft, no gate": {
+   "n": 50,
+   "n_answerable": 45,
+   "n_not_answerable": 5,
+   "number_recall": 0.72,
+   "term_recall": 0.535,
+   "number_recall_all": 0.612,
+   "term_recall_all": 0.46,
+   "all_numbers_right": 0.5,
+   "supported_share": null,
+   "verifier_pass_rate_answered": 0,
+   "false_abstention_rate": 0.133,
+   "correct_declines": "4/5",
+   "median_seconds": 6.92,
+   "p90_seconds": 9.29,
+   "answerable_shown": "39/45",
+   "shown_all_numbers": 20,
+   "shown_no_numbers": 3,
+   "mean_number_recall_among_shown": 0.72
+  },
+  "pipeline: old verifier + short fix": {
+   "n": 50,
+   "n_answerable": 45,
+   "n_not_answerable": 5,
+   "number_recall": 0.777,
+   "term_recall": 0.593,
+   "number_recall_all": 0.531,
+   "term_recall_all": 0.414,
+   "all_numbers_right": 0.439,
+   "supported_share": null,
+   "verifier_pass_rate_answered": 0,
+   "false_abstention_rate": 0.289,
+   "correct_declines": "4/5",
+   "median_seconds": 16.73,
+   "p90_seconds": 32.97,
+   "answerable_shown": "32/45",
+   "shown_all_numbers": 18,
+   "shown_no_numbers": 1,
+   "mean_number_recall_among_shown": 0.777
+  },
+  "agent: warm start, no PoolRank": {
+   "n": 50,
+   "n_answerable": 45,
+   "n_not_answerable": 5,
+   "number_recall": 0.684,
+   "term_recall": 0.53,
+   "number_recall_all": 0.462,
+   "term_recall_all": 0.37,
+   "all_numbers_right": 0.35,
+   "supported_share": null,
+   "verifier_pass_rate_answered": 0,
+   "false_abstention_rate": 0.289,
+   "correct_declines": "5/5",
+   "median_seconds": 20.75,
+   "p90_seconds": 67.4,
+   "answerable_shown": "32/45",
+   "shown_all_numbers": 14,
+   "shown_no_numbers": 2,
+   "mean_number_recall_among_shown": 0.684
+  }
+ },
+ "agent_actions": {
+  "stage1": 50,
+  "stage2": 26
+ },
+ "agent_status": {
+  "answered": 24,
+  "abstained": 16,
+  "answered_after_retry": 10
+ },
+ "agent_mean_tool_steps": 0.0,
+ "rows": {
+  "pipeline (live)": [
+   {
+    "id": "Q001",
+    "declined": false,
+    "seconds": 22.4,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's Net Bookings in the second quarter of fiscal 2027 were $1.60 billion [1][2][3]. This represents an 18% decrease compared to the prior year [2][3]. Recurring consumer spending decreased 9% and accounted for 81% of total Net Bookings [1].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q004",
+    "declined": true,
+    "seconds": 34.4,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q006",
+    "declined": false,
+    "seconds": 15.7,
+    "number_recall": 0.5,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive recorded goodwill impairment charges of $3,545.2 in fiscal year 2025 [1][4][5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q007",
+    "declined": false,
+    "seconds": 16.9,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two announced $3.79 billion in day-one retail sales for Grand Theft Auto VI [1][2]. This figure is based on a company estimate through the end of November 19, worldwide [2]. However, Sensor Tower estimated $2.36 billion, creating a $1.43 billion gap that has not been explained [2].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q008",
+    "declined": true,
+    "seconds": 19.3,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q009",
+    "declined": false,
+    "seconds": 17.7,
+    "number_recall": 1.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Grand Theft Auto VI achieved a near perfect score of 99 on Metacritic [1].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q010",
+    "declined": true,
+    "seconds": 31.0,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q011",
+    "declined": false,
+    "seconds": 24.2,
+    "number_recall": 0.5,
+    "term_recall": 0.667,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Net Bookings from recurrent consumer spending decreased by 9% in Q2 FY2027 [6]. This contrasts with the guidance of a 5% decline [5].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q012",
+    "declined": false,
+    "seconds": 11.4,
+    "number_recall": 0.333,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's total Net Bookings for fiscal year 2025 were $5.65 billion [2].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q013",
+    "declined": true,
+    "seconds": 36.7,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q014",
+    "declined": false,
+    "seconds": 14.7,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's Net Bookings in Q1 fiscal 2027 were $1.39 billion [2][5]. This was \"slightly above Company's guidance range\" [2][5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q015",
+    "declined": false,
+    "seconds": 11.9,
+    "number_recall": 1.0,
+    "term_recall": 0.714,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two planned approximately $290 million in capital expenditures for fiscal year 2027 [4][5][6]. This amount was raised due to a planned real estate purchase [4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q016",
+    "declined": false,
+    "seconds": 9.4,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two had 12,909 full-time employees as of March 31, 2026 [5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q018",
+    "declined": false,
+    "seconds": 12.7,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Lainie Goldstein is Take-Two's Chief Financial Officer [1][2][3]. She has been with Take-Two for 21 years or 22 years [1][2][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q019",
+    "declined": false,
+    "seconds": 12.7,
+    "number_recall": null,
+    "term_recall": 0.625,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Strauss Zelnick is the Chairman and Chief Executive Officer of Take-Two Interactive Software, Inc [1][7][8].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q020",
+    "declined": false,
+    "seconds": 14.3,
+    "number_recall": 0.0,
+    "term_recall": 0.455,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two agreed to buy Gearbox from Embracer Group AB [2][3][5]. The purchase price is $460.0, consisting of newly issued shares of Take-Two common stock [2][3][2].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q022",
+    "declined": true,
+    "seconds": 11.9,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q024",
+    "declined": false,
+    "seconds": 14.3,
+    "number_recall": 1.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA VI was moved to May 26, 2026 [1][2][3]. Rockstar Games announced this delay on May 2, 2025 [3][4]. Strauss Zelnick, the boss of Take-Two, previously expressed confidence about a fall 2025 release [6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q025",
+    "declined": false,
+    "seconds": 17.1,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two initially stated GTA VI would release on May 26, 2026 [1][2][4]. Following the November 2025 delay, Take-Two then announced a release date of November 19, 2026 [1][2][3]. This represents a six-month delay from the previously set May 2026 release date [2][6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q027",
+    "declined": false,
+    "seconds": 29.1,
+    "number_recall": 0.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's full-time headcount changed from 9,639 in March 2024 to 9,998 in March 2026 [2][8].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q028",
+    "declined": false,
+    "seconds": 14.4,
+    "number_recall": 1.0,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Net Bookings in Q2 FY2026 were $1.96 billion [3][5]. This represents a 33% growth compared to $1.47 billion during last year\u2019s fiscal second quarter [3][5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q029",
+    "declined": false,
+    "seconds": 20.0,
+    "number_recall": 0.5,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Grand Theft Auto VI development began in earnest in 2020 [1]. According to Take-Two boss Strauss Zelnick, development started following the success of Red Dead Redemption 2 [1].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q031",
+    "declined": false,
+    "seconds": 13.3,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Sid Meier's Civilization VII was scheduled to release on February 11, 2025 [3][4][5]. Prior to its release, it ranked #4 globally on Steam with 1.9M wishlists [4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q032",
+    "declined": false,
+    "seconds": 21.4,
+    "number_recall": null,
+    "term_recall": 0.889,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Rockstar postponed Grand Theft Auto VI to November 19, 2026, to allow \"additional polish\" [6]. Take-Two Interactive stated this delay was \"giving the team some additional time to finish the game with the high level of polish players expect and deserve\" [6]. The CEO of Take-Two Interactive expressed confidence in the new release date [6].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q034",
+    "declined": true,
+    "seconds": 38.5,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q035",
+    "declined": false,
+    "seconds": 15.0,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Demand for GTA VI was described as \"unprecedented\" [4]. Pre-orders were tracking \"far in excess of our initial expectations\" [1][2][3]. Initial demand generated by pre-orders \"outpaced historical benchmarks for the series\" [6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q036",
+    "declined": false,
+    "seconds": 11.7,
+    "number_recall": null,
+    "term_recall": 0.182,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Sensor Tower estimates video game sales based on in-app purchase revenue, combined App Store and Google Play data [1][2][3]. The estimates are derived from Sensor Tower Game Intelligence [1][2][3]. Sensor Tower estimates Grand Theft Auto VI pre-orders have reached $1 billion and 10.31 million units net of returns [6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q037",
+    "declined": false,
+    "seconds": 33.6,
+    "number_recall": 1.0,
+    "term_recall": 0.571,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The gap between Take-Two's reported GTA 6 day-one retail sales and Sensor Tower's estimate is $1.43 billion [1][2][3]. Take-Two reported $3.79 billion in day-one retail sales, while Sensor Tower estimated $2.36 billion [1].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q038",
+    "declined": true,
+    "seconds": 40.0,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q039",
+    "declined": true,
+    "seconds": 35.1,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q042",
+    "declined": true,
+    "seconds": 36.3,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q043",
+    "declined": false,
+    "seconds": 21.1,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two held its Q4 fiscal 2025 earnings call on May 15, 2025 [1][3][4]. Sources,,,,, and all state this date, indicating agreement [1][2][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q044",
+    "declined": false,
+    "seconds": 12.7,
+    "number_recall": 1.0,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Outlets reported a new release date of May 26, 2026 for GTA VI on May 2, 2025 [1][2][3]. This date was announced in an official statement by Rockstar Games [2]. A PC version has not yet been announced [6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q045",
+    "declined": false,
+    "seconds": 13.3,
+    "number_recall": 0.2,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's GAAP net revenue fell 15.4% [1][6]. The GAAP net revenue was $1.5 billion, down from $1.77 billion in the prior year [2].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q047",
+    "declined": false,
+    "seconds": 15.7,
+    "number_recall": 1.0,
+    "term_recall": 0.214,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Recurrent consumer spending decreased in Q2 FY2027 [1][2][3]. Net Bookings from recurrent consumer spending decreased 9% [1][5]. Recurrent consumer spending decreased 5% on a GAAP basis [3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q048",
+    "declined": false,
+    "seconds": 17.5,
+    "number_recall": 0.2,
+    "term_recall": 0.545,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive beat the Zacks Consensus Estimate for adjusted earnings in Q2 FY2027 [1]. However, they missed the consensus for Net Bookings by 3.6% [1][2][3]. GAAP net revenues also fell short of expectations, decreasing to $1.50 billion from $1.77 billion [1].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q051",
+    "declined": false,
+    "seconds": 14.9,
+    "number_recall": 0.333,
+    "term_recall": 0.375,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Grand Theft Auto VI has crossed $1 billion in estimated digital presales, with approximately 10.31 million digital copies sold [2]. Sensor Tower estimates PlayStation accounts for 75% of these pre-orders [6]. Take-Two Interactive\u2019s CEO has stated that preorders are \"far in excess\" of expectations [6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q052",
+    "declined": false,
+    "seconds": 32.5,
+    "number_recall": 1.0,
+    "term_recall": 0.273,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA VI made $3.79 billion in day-one retail sales [2][5]. Forbes estimates Sam Houser may already be owed up to $1 billion, with hundreds of millions to come [1].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q053",
+    "declined": false,
+    "seconds": 28.5,
+    "number_recall": 0.0,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two anticipates capital expenditures to be approximately $290.0 in fiscal year 2027 [3][6]. During the six months ended September 30, 2026, capital expenditures were $163.3 [6].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q055",
+    "declined": false,
+    "seconds": 27.4,
+    "number_recall": 0.6,
+    "term_recall": 0.444,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Sensor Tower estimates that GTA 6 pre-orders have reached $1 billion and 10.31 million units net of returns [2][5][8]. PlayStation accounted for 75% of these sales [2].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q056",
+    "declined": true,
+    "seconds": 31.0,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q057",
+    "declined": false,
+    "seconds": 16.5,
+    "number_recall": 1.0,
+    "term_recall": 0.111,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The GamesIndustry.biz report initially stated the release date was November 26, 2026 [1][2][3]. Multiple sources, including GamesIndustry.biz, The Game Business, and GameSpot, confirm the release date is now November 19, 2026 [2][3][4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q058",
+    "declined": false,
+    "seconds": 16.9,
+    "number_recall": 0.5,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive reported Q2 FY2027 Net Bookings of $1.60 billion [1][4]. GamesIndustry.biz also reported Q2 Net Bookings of $1.60 billion [3]. Therefore, Take-Two and GamesIndustry.biz agree on the Q2 FY2027 Net Bookings [1][3][4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q059",
+    "declined": true,
+    "seconds": 12.5,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q060",
+    "declined": true,
+    "seconds": 32.0,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q062",
+    "declined": true,
+    "seconds": 11.3,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q063",
+    "declined": true,
+    "seconds": 11.3,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q065",
+    "declined": false,
+    "seconds": 24.5,
+    "number_recall": null,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's stock price fell by nearly $30 per share in after-hours trading immediately after the announcement of the GTA VI delay [1]. However, the stock price has since rebounded [1].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q066",
+    "declined": true,
+    "seconds": 17.2,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q068",
+    "declined": true,
+    "seconds": 8.8,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   }
+  ],
+  "pipeline: TriGate balanced": [
+   {
+    "id": "Q001",
+    "declined": false,
+    "seconds": 17.3,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's Net Bookings in the second quarter of fiscal 2027 were $1.60 billion [1][2][3]. This represents an 18% decrease compared to the prior year [2][3]. Recurring consumer spending decreased 9% and accounted for 81% of total Net Bookings [1].",
+    "stage": 1,
+    "gate_score": 0.938,
+    "score1": 0.938
+   },
+   {
+    "id": "Q004",
+    "declined": true,
+    "seconds": 34.77,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.084,
+    "score1": 0.251
+   },
+   {
+    "id": "Q006",
+    "declined": false,
+    "seconds": 15.09,
+    "number_recall": 0.5,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive recorded goodwill impairment charges of $3,545.2 in fiscal year 2025 [1][4][5].",
+    "stage": 1,
+    "gate_score": 0.573,
+    "score1": 0.573
+   },
+   {
+    "id": "Q007",
+    "declined": false,
+    "seconds": 16.56,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two announced $3.79 billion in day-one retail sales for Grand Theft Auto VI [1][2]. This figure is based on a company estimate through the end of November 19, worldwide [2]. However, Sensor Tower estimated $2.36 billion, creating a $1.43 billion gap that has not been explained [2].",
+    "stage": 1,
+    "gate_score": 0.913,
+    "score1": 0.913
+   },
+   {
+    "id": "Q008",
+    "declined": true,
+    "seconds": 16.9,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.469,
+    "score1": 0.0
+   },
+   {
+    "id": "Q009",
+    "declined": false,
+    "seconds": 16.47,
+    "number_recall": 1.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Grand Theft Auto VI achieved a near perfect score of 99 on Metacritic at launch [1].",
+    "stage": 2,
+    "gate_score": 0.526,
+    "score1": 0.0
+   },
+   {
+    "id": "Q010",
+    "declined": false,
+    "seconds": 26.88,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "According to Take-Two's November 2025 10-Q, Grand Theft Auto V had surpassed 220 million copies sold-in [7]. Earlier reports stated the title had sold-in approximately 200 million units worldwide and nearly 235 million units, while another report stated more than 205 million units [1][2][3].",
+    "stage": 2,
+    "gate_score": 0.57,
+    "score1": 0.043
+   },
+   {
+    "id": "Q011",
+    "declined": false,
+    "seconds": 23.99,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Net Bookings from recurrent consumer spending decreased by 9% in Q2 FY2027 [1]. Recurrent consumer spending accounted for 81% of total GAAP net revenue [7].",
+    "stage": 2,
+    "gate_score": 0.943,
+    "score1": 0.119
+   },
+   {
+    "id": "Q012",
+    "declined": false,
+    "seconds": 11.41,
+    "number_recall": 0.333,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's total Net Bookings for fiscal year 2025 were $5.65 billion [2].",
+    "stage": 1,
+    "gate_score": 0.835,
+    "score1": 0.835
+   },
+   {
+    "id": "Q013",
+    "declined": true,
+    "seconds": 36.82,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.106,
+    "score1": 0.02
+   },
+   {
+    "id": "Q014",
+    "declined": false,
+    "seconds": 14.77,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's Net Bookings in Q1 fiscal 2027 were $1.39 billion [2][5]. This was \"slightly above Company's guidance range\" [2][5].",
+    "stage": 1,
+    "gate_score": 0.845,
+    "score1": 0.845
+   },
+   {
+    "id": "Q015",
+    "declined": false,
+    "seconds": 11.88,
+    "number_recall": 1.0,
+    "term_recall": 0.714,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two planned approximately $290 million in capital expenditures for fiscal year 2027 [4][5][6]. This amount was raised due to a planned real estate purchase [4].",
+    "stage": 1,
+    "gate_score": 0.88,
+    "score1": 0.88
+   },
+   {
+    "id": "Q016",
+    "declined": false,
+    "seconds": 9.37,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two had 12,909 full-time employees as of March 31, 2026 [5].",
+    "stage": 1,
+    "gate_score": 0.869,
+    "score1": 0.869
+   },
+   {
+    "id": "Q018",
+    "declined": false,
+    "seconds": 12.76,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Lainie Goldstein is Take-Two's Chief Financial Officer [1][2][3]. She has been with Take-Two for 21 years or 22 years [1][2][3].",
+    "stage": 1,
+    "gate_score": 0.607,
+    "score1": 0.607
+   },
+   {
+    "id": "Q019",
+    "declined": false,
+    "seconds": 12.58,
+    "number_recall": null,
+    "term_recall": 0.625,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Strauss Zelnick is the Chairman and Chief Executive Officer of Take-Two Interactive Software, Inc [1][7][8].",
+    "stage": 1,
+    "gate_score": 0.878,
+    "score1": 0.878
+   },
+   {
+    "id": "Q020",
+    "declined": false,
+    "seconds": 14.37,
+    "number_recall": 0.0,
+    "term_recall": 0.455,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two agreed to buy Gearbox from Embracer Group AB [2][3][5]. The purchase price is $460.0, consisting of newly issued shares of Take-Two common stock [2][3][2].",
+    "stage": 1,
+    "gate_score": 0.769,
+    "score1": 0.769
+   },
+   {
+    "id": "Q022",
+    "declined": true,
+    "seconds": 11.72,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.0,
+    "score1": 0.0
+   },
+   {
+    "id": "Q024",
+    "declined": false,
+    "seconds": 14.48,
+    "number_recall": 1.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA VI was moved to May 26, 2026 [1][2][3]. Rockstar Games announced this delay on May 2, 2025 [3][4]. Strauss Zelnick, the boss of Take-Two, previously expressed confidence about a fall 2025 release [6].",
+    "stage": 1,
+    "gate_score": 0.95,
+    "score1": 0.95
+   },
+   {
+    "id": "Q025",
+    "declined": false,
+    "seconds": 17.07,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two initially stated GTA VI would release on May 26, 2026 [1][2][4]. Following the November 2025 delay, Take-Two then announced a release date of November 19, 2026 [1][2][3]. This represents a six-month delay from the previously set May 2026 release date [2][6].",
+    "stage": 1,
+    "gate_score": 0.776,
+    "score1": 0.776
+   },
+   {
+    "id": "Q027",
+    "declined": false,
+    "seconds": 32.95,
+    "number_recall": 0.667,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's full-time employee headcount was 12,928 as of March 31, 2025, and 12,909 as of March 31, 2026 [3][1].",
+    "stage": 2,
+    "gate_score": 0.519,
+    "score1": 0.151
+   },
+   {
+    "id": "Q028",
+    "declined": false,
+    "seconds": 14.4,
+    "number_recall": 1.0,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Net Bookings in Q2 FY2026 were $1.96 billion [3][5]. This represents a 33% growth compared to $1.47 billion during last year\u2019s fiscal second quarter [3][5].",
+    "stage": 1,
+    "gate_score": 0.552,
+    "score1": 0.552
+   },
+   {
+    "id": "Q029",
+    "declined": false,
+    "seconds": 20.11,
+    "number_recall": 0.5,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Grand Theft Auto VI development began \"in earnest\" in 2020 [1][2][3]. Strauss Zelnick, the Take-Two boss, stated this in his opening statement for Take-Two's fourth quarter of its 2025 fiscal year [1]. Work began following the success of Red Dead Redemption 2 [1].",
+    "stage": 2,
+    "gate_score": 0.762,
+    "score1": 0.0
+   },
+   {
+    "id": "Q031",
+    "declined": false,
+    "seconds": 13.16,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Sid Meier's Civilization VII was scheduled to release on February 11, 2025 [3][4][5]. Prior to its release, it ranked #4 globally on Steam with 1.9M wishlists [4].",
+    "stage": 1,
+    "gate_score": 0.889,
+    "score1": 0.889
+   },
+   {
+    "id": "Q032",
+    "declined": false,
+    "seconds": 19.35,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Rockstar postponed GTA VI to November 19, 2026, to allow \"additional time to finish the game with the high level of polish players expect and deserve\" [1][3]. Take-Two Interactive CEO Strauss Zelnick stated they wanted to give the team more time [1]. Developers require additional time to ensure the game meets the highest quality standards [5].",
+    "stage": 2,
+    "gate_score": 0.702,
+    "score1": 0.0
+   },
+   {
+    "id": "Q034",
+    "declined": true,
+    "seconds": 37.45,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.251,
+    "score1": 0.304
+   },
+   {
+    "id": "Q035",
+    "declined": false,
+    "seconds": 15.0,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Demand for GTA VI was described as \"unprecedented\" [4]. Pre-orders were tracking \"far in excess of our initial expectations\" [1][2][3]. Initial demand generated by pre-orders \"outpaced historical benchmarks for the series\" [6].",
+    "stage": 1,
+    "gate_score": 0.942,
+    "score1": 0.942
+   },
+   {
+    "id": "Q036",
+    "declined": false,
+    "seconds": 11.61,
+    "number_recall": null,
+    "term_recall": 0.182,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Sensor Tower estimates video game sales based on in-app purchase revenue, combined App Store and Google Play data [1][2][3]. The estimates are derived from Sensor Tower Game Intelligence [1][2][3]. Sensor Tower estimates Grand Theft Auto VI pre-orders have reached $1 billion and 10.31 million units net of returns [6].",
+    "stage": 1,
+    "gate_score": 0.521,
+    "score1": 0.521
+   },
+   {
+    "id": "Q037",
+    "declined": false,
+    "seconds": 33.8,
+    "number_recall": 1.0,
+    "term_recall": 0.571,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The gap between Take-Two's reported GTA 6 day-one retail sales and Sensor Tower's estimate is $1.43 billion [2][5]. Take-Two reported $3.79 billion, while Sensor Tower estimated $2.36 billion [2][2][5]. Neither side has explained this difference [2][5].",
+    "stage": 2,
+    "gate_score": 0.782,
+    "score1": 0.342
+   },
+   {
+    "id": "Q038",
+    "declined": true,
+    "seconds": 38.01,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.189,
+    "score1": 0.002
+   },
+   {
+    "id": "Q039",
+    "declined": true,
+    "seconds": 36.92,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.244,
+    "score1": 0.244
+   },
+   {
+    "id": "Q042",
+    "declined": true,
+    "seconds": 35.06,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.449,
+    "score1": 0.324
+   },
+   {
+    "id": "Q043",
+    "declined": false,
+    "seconds": 21.18,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two held its Q4 fiscal 2025 earnings call on May 15, 2025 [1][3][4]. Sources,,,,, and all state this date, indicating agreement [1][2][3].",
+    "stage": 1,
+    "gate_score": 0.91,
+    "score1": 0.91
+   },
+   {
+    "id": "Q044",
+    "declined": false,
+    "seconds": 12.72,
+    "number_recall": 1.0,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Outlets reported a new release date of May 26, 2026 for GTA VI on May 2, 2025 [1][2][3]. This date was announced in an official statement by Rockstar Games [2]. A PC version has not yet been announced [6].",
+    "stage": 1,
+    "gate_score": 0.898,
+    "score1": 0.898
+   },
+   {
+    "id": "Q045",
+    "declined": false,
+    "seconds": 13.53,
+    "number_recall": 0.2,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's GAAP net revenue fell 15.4% [1][6]. The GAAP net revenue was $1.5 billion, down from $1.77 billion in the prior year [2].",
+    "stage": 1,
+    "gate_score": 0.664,
+    "score1": 0.664
+   },
+   {
+    "id": "Q047",
+    "declined": false,
+    "seconds": 15.68,
+    "number_recall": 1.0,
+    "term_recall": 0.214,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Recurrent consumer spending decreased in Q2 FY2027 [1][2][3]. Net Bookings from recurrent consumer spending decreased 9% [1][5]. Recurrent consumer spending decreased 5% on a GAAP basis [3].",
+    "stage": 1,
+    "gate_score": 0.874,
+    "score1": 0.874
+   },
+   {
+    "id": "Q048",
+    "declined": false,
+    "seconds": 17.43,
+    "number_recall": 0.2,
+    "term_recall": 0.545,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive beat the Zacks Consensus Estimate for adjusted earnings in Q2 FY2027 [1]. However, they missed the consensus for Net Bookings by 3.6% [1][2][3]. GAAP net revenues also fell short of expectations, decreasing to $1.50 billion from $1.77 billion [1].",
+    "stage": 1,
+    "gate_score": 0.931,
+    "score1": 0.931
+   },
+   {
+    "id": "Q051",
+    "declined": false,
+    "seconds": 14.57,
+    "number_recall": 0.333,
+    "term_recall": 0.375,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Grand Theft Auto VI has crossed $1 billion in estimated digital presales, with approximately 10.31 million digital copies sold [2]. Sensor Tower estimates PlayStation accounts for 75% of these pre-orders [6]. Take-Two Interactive\u2019s CEO has stated that preorders are \"far in excess\" of expectations [6].",
+    "stage": 1,
+    "gate_score": 0.672,
+    "score1": 0.672
+   },
+   {
+    "id": "Q052",
+    "declined": false,
+    "seconds": 31.01,
+    "number_recall": 0.5,
+    "term_recall": 0.364,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive reported $3.79 billion in day-one retail sales [2][6]. However, Newzoo projected that GTA VI could generate between $3.3 billion and $5.2 billion in cumulative global sales through its first week [3]. Therefore, the figures disagree [1][2][3].",
+    "stage": 2,
+    "gate_score": 0.636,
+    "score1": 0.457
+   },
+   {
+    "id": "Q053",
+    "declined": true,
+    "seconds": 27.78,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.099,
+    "score1": 0.007
+   },
+   {
+    "id": "Q055",
+    "declined": true,
+    "seconds": 29.93,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.439,
+    "score1": 0.392
+   },
+   {
+    "id": "Q056",
+    "declined": false,
+    "seconds": 25.33,
+    "number_recall": 1.0,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA V has sold nearly 235 million units [1][6]. However, passage states that over 220 million units have been sold-in to date [8].",
+    "stage": 2,
+    "gate_score": 0.756,
+    "score1": 0.095
+   },
+   {
+    "id": "Q057",
+    "declined": false,
+    "seconds": 15.78,
+    "number_recall": 1.0,
+    "term_recall": 0.111,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The GamesIndustry.biz report initially stated the release date was November 26, 2026 [1][2][3]. Multiple sources, including GamesIndustry.biz, The Game Business, and GameSpot, confirm the release date is now November 19, 2026 [2][3][4].",
+    "stage": 1,
+    "gate_score": 0.595,
+    "score1": 0.595
+   },
+   {
+    "id": "Q058",
+    "declined": false,
+    "seconds": 16.94,
+    "number_recall": 0.5,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive reported Q2 FY2027 Net Bookings of $1.60 billion [1][4]. GamesIndustry.biz also reported Q2 Net Bookings of $1.60 billion [3]. Therefore, Take-Two and GamesIndustry.biz agree on the Q2 FY2027 Net Bookings [1][3][4].",
+    "stage": 1,
+    "gate_score": 0.789,
+    "score1": 0.789
+   },
+   {
+    "id": "Q059",
+    "declined": true,
+    "seconds": 12.28,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.0,
+    "score1": 0.0
+   },
+   {
+    "id": "Q060",
+    "declined": true,
+    "seconds": 16.22,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.0,
+    "score1": 0.429
+   },
+   {
+    "id": "Q062",
+    "declined": true,
+    "seconds": 10.91,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.0,
+    "score1": 0.0
+   },
+   {
+    "id": "Q063",
+    "declined": true,
+    "seconds": 11.66,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.0,
+    "score1": 0.0
+   },
+   {
+    "id": "Q065",
+    "declined": false,
+    "seconds": 21.92,
+    "number_recall": null,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s stock price fell by nearly $30 per share in after-hours trading [1][6]. However, the stock has since rebounded [1][6].",
+    "stage": 2,
+    "gate_score": 0.792,
+    "score1": 0.455
+   },
+   {
+    "id": "Q066",
+    "declined": true,
+    "seconds": 15.11,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.461,
+    "score1": 0.0
+   },
+   {
+    "id": "Q068",
+    "declined": true,
+    "seconds": 8.47,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.0,
+    "score1": 0.0
+   }
+  ],
+  "pipeline: draft, no gate": [
+   {
+    "id": "Q001",
+    "declined": false,
+    "seconds": 8.22,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's Net Bookings in the second quarter of fiscal 2027 were $1.60 billion [1][2][3][4][6]. This represents an 18% decrease compared to the prior year [2][3]. Recurring consumer spending decreased 9% and accounted for 81% of total Net Bookings [1]."
+   },
+   {
+    "id": "Q004",
+    "declined": false,
+    "seconds": 7.58,
+    "number_recall": 1.0,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive's full-year fiscal 2027 Net Bookings outlook is $8 billion to $8.2 billion [1][2][3][4][5][6][7]. Several sources reiterate this guidance [2][3][5][6][7]."
+   },
+   {
+    "id": "Q006",
+    "declined": false,
+    "seconds": 7.87,
+    "number_recall": 1.0,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive recorded goodwill impairment charges of $3,545.2 in fiscal year 2025 [1][4][5]. This is an increase of $1,203.1 compared to the $2,342.1 recorded in fiscal year 2024 [5]."
+   },
+   {
+    "id": "Q007",
+    "declined": false,
+    "seconds": 8.54,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two announced $3.79 billion in day-one retail sales for Grand Theft Auto VI [1][2]. This figure is based on a company estimate through the end of November 19, worldwide [2]. However, Sensor Tower estimated $2.36 billion, creating a $1.43 billion gap that has not been explained [2]."
+   },
+   {
+    "id": "Q008",
+    "declined": true,
+    "seconds": 4.1,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q009",
+    "declined": true,
+    "seconds": 4.39,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q010",
+    "declined": false,
+    "seconds": 5.03,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "According to the SEC EDGAR filing [4], Grand Theft Auto V has sold-in over 220 million units worldwide [4]."
+   },
+   {
+    "id": "Q011",
+    "declined": false,
+    "seconds": 6.05,
+    "number_recall": 0.5,
+    "term_recall": 0.667,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Net Bookings from recurrent consumer spending decreased by 9% in Q2 FY2027 [2]. Passage [1] states recurrent consumer spending decreased 5%, while passage [4] states it decreased 9%."
+   },
+   {
+    "id": "Q012",
+    "declined": false,
+    "seconds": 5.9,
+    "number_recall": 0.333,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's total Net Bookings for fiscal year 2025 were $5.65 billion [2]."
+   },
+   {
+    "id": "Q013",
+    "declined": false,
+    "seconds": 10.09,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two initially projected Fiscal Year 2026 Net Bookings to be $6.05 to $6.15 billion [1]. They subsequently raised this outlook to $6.65 to $6.7 billion [6], and then again to $6.72 billion [4]. They expect to achieve record levels of Net Bookings in Fiscal 2027, which will be $8.0 to $8.2 billion [4]."
+   },
+   {
+    "id": "Q014",
+    "declined": false,
+    "seconds": 7.18,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's Net Bookings in Q1 fiscal 2027 were $1.39 billion [2][5]. This was \"slightly above Company's guidance range\" [2][5]."
+   },
+   {
+    "id": "Q015",
+    "declined": false,
+    "seconds": 6.09,
+    "number_recall": 1.0,
+    "term_recall": 0.714,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two planned approximately $290 million in capital expenditures for fiscal year 2027 [4][5][6]. This amount was raised due to a planned real estate purchase [4]."
+   },
+   {
+    "id": "Q016",
+    "declined": false,
+    "seconds": 5.11,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two had 12,909 full-time employees as of March 31, 2026 [5]."
+   },
+   {
+    "id": "Q018",
+    "declined": false,
+    "seconds": 7.15,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Lainie Goldstein is Take-Two's Chief Financial Officer [1][2][3][6]. She has been with Take-Two for 21 years [1][2][3] or 22 years [2]. Passages [1], [2], and [3] state she has been with Take-Two for 21 years, while passage [2] states she has been with Take-Two for 22 years."
+   },
+   {
+    "id": "Q019",
+    "declined": false,
+    "seconds": 6.25,
+    "number_recall": null,
+    "term_recall": 0.625,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Strauss Zelnick is the Chairman and Chief Executive Officer of Take-Two Interactive Software, Inc. [1][7][8]."
+   },
+   {
+    "id": "Q020",
+    "declined": false,
+    "seconds": 6.76,
+    "number_recall": 0.0,
+    "term_recall": 0.455,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two agreed to buy Gearbox from Embracer Group AB [2][3][5]. The purchase price is $460.0 [2][3], consisting of newly issued shares of Take-Two common stock [2][3][5]."
+   },
+   {
+    "id": "Q022",
+    "declined": true,
+    "seconds": 5.05,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q024",
+    "declined": false,
+    "seconds": 7.38,
+    "number_recall": 1.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA VI was moved to May 26, 2026 [1][2][3][4][5]. Rockstar Games announced this delay on May 2, 2025 [3][4]. Strauss Zelnick, the boss of Take-Two, previously expressed confidence about a fall 2025 release [6]."
+   },
+   {
+    "id": "Q025",
+    "declined": false,
+    "seconds": 8.65,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two initially stated GTA VI would release on May 26, 2026 [1][2][4][5][6]. Following the November 2025 delay, Take-Two then announced a release date of November 19, 2026 [1][2][3][5][6]. This represents a six-month delay from the previously set May 2026 release date [2][6]."
+   },
+   {
+    "id": "Q027",
+    "declined": false,
+    "seconds": 9.29,
+    "number_recall": 0.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's development staff headcount was 9,639 as of March 31, 2024 [3] and 9,998 as of March 31, 2026 [7]. Therefore, the headcount increased by 359 [7][3]."
+   },
+   {
+    "id": "Q028",
+    "declined": false,
+    "seconds": 7.39,
+    "number_recall": 1.0,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Net Bookings in Q2 FY2026 were $1.96 billion [3][5]. This represents a 33% growth compared to $1.47 billion during last year\u2019s fiscal second quarter [3][5]."
+   },
+   {
+    "id": "Q029",
+    "declined": true,
+    "seconds": 5.19,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q031",
+    "declined": false,
+    "seconds": 6.56,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Sid Meier's Civilization VII was scheduled to release on February 11, 2025 [3][4][5]. Prior to its release, it ranked #4 globally on Steam with 1.9M wishlists [4]."
+   },
+   {
+    "id": "Q032",
+    "declined": true,
+    "seconds": 5.4,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q034",
+    "declined": false,
+    "seconds": 9.69,
+    "number_recall": 1.0,
+    "term_recall": 0.8,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The year-over-year drop in Take-Two's Net Bookings in Q2 FY2027 is largely attributed to a \"high base effect\" resulting from major title releases in the prior year [6]. Specifically, the prior year saw the launches of 'Mafia: The Old Country' and 'Borderlands 4' [6]. Additionally, net bookings from full games and other items plummeted by approximately 44% during July\u2013September this year [6]."
+   },
+   {
+    "id": "Q035",
+    "declined": false,
+    "seconds": 6.59,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Demand for GTA VI was described as \"unprecedented\" [4]. Pre-orders were tracking \"far in excess of our initial expectations\" [3]. Initial demand generated by pre-orders \"outpaced historical benchmarks for the series\" [6]."
+   },
+   {
+    "id": "Q036",
+    "declined": false,
+    "seconds": 6.4,
+    "number_recall": null,
+    "term_recall": 0.182,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Sensor Tower estimates video game sales based on in-app purchase revenue, combined App Store and Google Play data [1][2][3][4][5]. The estimates are derived from Sensor Tower Game Intelligence [1][2][3][4][5]. Sensor Tower estimates Grand Theft Auto VI pre-orders have reached $1 billion and 10.31 million units net of returns [6]."
+   },
+   {
+    "id": "Q037",
+    "declined": false,
+    "seconds": 8.36,
+    "number_recall": 1.0,
+    "term_recall": 0.571,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "There is a $1.43 billion gap between Take-Two's reported GTA 6 day-one retail sales and Sensor Tower's estimate [4]. Take-Two reported $3.79 billion [2], while Sensor Tower estimated $2.36 billion [4]. Neither side has explained this difference [4]."
+   },
+   {
+    "id": "Q038",
+    "declined": false,
+    "seconds": 11.78,
+    "number_recall": 0.333,
+    "term_recall": 0.75,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's Q2 FY2027 Net Bookings did not meet the guidance it gave in August 2026 [5][7]. The company reported net bookings of $1.6 billion [1][2][3][4][5], which is below the guidance range of $8.0 to $8.2 billion [7]. Actual net bookings of $1.6 billion are below the guidance range of $8.0 to $8.2 billion [7]."
+   },
+   {
+    "id": "Q039",
+    "declined": false,
+    "seconds": 10.52,
+    "number_recall": 1.0,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's Net Bookings decreased from $1.96 billion in Q2 FY2026 to $1.6 billion in Q2 FY2027 [2][6][8]. This represents an 18% year-over-year decline [6][8]. The change from 33% to 18% is a decrease of 15% (-45.5%) [2]."
+   },
+   {
+    "id": "Q042",
+    "declined": false,
+    "seconds": 9.66,
+    "number_recall": 1.0,
+    "term_recall": 0.4,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "In February 2026, Take-Two's Net Bookings outlook for fiscal year 2026 was between $6.65 and $6.7 billion [8]. The final result for fiscal year 2026 Net Bookings was $6.72 billion [7]."
+   },
+   {
+    "id": "Q043",
+    "declined": false,
+    "seconds": 8.16,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two held its Q4 fiscal 2025 earnings call on May 15, 2025 [1][3][4][5][6]. Sources [1], [2], [3], [4], [5], and [6] all state this date, indicating agreement [1][2][3][4][5][6]."
+   },
+   {
+    "id": "Q044",
+    "declined": false,
+    "seconds": 6.67,
+    "number_recall": 1.0,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Outlets reported a new release date of May 26, 2026 for GTA VI on May 2, 2025 [1][2][3][6]. This date was announced in an official statement by Rockstar Games [2]. A PC version has not yet been announced [6]."
+   },
+   {
+    "id": "Q045",
+    "declined": false,
+    "seconds": 6.85,
+    "number_recall": 0.2,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's GAAP net revenue fell 15.4% [1][6]. The GAAP net revenue was $1.5 billion, down from $1.77 billion in the prior year [2]."
+   },
+   {
+    "id": "Q047",
+    "declined": false,
+    "seconds": 6.79,
+    "number_recall": 1.0,
+    "term_recall": 0.214,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Recurrent consumer spending decreased in Q2 FY2027 [1][2][3][5][6]. Net Bookings from recurrent consumer spending decreased 9% [1][5]. Recurrent consumer spending decreased 5% on a GAAP basis [3]."
+   },
+   {
+    "id": "Q048",
+    "declined": false,
+    "seconds": 7.9,
+    "number_recall": 0.2,
+    "term_recall": 0.545,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive beat the Zacks Consensus Estimate for adjusted earnings in Q2 FY2027 [1]. However, they missed the consensus for Net Bookings by 3.6% [1]. GAAP net revenues also fell short of expectations, decreasing to $1.50 billion from $1.77 billion [1]."
+   },
+   {
+    "id": "Q051",
+    "declined": false,
+    "seconds": 9.06,
+    "number_recall": 0.333,
+    "term_recall": 0.375,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Grand Theft Auto VI has crossed $1 billion in estimated digital presales, with approximately 10.31 million digital copies sold [2]. Sensor Tower estimates PlayStation accounts for 75% of these pre-orders [6]. Take-Two Interactive\u2019s CEO has stated that preorders are \"far in excess\" of expectations [6]. INSUFFICIENT EVIDENCE: The exact number of pre-orders is not officially disclosed by Rockstar Games or Take-Two Interactive [2][6]."
+   },
+   {
+    "id": "Q052",
+    "declined": false,
+    "seconds": 8.82,
+    "number_recall": 1.0,
+    "term_recall": 0.182,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA VI generated $3.79 billion in the first 24 hours [1][3][5][6]. Newzoo projected cumulative global first-week sales anywhere between $3.3 billion and $5.2 billion [2]. Therefore, the passages state that GTA VI made $3.79 billion, but also suggest a potential range of $3.3 to $5.2 billion for the first week [2]."
+   },
+   {
+    "id": "Q053",
+    "declined": false,
+    "seconds": 7.44,
+    "number_recall": 0.0,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two anticipates capital expenditures to be approximately $290.0 for fiscal year 2027 [5]. However, passage [6] states that Take-Two anticipates capital expenditures to be $200.0 for fiscal year 2027."
+   },
+   {
+    "id": "Q055",
+    "declined": false,
+    "seconds": 5.96,
+    "number_recall": 0.4,
+    "term_recall": 0.222,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA VI pre-orders have reached an estimated $1 billion in total across PlayStation and Xbox platforms [1][5]. PlayStation accounted for 75% of these pre-order sales [5]."
+   },
+   {
+    "id": "Q056",
+    "declined": false,
+    "seconds": 7.36,
+    "number_recall": 0.667,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA V has sold nearly 235 million units to date [2]. Passage [4] states that GTA V had surpassed 220 million copies as of May, but passage [2] indicates 235 million units sold to date."
+   },
+   {
+    "id": "Q057",
+    "declined": false,
+    "seconds": 7.92,
+    "number_recall": 1.0,
+    "term_recall": 0.222,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The GamesIndustry.biz report initially stated the release date was November 26, 2026 [1]. However, the date was later corrected to November 19, 2026 [1]. Multiple sources, including GamesIndustry.biz [2], The Game Business [3], and GameSpot [4], confirm the release date is now November 19, 2026."
+   },
+   {
+    "id": "Q058",
+    "declined": false,
+    "seconds": 8.58,
+    "number_recall": 0.5,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive reported Q2 FY2027 Net Bookings of $1.60 billion [1][4]. GamesIndustry.biz also reported Q2 Net Bookings of $1.60 billion [3]. Therefore, Take-Two and GamesIndustry.biz agree on the Q2 FY2027 Net Bookings [1][3][4]."
+   },
+   {
+    "id": "Q059",
+    "declined": true,
+    "seconds": 5.8,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q060",
+    "declined": false,
+    "seconds": 7.0,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA VI is slated to release on PS5 and Xbox Series X and S on May 26, 2026 [2]. A PC version has not yet been announced [2]. INSUFFICIENT EVIDENCE: Whether GTA VI will be released on PC is currently unknown."
+   },
+   {
+    "id": "Q062",
+    "declined": true,
+    "seconds": 5.52,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q063",
+    "declined": true,
+    "seconds": 5.87,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q065",
+    "declined": false,
+    "seconds": 5.1,
+    "number_recall": null,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s stock price fell by nearly $30 per share in after-hours trading [1]. It has since rebounded [1]."
+   },
+   {
+    "id": "Q066",
+    "declined": true,
+    "seconds": 4.6,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q068",
+    "declined": true,
+    "seconds": 3.46,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   }
+  ],
+  "pipeline: old verifier + short fix": [
+   {
+    "id": "Q001",
+    "declined": false,
+    "seconds": 17.3,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's Net Bookings in the second quarter of fiscal 2027 were $1.60 billion [1][2][3][4][6]. This represents an 18% decrease compared to the prior year [2][3]. Recurring consumer spending decreased 9% and accounted for 81% of total Net Bookings [1]."
+   },
+   {
+    "id": "Q004",
+    "declined": true,
+    "seconds": 34.77,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q006",
+    "declined": true,
+    "seconds": 31.1,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q007",
+    "declined": false,
+    "seconds": 16.56,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two announced $3.79 billion in day-one retail sales for Grand Theft Auto VI [1][2]. This figure is based on a company estimate through the end of November 19, worldwide [2]. However, Sensor Tower estimated $2.36 billion, creating a $1.43 billion gap that has not been explained [2]."
+   },
+   {
+    "id": "Q008",
+    "declined": true,
+    "seconds": 16.9,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q009",
+    "declined": false,
+    "seconds": 16.47,
+    "number_recall": 1.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Grand Theft Auto VI achieved a near perfect score of 99 on Metacritic at launch [1]."
+   },
+   {
+    "id": "Q010",
+    "declined": false,
+    "seconds": 26.88,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "According to Take-Two's November 2025 10-Q, Grand Theft Auto V had surpassed 220 million copies sold-in [7]. Earlier reports stated the title had sold-in approximately 200 million units worldwide [1] and nearly 235 million units [2][3][5], while another report stated more than 205 million units [4]."
+   },
+   {
+    "id": "Q011",
+    "declined": false,
+    "seconds": 23.99,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Net Bookings from recurrent consumer spending decreased by 9% in Q2 FY2027 [1]. Recurrent consumer spending accounted for 81% of total GAAP net revenue [7]."
+   },
+   {
+    "id": "Q012",
+    "declined": false,
+    "seconds": 11.41,
+    "number_recall": 0.333,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's total Net Bookings for fiscal year 2025 were $5.65 billion [2]."
+   },
+   {
+    "id": "Q013",
+    "declined": false,
+    "seconds": 18.29,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two initially projected Fiscal Year 2026 Net Bookings to be $6.05 to $6.15 billion [1]. They subsequently raised this outlook to $6.65 to $6.7 billion [6], and then again to $6.72 billion [4]. They expect to achieve record levels of Net Bookings in Fiscal 2027, which will be $8.0 to $8.2 billion [4]."
+   },
+   {
+    "id": "Q014",
+    "declined": false,
+    "seconds": 14.77,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's Net Bookings in Q1 fiscal 2027 were $1.39 billion [2][5]. This was \"slightly above Company's guidance range\" [2][5]."
+   },
+   {
+    "id": "Q015",
+    "declined": false,
+    "seconds": 11.88,
+    "number_recall": 1.0,
+    "term_recall": 0.714,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two planned approximately $290 million in capital expenditures for fiscal year 2027 [4][5][6]. This amount was raised due to a planned real estate purchase [4]."
+   },
+   {
+    "id": "Q016",
+    "declined": false,
+    "seconds": 9.37,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two had 12,909 full-time employees as of March 31, 2026 [5]."
+   },
+   {
+    "id": "Q018",
+    "declined": false,
+    "seconds": 24.48,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's Chief Financial Officer is Lainie Goldstein [1][2][3][4][5][8]. She has been with Take-Two for 22 years [1][2][8]."
+   },
+   {
+    "id": "Q019",
+    "declined": false,
+    "seconds": 27.19,
+    "number_recall": null,
+    "term_recall": 0.875,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Strauss Zelnick is the Chairman and CEO of Take-Two Interactive Software, Inc. [1][3][4][5][6] Take-Two Interactive owns Rockstar Games [7][8]."
+   },
+   {
+    "id": "Q020",
+    "declined": true,
+    "seconds": 28.56,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q022",
+    "declined": true,
+    "seconds": 11.72,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q024",
+    "declined": false,
+    "seconds": 14.48,
+    "number_recall": 1.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA VI was moved to May 26, 2026 [1][2][3][4][5]. Rockstar Games announced this delay on May 2, 2025 [3][4]. Strauss Zelnick, the boss of Take-Two, previously expressed confidence about a fall 2025 release [6]."
+   },
+   {
+    "id": "Q025",
+    "declined": false,
+    "seconds": 17.07,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two initially stated GTA VI would release on May 26, 2026 [1][2][4][5][6]. Following the November 2025 delay, Take-Two then announced a release date of November 19, 2026 [1][2][3][5][6]. This represents a six-month delay from the previously set May 2026 release date [2][6]."
+   },
+   {
+    "id": "Q027",
+    "declined": true,
+    "seconds": 32.95,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q028",
+    "declined": false,
+    "seconds": 14.4,
+    "number_recall": 1.0,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Net Bookings in Q2 FY2026 were $1.96 billion [3][5]. This represents a 33% growth compared to $1.47 billion during last year\u2019s fiscal second quarter [3][5]."
+   },
+   {
+    "id": "Q029",
+    "declined": true,
+    "seconds": 20.11,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q031",
+    "declined": false,
+    "seconds": 13.16,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Sid Meier's Civilization VII was scheduled to release on February 11, 2025 [3][4][5]. Prior to its release, it ranked #4 globally on Steam with 1.9M wishlists [4]."
+   },
+   {
+    "id": "Q032",
+    "declined": true,
+    "seconds": 19.35,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q034",
+    "declined": true,
+    "seconds": 37.45,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q035",
+    "declined": false,
+    "seconds": 15.0,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Demand for GTA VI was described as \"unprecedented\" [4]. Pre-orders were tracking \"far in excess of our initial expectations\" [3]. Initial demand generated by pre-orders \"outpaced historical benchmarks for the series\" [6]."
+   },
+   {
+    "id": "Q036",
+    "declined": true,
+    "seconds": 24.13,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q037",
+    "declined": false,
+    "seconds": 15.79,
+    "number_recall": 1.0,
+    "term_recall": 0.571,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "There is a $1.43 billion gap between Take-Two's reported GTA 6 day-one retail sales and Sensor Tower's estimate [4]. Take-Two reported $3.79 billion [2], while Sensor Tower estimated $2.36 billion [4]. Neither side has explained this difference [4]."
+   },
+   {
+    "id": "Q038",
+    "declined": false,
+    "seconds": 20.19,
+    "number_recall": 0.333,
+    "term_recall": 0.75,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's Q2 FY2027 Net Bookings did not meet the guidance it gave in August 2026 [5][7]. The company reported net bookings of $1.6 billion [1][2][3][4][5], which is below the guidance range of $8.0 to $8.2 billion [7]. Actual net bookings of $1.6 billion are below the guidance range of $8.0 to $8.2 billion [7]."
+   },
+   {
+    "id": "Q039",
+    "declined": false,
+    "seconds": 36.92,
+    "number_recall": 0.667,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's Net Bookings decreased from $1.7 billion to $1.6 billion when comparing Q2 FY2026 to Q2 FY2027 [1][2]. This represents an 18% year-over-year decline [1]."
+   },
+   {
+    "id": "Q042",
+    "declined": false,
+    "seconds": 17.6,
+    "number_recall": 1.0,
+    "term_recall": 0.4,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "In February 2026, Take-Two's Net Bookings outlook for fiscal year 2026 was between $6.65 and $6.7 billion [8]. The final result for fiscal year 2026 Net Bookings was $6.72 billion [7]."
+   },
+   {
+    "id": "Q043",
+    "declined": true,
+    "seconds": 39.91,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q044",
+    "declined": false,
+    "seconds": 12.72,
+    "number_recall": 1.0,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Outlets reported a new release date of May 26, 2026 for GTA VI on May 2, 2025 [1][2][3][6]. This date was announced in an official statement by Rockstar Games [2]. A PC version has not yet been announced [6]."
+   },
+   {
+    "id": "Q045",
+    "declined": true,
+    "seconds": 26.43,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q047",
+    "declined": false,
+    "seconds": 32.97,
+    "number_recall": 0.5,
+    "term_recall": 0.143,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Recurrent consumer spending decreased in Q2 FY2027 [2][3]. It decreased 9% and accounted for 81% of total Net Bookings [2][3]."
+   },
+   {
+    "id": "Q048",
+    "declined": false,
+    "seconds": 17.43,
+    "number_recall": 0.2,
+    "term_recall": 0.545,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive beat the Zacks Consensus Estimate for adjusted earnings in Q2 FY2027 [1]. However, they missed the consensus for Net Bookings by 3.6% [1]. GAAP net revenues also fell short of expectations, decreasing to $1.50 billion from $1.77 billion [1]."
+   },
+   {
+    "id": "Q051",
+    "declined": false,
+    "seconds": 14.57,
+    "number_recall": 0.333,
+    "term_recall": 0.375,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Grand Theft Auto VI has crossed $1 billion in estimated digital presales, with approximately 10.31 million digital copies sold [2]. Sensor Tower estimates PlayStation accounts for 75% of these pre-orders [6]. Take-Two Interactive\u2019s CEO has stated that preorders are \"far in excess\" of expectations [6]. INSUFFICIENT EVIDENCE: The exact number of pre-orders is not officially disclosed by Rockstar Games or Take-Two Interactive [2][6]."
+   },
+   {
+    "id": "Q052",
+    "declined": false,
+    "seconds": 15.79,
+    "number_recall": 1.0,
+    "term_recall": 0.182,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA VI generated $3.79 billion in the first 24 hours [1][3][5][6]. Newzoo projected cumulative global first-week sales anywhere between $3.3 billion and $5.2 billion [2]. Therefore, the passages state that GTA VI made $3.79 billion, but also suggest a potential range of $3.3 to $5.2 billion for the first week [2]."
+   },
+   {
+    "id": "Q053",
+    "declined": false,
+    "seconds": 13.2,
+    "number_recall": 0.0,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two anticipates capital expenditures to be approximately $290.0 for fiscal year 2027 [5]. However, passage [6] states that Take-Two anticipates capital expenditures to be $200.0 for fiscal year 2027."
+   },
+   {
+    "id": "Q055",
+    "declined": false,
+    "seconds": 11.53,
+    "number_recall": 0.4,
+    "term_recall": 0.222,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA VI pre-orders have reached an estimated $1 billion in total across PlayStation and Xbox platforms [1][5]. PlayStation accounted for 75% of these pre-order sales [5]."
+   },
+   {
+    "id": "Q056",
+    "declined": false,
+    "seconds": 25.33,
+    "number_recall": 1.0,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA V has sold nearly 235 million units [1][6]. However, passage [8] states that over 220 million units have been sold-in to date."
+   },
+   {
+    "id": "Q057",
+    "declined": false,
+    "seconds": 15.78,
+    "number_recall": 1.0,
+    "term_recall": 0.222,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The GamesIndustry.biz report initially stated the release date was November 26, 2026 [1]. However, the date was later corrected to November 19, 2026 [1]. Multiple sources, including GamesIndustry.biz [2], The Game Business [3], and GameSpot [4], confirm the release date is now November 19, 2026."
+   },
+   {
+    "id": "Q058",
+    "declined": true,
+    "seconds": 35.72,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q059",
+    "declined": true,
+    "seconds": 12.28,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q060",
+    "declined": false,
+    "seconds": 11.8,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA VI is slated to release on PS5 and Xbox Series X and S on May 26, 2026 [2]. A PC version has not yet been announced [2]. INSUFFICIENT EVIDENCE: Whether GTA VI will be released on PC is currently unknown."
+   },
+   {
+    "id": "Q062",
+    "declined": true,
+    "seconds": 10.91,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q063",
+    "declined": true,
+    "seconds": 11.66,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q065",
+    "declined": false,
+    "seconds": 9.9,
+    "number_recall": null,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s stock price fell by nearly $30 per share in after-hours trading [1]. It has since rebounded [1]."
+   },
+   {
+    "id": "Q066",
+    "declined": false,
+    "seconds": 15.11,
+    "number_recall": 0.5,
+    "term_recall": 0.429,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Viewers spent a total of 118 million hours watching live broadcasts of *GTA 6* within 26 hours of its release [1]."
+   },
+   {
+    "id": "Q068",
+    "declined": true,
+    "seconds": 8.47,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   }
+  ],
+  "agent: warm start, no PoolRank": [
+   {
+    "id": "Q001",
+    "declined": false,
+    "seconds": 17.7,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's Net Bookings in the second quarter of fiscal 2027 were $1.60 billion [1][2][3]. This represents an 18% decrease compared to the prior year [2][3]. Recurring consumer spending decreased 9% and accounted for 81% of total Net Bookings [1].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q004",
+    "declined": true,
+    "seconds": 48.4,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q006",
+    "declined": false,
+    "seconds": 15.3,
+    "number_recall": 0.5,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive recorded goodwill impairment charges of $3,545.2 in fiscal year 2025 [1][4][5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q007",
+    "declined": false,
+    "seconds": 16.7,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two announced $3.79 billion in day-one retail sales for Grand Theft Auto VI [1][2]. This figure is based on a company estimate through the end of November 19, worldwide [2]. However, Sensor Tower estimated $2.36 billion, creating a $1.43 billion gap that has not been explained [2].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q008",
+    "declined": true,
+    "seconds": 31.8,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q009",
+    "declined": true,
+    "seconds": 21.3,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 2,
+    "answers": 1,
+    "actions": [
+     "warm_start",
+     "search",
+     "search",
+     "decline"
+    ]
+   },
+   {
+    "id": "Q010",
+    "declined": false,
+    "seconds": 62.5,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Grand Theft Auto V has sold-in over 220 million units worldwide [1].",
+    "status": "answered_after_retry",
+    "tool_steps": 3,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "search",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q011",
+    "declined": false,
+    "seconds": 41.9,
+    "number_recall": 0.5,
+    "term_recall": 0.667,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Net Bookings from recurrent consumer spending decreased 9% in Q2 FY2027 [2][4]. Passage states recurrent consumer spending decreased 5%, while passage initially guided for a 5% decrease [1][7]. Passage also states the guidance was for a 5% decrease, but the actual result was a 9% decrease [2][2].",
+    "status": "answered_after_retry",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q012",
+    "declined": false,
+    "seconds": 11.6,
+    "number_recall": 0.333,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's total Net Bookings for fiscal year 2025 were $5.65 billion [2].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q013",
+    "declined": true,
+    "seconds": 76.1,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 3,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "search",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q014",
+    "declined": false,
+    "seconds": 14.7,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's Net Bookings in Q1 fiscal 2027 were $1.39 billion [2][5]. This was \"slightly above Company's guidance range\" [2][5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q015",
+    "declined": false,
+    "seconds": 12.0,
+    "number_recall": 1.0,
+    "term_recall": 0.714,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two planned approximately $290 million in capital expenditures for fiscal year 2027 [4][5][6]. This amount was raised due to a planned real estate purchase [4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q016",
+    "declined": false,
+    "seconds": 9.4,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two had 12,909 full-time employees as of March 31, 2026 [5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q018",
+    "declined": false,
+    "seconds": 12.6,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Lainie Goldstein is Take-Two's Chief Financial Officer [1][2][3]. She has been with Take-Two for 21 years or 22 years [1][2][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q019",
+    "declined": false,
+    "seconds": 12.8,
+    "number_recall": null,
+    "term_recall": 0.625,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Strauss Zelnick is the Chairman and Chief Executive Officer of Take-Two Interactive Software, Inc [1][7][8].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q020",
+    "declined": false,
+    "seconds": 14.3,
+    "number_recall": 0.0,
+    "term_recall": 0.455,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two agreed to buy Gearbox from Embracer Group AB [2][3][5]. The purchase price is $460.0, consisting of newly issued shares of Take-Two common stock [2][3][2].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q022",
+    "declined": true,
+    "seconds": 35.2,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 2,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q024",
+    "declined": false,
+    "seconds": 14.5,
+    "number_recall": 1.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "GTA VI was moved to May 26, 2026 [1][2][3]. Rockstar Games announced this delay on May 2, 2025 [3][4]. Strauss Zelnick, the boss of Take-Two, previously expressed confidence about a fall 2025 release [6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q025",
+    "declined": false,
+    "seconds": 17.2,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two initially stated GTA VI would release on May 26, 2026 [1][2][4]. Following the November 2025 delay, Take-Two then announced a release date of November 19, 2026 [1][2][3]. This represents a six-month delay from the previously set May 2026 release date [2][6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q027",
+    "declined": false,
+    "seconds": 79.0,
+    "number_recall": 0.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's development studio staff headcount was 9,639 as of March 31, 2024 [1][2][3]. As of March 31, 2026, the headcount was 9,998 [1][2][3].",
+    "status": "answered_after_retry",
+    "tool_steps": 4,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "calculate",
+     "calculate",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q028",
+    "declined": false,
+    "seconds": 14.5,
+    "number_recall": 1.0,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Net Bookings in Q2 FY2026 were $1.96 billion [3][5]. This represents a 33% growth compared to $1.47 billion during last year\u2019s fiscal second quarter [3][5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q029",
+    "declined": false,
+    "seconds": 30.7,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Grand Theft Auto VI development began \"in earnest\" in 2020 [2]. Take-Two CEO David Carcasole stated this in a news article [2].",
+    "status": "answered_after_retry",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q031",
+    "declined": false,
+    "seconds": 13.4,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Sid Meier's Civilization VII was scheduled to release on February 11, 2025 [3][4][5]. Prior to its release, it ranked #4 globally on Steam with 1.9M wishlists [4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q032",
+    "declined": true,
+    "seconds": 55.2,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 3,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "compare",
+     "investigate",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q034",
+    "declined": true,
+    "seconds": 54.6,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q035",
+    "declined": false,
+    "seconds": 15.2,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Demand for GTA VI was described as \"unprecedented\" [4]. Pre-orders were tracking \"far in excess of our initial expectations\" [1][2][3]. Initial demand generated by pre-orders \"outpaced historical benchmarks for the series\" [6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q036",
+    "declined": false,
+    "seconds": 11.8,
+    "number_recall": null,
+    "term_recall": 0.182,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Sensor Tower estimates video game sales based on in-app purchase revenue, combined App Store and Google Play data [1][2][3]. The estimates are derived from Sensor Tower Game Intelligence [1][2][3]. Sensor Tower estimates Grand Theft Auto VI pre-orders have reached $1 billion and 10.31 million units net of returns [6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q037",
+    "declined": false,
+    "seconds": 58.6,
+    "number_recall": 1.0,
+    "term_recall": 0.571,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two reports $3.79 billion in day-one retail sales, while Sensor Tower estimates $2.36 billion [1][6]. This creates a $1.43 billion gap that neither side has explained [1][6].",
+    "status": "answered_after_retry",
+    "tool_steps": 2,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q038",
+    "declined": true,
+    "seconds": 71.1,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 3,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "read",
+     "compare",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q039",
+    "declined": true,
+    "seconds": 74.8,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 3,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "calculate",
+     "calculate",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q042",
+    "declined": true,
+    "seconds": 65.6,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 2,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q043",
+    "declined": false,
+    "seconds": 21.5,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two held its Q4 fiscal 2025 earnings call on May 15, 2025 [1][3][4]. Sources,,,,, and all state this date, indicating agreement [1][2][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q044",
+    "declined": false,
+    "seconds": 12.9,
+    "number_recall": 1.0,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Outlets reported a new release date of May 26, 2026 for GTA VI on May 2, 2025 [1][2][3]. This date was announced in an official statement by Rockstar Games [2]. A PC version has not yet been announced [6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q045",
+    "declined": false,
+    "seconds": 13.4,
+    "number_recall": 0.2,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's GAAP net revenue fell 15.4% [1][6]. The GAAP net revenue was $1.5 billion, down from $1.77 billion in the prior year [2].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q047",
+    "declined": false,
+    "seconds": 15.9,
+    "number_recall": 1.0,
+    "term_recall": 0.214,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Recurrent consumer spending decreased in Q2 FY2027 [1][2][3]. Net Bookings from recurrent consumer spending decreased 9% [1][5]. Recurrent consumer spending decreased 5% on a GAAP basis [3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q048",
+    "declined": false,
+    "seconds": 17.5,
+    "number_recall": 0.2,
+    "term_recall": 0.545,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive beat the Zacks Consensus Estimate for adjusted earnings in Q2 FY2027 [1]. However, they missed the consensus for Net Bookings by 3.6% [1][2][3]. GAAP net revenues also fell short of expectations, decreasing to $1.50 billion from $1.77 billion [1].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q051",
+    "declined": false,
+    "seconds": 14.9,
+    "number_recall": 0.333,
+    "term_recall": 0.375,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Grand Theft Auto VI has crossed $1 billion in estimated digital presales, with approximately 10.31 million digital copies sold [2]. Sensor Tower estimates PlayStation accounts for 75% of these pre-orders [6]. Take-Two Interactive\u2019s CEO has stated that preorders are \"far in excess\" of expectations [6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q052",
+    "declined": false,
+    "seconds": 66.2,
+    "number_recall": 1.0,
+    "term_recall": 0.364,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive reported $3.79 billion in day-one retail sales for GTA 6 [1][2][5]. Newzoo projected cumulative global sales through the first week between $3.3 billion and $5.2 billion [3].",
+    "status": "answered_after_retry",
+    "tool_steps": 3,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "read",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q053",
+    "declined": true,
+    "seconds": 39.9,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q055",
+    "declined": false,
+    "seconds": 40.3,
+    "number_recall": 0.4,
+    "term_recall": 0.556,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Sensor Tower estimates Grand Theft Auto VI pre-orders have reached $1 billion in total, with PlayStation accounting for 75% of sales [1][6][8]. This means PlayStation pre-orders accounted for roughly $750 million [1][6][8]. The total number of units pre-ordered is estimated at 10.31 million [1][6][8].",
+    "status": "answered_after_retry",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q056",
+    "declined": true,
+    "seconds": 79.0,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 5,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "read",
+     "search",
+     "investigate",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q057",
+    "declined": false,
+    "seconds": 15.9,
+    "number_recall": 1.0,
+    "term_recall": 0.111,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The GamesIndustry.biz report initially stated the release date was November 26, 2026 [1][2][3]. Multiple sources, including GamesIndustry.biz, The Game Business, and GameSpot, confirm the release date is now November 19, 2026 [2][3][4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q058",
+    "declined": false,
+    "seconds": 17.3,
+    "number_recall": 0.5,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive reported Q2 FY2027 Net Bookings of $1.60 billion [1][4]. GamesIndustry.biz also reported Q2 Net Bookings of $1.60 billion [3]. Therefore, Take-Two and GamesIndustry.biz agree on the Q2 FY2027 Net Bookings [1][3][4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q059",
+    "declined": true,
+    "seconds": 46.7,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 3,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "search",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q060",
+    "declined": true,
+    "seconds": 67.4,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 5,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "investigate",
+     "search",
+     "read",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q062",
+    "declined": true,
+    "seconds": 18.9,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 1,
+    "actions": [
+     "warm_start",
+     "search",
+     "decline"
+    ]
+   },
+   {
+    "id": "Q063",
+    "declined": true,
+    "seconds": 20.2,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 1,
+    "actions": [
+     "warm_start",
+     "search",
+     "decline"
+    ]
+   },
+   {
+    "id": "Q065",
+    "declined": false,
+    "seconds": 44.5,
+    "number_recall": null,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two's stock price initially fell by nearly $30 per share in after-hours trading [1]. However, the stock price has since rebounded [1].",
+    "status": "answered_after_retry",
+    "tool_steps": 2,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q066",
+    "declined": true,
+    "seconds": 23.5,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 2,
+    "answers": 1,
+    "actions": [
+     "warm_start",
+     "search",
+     "investigate",
+     "decline"
+    ]
+   },
+   {
+    "id": "Q068",
+    "declined": true,
+    "seconds": 51.9,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 5,
+    "answers": 1,
+    "actions": [
+     "warm_start",
+     "search",
+     "search",
+     "search",
+     "read",
+     "search",
+     "decline"
+    ]
+   }
+  ]
+ }
+}

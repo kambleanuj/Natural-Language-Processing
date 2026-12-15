@@ -1,0 +1,3524 @@
+{
+ "warm_start": false,
+ "poolrank": true,
+ "system": "pipeline",
+ "label": "LATER LOOK at the test set",
+ "llm": "gemma3:4b",
+ "summary": {
+  "pipeline (live)": {
+   "n": 50,
+   "n_answerable": 45,
+   "n_not_answerable": 5,
+   "number_recall": 0.576,
+   "term_recall": 0.484,
+   "number_recall_all": 0.31,
+   "term_recall_all": 0.282,
+   "all_numbers_right": 0.179,
+   "supported_share": null,
+   "verifier_pass_rate_answered": 0,
+   "false_abstention_rate": 0.4,
+   "correct_declines": "4/5",
+   "median_seconds": 5.0,
+   "p90_seconds": 8.6,
+   "answerable_shown": "27/45",
+   "shown_all_numbers": 7,
+   "shown_no_numbers": 4,
+   "mean_number_recall_among_shown": 0.576
+  },
+  "pipeline: TriGate balanced": {
+   "n": 50,
+   "n_answerable": 45,
+   "n_not_answerable": 5,
+   "number_recall": 0.567,
+   "term_recall": 0.438,
+   "number_recall_all": 0.326,
+   "term_recall_all": 0.265,
+   "all_numbers_right": 0.2,
+   "supported_share": null,
+   "verifier_pass_rate_answered": 0,
+   "false_abstention_rate": 0.378,
+   "correct_declines": "4/5",
+   "median_seconds": 4.88,
+   "p90_seconds": 8.76,
+   "answerable_shown": "28/45",
+   "shown_all_numbers": 8,
+   "shown_no_numbers": 4,
+   "mean_number_recall_among_shown": 0.567
+  },
+  "pipeline: draft, no gate": {
+   "n": 50,
+   "n_answerable": 45,
+   "n_not_answerable": 5,
+   "number_recall": 0.544,
+   "term_recall": 0.417,
+   "number_recall_all": 0.462,
+   "term_recall_all": 0.359,
+   "all_numbers_right": 0.3,
+   "supported_share": null,
+   "verifier_pass_rate_answered": 0,
+   "false_abstention_rate": 0.133,
+   "correct_declines": "3/5",
+   "median_seconds": 1.67,
+   "p90_seconds": 2.76,
+   "answerable_shown": "39/45",
+   "shown_all_numbers": 12,
+   "shown_no_numbers": 7,
+   "mean_number_recall_among_shown": 0.544
+  },
+  "pipeline: old verifier + short fix": {
+   "n": 50,
+   "n_answerable": 45,
+   "n_not_answerable": 5,
+   "number_recall": 0.585,
+   "term_recall": 0.463,
+   "number_recall_all": 0.404,
+   "term_recall_all": 0.326,
+   "all_numbers_right": 0.262,
+   "supported_share": null,
+   "verifier_pass_rate_answered": 0,
+   "false_abstention_rate": 0.289,
+   "correct_declines": "3/5",
+   "median_seconds": 4.13,
+   "p90_seconds": 8.76,
+   "answerable_shown": "32/45",
+   "shown_all_numbers": 11,
+   "shown_no_numbers": 5,
+   "mean_number_recall_among_shown": 0.585
+  },
+  "agent: warm start, no PoolRank": {
+   "n": 50,
+   "n_answerable": 45,
+   "n_not_answerable": 5,
+   "number_recall": 0.572,
+   "term_recall": 0.483,
+   "number_recall_all": 0.357,
+   "term_recall_all": 0.314,
+   "all_numbers_right": 0.225,
+   "supported_share": null,
+   "verifier_pass_rate_answered": 0,
+   "false_abstention_rate": 0.333,
+   "correct_declines": "4/5",
+   "median_seconds": 8.75,
+   "p90_seconds": 19.8,
+   "answerable_shown": "30/45",
+   "shown_all_numbers": 9,
+   "shown_no_numbers": 4,
+   "mean_number_recall_among_shown": 0.572
+  }
+ },
+ "agent_actions": {
+  "stage1": 50,
+  "stage2": 30
+ },
+ "agent_status": {
+  "answered": 20,
+  "abstained": 22,
+  "answered_after_retry": 8
+ },
+ "agent_mean_tool_steps": 0.0,
+ "rows": {
+  "pipeline (live)": [
+   {
+    "id": "Q001",
+    "declined": false,
+    "seconds": 5.4,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$1.60 billion, $1.6 billion, $1.6 billion, $1.60 billion, $1.60 billion [1][2][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q004",
+    "declined": true,
+    "seconds": 7.7,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q006",
+    "declined": false,
+    "seconds": 3.7,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$3,545.2 and $1,203.1 [1][3][5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q007",
+    "declined": true,
+    "seconds": 7.0,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q008",
+    "declined": true,
+    "seconds": 5.7,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q009",
+    "declined": true,
+    "seconds": 3.4,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q010",
+    "declined": true,
+    "seconds": 4.6,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q011",
+    "declined": false,
+    "seconds": 3.3,
+    "number_recall": 0.5,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Recurrent consumer spending decreased 9%, and decreased 5% [2][1].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q012",
+    "declined": false,
+    "seconds": 3.8,
+    "number_recall": 0.667,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$5.65 billion and $5.9 to $6.0 billion [2][2].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q013",
+    "declined": true,
+    "seconds": 8.6,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q014",
+    "declined": false,
+    "seconds": 4.2,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s Net Bookings in Q1 fiscal 2027 were $1.39 billion, slightly above the Company\u2019s guidance range [2][6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q015",
+    "declined": false,
+    "seconds": 4.0,
+    "number_recall": 0.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive planned for approximately $290.0 million in capital expenditures for fiscal 2027 [1][4]. This was raised from a prior forecast due to a planned real estate purchase [4][4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q016",
+    "declined": false,
+    "seconds": 2.7,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "12,909 [5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q018",
+    "declined": false,
+    "seconds": 6.5,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Lainie Goldstein [2][3][4].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q019",
+    "declined": false,
+    "seconds": 3.4,
+    "number_recall": null,
+    "term_recall": 0.25,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Strauss Zelnick [1].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q020",
+    "declined": false,
+    "seconds": 4.3,
+    "number_recall": 0.0,
+    "term_recall": 0.455,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two agreed to buy Gearbox from Embracer Group AB [2][3][5]. The base price was $460.0, consisting of newly issued shares of Take-Two common stock [2][3][5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q022",
+    "declined": true,
+    "seconds": 3.7,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q024",
+    "declined": false,
+    "seconds": 2.7,
+    "number_recall": 1.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "May 26, 2026 [1][2][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q025",
+    "declined": false,
+    "seconds": 7.1,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two stated that Grand Theft Auto VI was planned for release on November 19, 2026,, [4][5][7].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q027",
+    "declined": false,
+    "seconds": 5.2,
+    "number_recall": 0.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The full-time headcount increased from 8,894 to 9,639 and then to 10,096 [3][3][7].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q028",
+    "declined": true,
+    "seconds": 6.7,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q029",
+    "declined": false,
+    "seconds": 6.7,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "According to Strauss Zelnick, development on GTA VI only began \"in earnest\" in 2020 [1]. The Rockstar Games announcement states that the game was planned for release on May 26, 2026 [2].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q031",
+    "declined": false,
+    "seconds": 3.7,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "February 11, 2025, February 11, 2025, February 11, 2025 [1][3][4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q032",
+    "declined": false,
+    "seconds": 5.2,
+    "number_recall": null,
+    "term_recall": 0.889,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The team needed additional time to finish the game with the high level of polish players expect and deserve [6]. Strauss Zelnick was confident in the date [6].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q034",
+    "declined": true,
+    "seconds": 14.4,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q035",
+    "declined": false,
+    "seconds": 5.0,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Pre-orders were tracking far in excess of initial expectations, and pre-order momentum for \u2018GTA VI\u2019 continues at an \u201cunprecedented level\u201d [3][4]. Sensor Tower estimates put total digital copies sold at approximately 10.31 million across PlayStation and Xbox platforms [1]. The figures are third-party estimates, not official revenue disclosures [1][6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q036",
+    "declined": false,
+    "seconds": 7.3,
+    "number_recall": null,
+    "term_recall": 0.182,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Sensor Tower estimates video game sales based on in-app purchase revenue, combined App Store and Google Play data from April 2022-March 2023 [1][2][3].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q037",
+    "declined": true,
+    "seconds": 5.0,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q038",
+    "declined": false,
+    "seconds": 6.1,
+    "number_recall": 0.333,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "No, Take-Two\u2019s Q2 FY2027 Net Bookings of $1.6 billion did not meet the guidance of $8 billion to $8.2 billion given in August 2026 [1][2][4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q039",
+    "declined": true,
+    "seconds": 8.5,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q042",
+    "declined": true,
+    "seconds": 12.6,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q043",
+    "declined": false,
+    "seconds": 4.4,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive held its Q4 fiscal 2025 earnings call on May 15, 2025 [1][3][6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q044",
+    "declined": false,
+    "seconds": 3.0,
+    "number_recall": 1.0,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "March 26, 2026, May 26, 2026 [2][1][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q045",
+    "declined": true,
+    "seconds": 6.9,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q047",
+    "declined": false,
+    "seconds": 3.4,
+    "number_recall": 1.0,
+    "term_recall": 0.143,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Recurrent consumer spending decreased 9%, and decreased 5% on a GAAP basis [2][3][5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q048",
+    "declined": true,
+    "seconds": 12.8,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q051",
+    "declined": false,
+    "seconds": 12.5,
+    "number_recall": 0.5,
+    "term_recall": 0.438,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Based on the evidence passages: [1][2][3]. Sensor Tower estimates Grand Theft Auto VI pre-orders have reached $1 billion and 10.31 million units net of returns, with PlayStation accounting for 75% of sales.\n*   Take-Two CEO stated pre-orders are \u2018far in excess\u2019 of expectations.\n*   Circana Physical & Digital Retail Tracking, December 2023 11 [7][7][8]. Therefore, approximately 10.31 million units were pre-ordered, with a value of $1 billion [7].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q052",
+    "declined": true,
+    "seconds": 6.9,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q053",
+    "declined": true,
+    "seconds": 9.1,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q055",
+    "declined": false,
+    "seconds": 8.6,
+    "number_recall": 0.6,
+    "term_recall": 0.222,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Based on passages, and, PlayStation pre-orders earned approximately $1 billion and 10.31 million units net of returns, with PlayStation accounting for 75% of sales [2][5][8].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q056",
+    "declined": true,
+    "seconds": 5.4,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q057",
+    "declined": false,
+    "seconds": 2.5,
+    "number_recall": 0.0,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Yes [1][2][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q058",
+    "declined": false,
+    "seconds": 4.8,
+    "number_recall": 0.5,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "No, Take-Two and GamesIndustry.biz disagree on Q2 FY2027 Net Bookings. states Take-Two\u2019s net bookings were $1.60 billion, while states they were $1.60 billion. also states Take-Two\u2019s net bookings were $1.60 billion [1][3][6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q059",
+    "declined": false,
+    "seconds": 3.3,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$3.35 billion to $3.50 billion, $1.76 billion a year earlier [1][2][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "stage1"
+    ]
+   },
+   {
+    "id": "Q060",
+    "declined": true,
+    "seconds": 3.2,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q062",
+    "declined": true,
+    "seconds": 4.4,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q063",
+    "declined": true,
+    "seconds": 3.2,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q065",
+    "declined": false,
+    "seconds": 6.8,
+    "number_recall": null,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s stock price fell by nearly $30 per share in after-hours trading [1].",
+    "status": "answered_after_retry",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q066",
+    "declined": true,
+    "seconds": 4.9,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   },
+   {
+    "id": "Q068",
+    "declined": true,
+    "seconds": 2.4,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 0,
+    "answers": 2,
+    "actions": [
+     "stage1",
+     "stage2"
+    ]
+   }
+  ],
+  "pipeline: TriGate balanced": [
+   {
+    "id": "Q001",
+    "declined": false,
+    "seconds": 3.5,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$1.60 billion, $1.6 billion, $1.6 billion, $1.60 billion, $1.60 billion [1][2][3].",
+    "stage": 1,
+    "gate_score": 0.878,
+    "score1": 0.878
+   },
+   {
+    "id": "Q004",
+    "declined": true,
+    "seconds": 7.27,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.315,
+    "score1": 0.182
+   },
+   {
+    "id": "Q006",
+    "declined": false,
+    "seconds": 3.71,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$3,545.2 and $1,203.1 [1][3][5].",
+    "stage": 1,
+    "gate_score": 0.746,
+    "score1": 0.746
+   },
+   {
+    "id": "Q007",
+    "declined": true,
+    "seconds": 6.83,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.329,
+    "score1": 0.427
+   },
+   {
+    "id": "Q008",
+    "declined": true,
+    "seconds": 4.77,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.134,
+    "score1": 0.0
+   },
+   {
+    "id": "Q009",
+    "declined": true,
+    "seconds": 3.22,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.0,
+    "score1": 0.0
+   },
+   {
+    "id": "Q010",
+    "declined": true,
+    "seconds": 5.99,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.216,
+    "score1": 0.324
+   },
+   {
+    "id": "Q011",
+    "declined": false,
+    "seconds": 3.27,
+    "number_recall": 0.5,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Recurrent consumer spending decreased 9%, and decreased 5% [2][1].",
+    "stage": 1,
+    "gate_score": 0.581,
+    "score1": 0.581
+   },
+   {
+    "id": "Q012",
+    "declined": false,
+    "seconds": 3.82,
+    "number_recall": 0.667,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$5.65 billion and $5.9 to $6.0 billion [2][2].",
+    "stage": 1,
+    "gate_score": 0.895,
+    "score1": 0.895
+   },
+   {
+    "id": "Q013",
+    "declined": true,
+    "seconds": 8.16,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.38,
+    "score1": 0.032
+   },
+   {
+    "id": "Q014",
+    "declined": false,
+    "seconds": 4.22,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s Net Bookings in Q1 fiscal 2027 were $1.39 billion, slightly above the Company\u2019s guidance range [2][6].",
+    "stage": 1,
+    "gate_score": 0.782,
+    "score1": 0.782
+   },
+   {
+    "id": "Q015",
+    "declined": false,
+    "seconds": 3.97,
+    "number_recall": 0.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive planned for approximately $290.0 million in capital expenditures for fiscal 2027 [1][4]. This was raised from a prior forecast due to a planned real estate purchase [4][4].",
+    "stage": 1,
+    "gate_score": 0.84,
+    "score1": 0.84
+   },
+   {
+    "id": "Q016",
+    "declined": false,
+    "seconds": 2.65,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "12,909 [5].",
+    "stage": 1,
+    "gate_score": 0.746,
+    "score1": 0.746
+   },
+   {
+    "id": "Q018",
+    "declined": false,
+    "seconds": 4.71,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Lainie Goldstein [5].",
+    "stage": 2,
+    "gate_score": 0.862,
+    "score1": 0.382
+   },
+   {
+    "id": "Q019",
+    "declined": false,
+    "seconds": 3.4,
+    "number_recall": null,
+    "term_recall": 0.25,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Strauss Zelnick [1].",
+    "stage": 1,
+    "gate_score": 0.584,
+    "score1": 0.584
+   },
+   {
+    "id": "Q020",
+    "declined": false,
+    "seconds": 4.33,
+    "number_recall": 0.0,
+    "term_recall": 0.455,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two agreed to buy Gearbox from Embracer Group AB [2][3][5]. The base price was $460.0, consisting of newly issued shares of Take-Two common stock [2][3][5].",
+    "stage": 1,
+    "gate_score": 0.691,
+    "score1": 0.691
+   },
+   {
+    "id": "Q022",
+    "declined": true,
+    "seconds": 3.42,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.0,
+    "score1": 0.0
+   },
+   {
+    "id": "Q024",
+    "declined": false,
+    "seconds": 2.73,
+    "number_recall": 1.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "May 26, 2026 [1][2][3].",
+    "stage": 1,
+    "gate_score": 0.887,
+    "score1": 0.887
+   },
+   {
+    "id": "Q025",
+    "declined": false,
+    "seconds": 5.97,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "November 19, 2026 [1][2][5].",
+    "stage": 2,
+    "gate_score": 0.889,
+    "score1": 0.485
+   },
+   {
+    "id": "Q027",
+    "declined": false,
+    "seconds": 5.15,
+    "number_recall": 0.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The full-time headcount increased from 8,894 to 9,639 and then to 10,096 [3][3][7].",
+    "stage": 1,
+    "gate_score": 0.62,
+    "score1": 0.62
+   },
+   {
+    "id": "Q028",
+    "declined": true,
+    "seconds": 6.19,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.032,
+    "score1": 0.022
+   },
+   {
+    "id": "Q029",
+    "declined": false,
+    "seconds": 5.16,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "According to Take-Two boss Strauss Zelnick, development on GTA VI only began \u201cin earnest\u201d in 2020 [1][2][3].",
+    "stage": 2,
+    "gate_score": 0.518,
+    "score1": 0.0
+   },
+   {
+    "id": "Q031",
+    "declined": false,
+    "seconds": 3.7,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "February 11, 2025, February 11, 2025, February 11, 2025 [1][3][4].",
+    "stage": 1,
+    "gate_score": 0.762,
+    "score1": 0.762
+   },
+   {
+    "id": "Q032",
+    "declined": true,
+    "seconds": 7.21,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.219,
+    "score1": 0.0
+   },
+   {
+    "id": "Q034",
+    "declined": true,
+    "seconds": 12.37,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.171,
+    "score1": 0.336
+   },
+   {
+    "id": "Q035",
+    "declined": false,
+    "seconds": 5.0,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Pre-orders were tracking far in excess of initial expectations, and pre-order momentum for \u2018GTA VI\u2019 continues at an \u201cunprecedented level\u201d [3][4]. Sensor Tower estimates put total digital copies sold at approximately 10.31 million across PlayStation and Xbox platforms [1]. The figures are third-party estimates, not official revenue disclosures [1][6].",
+    "stage": 1,
+    "gate_score": 0.502,
+    "score1": 0.502
+   },
+   {
+    "id": "Q036",
+    "declined": false,
+    "seconds": 8.76,
+    "number_recall": null,
+    "term_recall": 0.182,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Sensor Tower estimates video game sales based on in-app purchase revenue, combined App Store and Google Play data [2][3][6].",
+    "stage": 2,
+    "gate_score": 0.937,
+    "score1": 0.465
+   },
+   {
+    "id": "Q037",
+    "declined": false,
+    "seconds": 6.91,
+    "number_recall": 0.333,
+    "term_recall": 0.143,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$1.43 billion [1][2][8].",
+    "stage": 2,
+    "gate_score": 0.668,
+    "score1": 0.092
+   },
+   {
+    "id": "Q038",
+    "declined": false,
+    "seconds": 6.16,
+    "number_recall": 0.333,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "No, Take-Two\u2019s Q2 FY2027 Net Bookings of $1.6 billion did not meet the guidance of $8 billion to $8.2 billion given in August 2026 [1][2][4].",
+    "stage": 1,
+    "gate_score": 0.863,
+    "score1": 0.863
+   },
+   {
+    "id": "Q039",
+    "declined": true,
+    "seconds": 7.9,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.02,
+    "score1": 0.069
+   },
+   {
+    "id": "Q042",
+    "declined": true,
+    "seconds": 12.47,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.093,
+    "score1": 0.104
+   },
+   {
+    "id": "Q043",
+    "declined": false,
+    "seconds": 4.36,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive held its Q4 fiscal 2025 earnings call on May 15, 2025 [1][3][6].",
+    "stage": 1,
+    "gate_score": 0.655,
+    "score1": 0.655
+   },
+   {
+    "id": "Q044",
+    "declined": false,
+    "seconds": 3.0,
+    "number_recall": 1.0,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "March 26, 2026, May 26, 2026 [2][1][3].",
+    "stage": 1,
+    "gate_score": 0.921,
+    "score1": 0.921
+   },
+   {
+    "id": "Q045",
+    "declined": true,
+    "seconds": 6.57,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.13,
+    "score1": 0.24
+   },
+   {
+    "id": "Q047",
+    "declined": false,
+    "seconds": 3.42,
+    "number_recall": 1.0,
+    "term_recall": 0.143,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Recurrent consumer spending decreased 9%, and decreased 5% on a GAAP basis [2][3][5].",
+    "stage": 1,
+    "gate_score": 0.807,
+    "score1": 0.807
+   },
+   {
+    "id": "Q048",
+    "declined": true,
+    "seconds": 15.18,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.498,
+    "score1": 0.156
+   },
+   {
+    "id": "Q051",
+    "declined": false,
+    "seconds": 9.05,
+    "number_recall": 0.5,
+    "term_recall": 0.125,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "According to,, and, there were approximately 10.31 million pre-orders and sales of GTA VI before launch, with an estimated total of over $1 billion. states that 32.5 million copies were sold before launch, but this includes the period after launch [1][2][6].",
+    "stage": 2,
+    "gate_score": 0.565,
+    "score1": 0.196
+   },
+   {
+    "id": "Q052",
+    "declined": true,
+    "seconds": 8.51,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.279,
+    "score1": 0.0
+   },
+   {
+    "id": "Q053",
+    "declined": true,
+    "seconds": 7.17,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.256,
+    "score1": 0.139
+   },
+   {
+    "id": "Q055",
+    "declined": false,
+    "seconds": 9.84,
+    "number_recall": 0.2,
+    "term_recall": 0.111,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "According to, GTA VI pre-orders had earned over $1 billion via pre-sales on PlayStation and Xbox by mid-November 2026 [1][2][3].",
+    "stage": 2,
+    "gate_score": 0.559,
+    "score1": 0.364
+   },
+   {
+    "id": "Q056",
+    "declined": false,
+    "seconds": 7.37,
+    "number_recall": 1.0,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Grand Theft Auto V has sold nearly 235 million units to date, and 220 million copies [1][2][1].",
+    "stage": 2,
+    "gate_score": 0.668,
+    "score1": 0.172
+   },
+   {
+    "id": "Q057",
+    "declined": false,
+    "seconds": 2.46,
+    "number_recall": 0.0,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Yes [1][2][3].",
+    "stage": 1,
+    "gate_score": 0.891,
+    "score1": 0.891
+   },
+   {
+    "id": "Q058",
+    "declined": false,
+    "seconds": 4.77,
+    "number_recall": 0.5,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "No, Take-Two and GamesIndustry.biz disagree on Q2 FY2027 Net Bookings. states Take-Two\u2019s net bookings were $1.60 billion, while states they were $1.60 billion. also states Take-Two\u2019s net bookings were $1.60 billion [1][3][6].",
+    "stage": 1,
+    "gate_score": 0.886,
+    "score1": 0.886
+   },
+   {
+    "id": "Q059",
+    "declined": false,
+    "seconds": 3.27,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$3.35 billion to $3.50 billion, $1.76 billion a year earlier [1][2][3].",
+    "stage": 1,
+    "gate_score": 0.508,
+    "score1": 0.508
+   },
+   {
+    "id": "Q060",
+    "declined": true,
+    "seconds": 2.81,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.0,
+    "score1": 0.0
+   },
+   {
+    "id": "Q062",
+    "declined": true,
+    "seconds": 7.17,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.037,
+    "score1": 0.04
+   },
+   {
+    "id": "Q063",
+    "declined": true,
+    "seconds": 3.35,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.0,
+    "score1": 0.0
+   },
+   {
+    "id": "Q065",
+    "declined": false,
+    "seconds": 6.1,
+    "number_recall": null,
+    "term_recall": 0.2,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s stock price took a beating after the news was announced, falling by nearly $30 per share in after-hours trading [1].",
+    "stage": 2,
+    "gate_score": 0.584,
+    "score1": 0.374
+   },
+   {
+    "id": "Q066",
+    "declined": true,
+    "seconds": 4.16,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.22,
+    "score1": 0.0
+   },
+   {
+    "id": "Q068",
+    "declined": true,
+    "seconds": 2.28,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "stage": 2,
+    "gate_score": 0.0,
+    "score1": 0.0
+   }
+  ],
+  "pipeline: draft, no gate": [
+   {
+    "id": "Q001",
+    "declined": false,
+    "seconds": 2.03,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$1.60 billion [1], $1.6 billion [2], $1.6 billion [3], $1.60 billion [4], $1.60 billion [6]"
+   },
+   {
+    "id": "Q004",
+    "declined": false,
+    "seconds": 1.8,
+    "number_recall": 1.0,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$8 billion to $8.2 billion [1][2][3][4][5][6][7]"
+   },
+   {
+    "id": "Q006",
+    "declined": false,
+    "seconds": 1.76,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$3,545.2 [1, 3] and $1,203.1 [5]"
+   },
+   {
+    "id": "Q007",
+    "declined": false,
+    "seconds": 1.49,
+    "number_recall": 1.0,
+    "term_recall": 0.2,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$3.79 billion [1]"
+   },
+   {
+    "id": "Q008",
+    "declined": true,
+    "seconds": 1.29,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q009",
+    "declined": true,
+    "seconds": 1.46,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q010",
+    "declined": false,
+    "seconds": 1.27,
+    "number_recall": 1.0,
+    "term_recall": 0.667,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "220 million units [1][4]"
+   },
+   {
+    "id": "Q011",
+    "declined": false,
+    "seconds": 1.8,
+    "number_recall": 0.5,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Recurrent consumer spending decreased 9% [2], and decreased 5% [1]. INSUFFICIENT EVIDENCE: <The difference is missing>; [2][1]"
+   },
+   {
+    "id": "Q012",
+    "declined": false,
+    "seconds": 1.83,
+    "number_recall": 0.667,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$5.65 billion [2] and $5.9 to $6.0 billion [2]."
+   },
+   {
+    "id": "Q013",
+    "declined": false,
+    "seconds": 1.88,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$6.72 billion [4] and $8.0 to $8.2 billion [2][4]."
+   },
+   {
+    "id": "Q014",
+    "declined": false,
+    "seconds": 2.21,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s Net Bookings in Q1 fiscal 2027 were $1.39 billion, slightly above the Company\u2019s guidance range [2][6]."
+   },
+   {
+    "id": "Q015",
+    "declined": false,
+    "seconds": 2.17,
+    "number_recall": 0.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive planned for approximately $290.0 million in capital expenditures for fiscal 2027 [1, 4]. This was raised from a prior forecast due to a planned real estate purchase [4]. [4]"
+   },
+   {
+    "id": "Q016",
+    "declined": false,
+    "seconds": 1.25,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "12,909 [5]"
+   },
+   {
+    "id": "Q018",
+    "declined": false,
+    "seconds": 0.95,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "LAINIE GOLDSTEIN is the Chief Financial Officer [2][3][4][5][6]."
+   },
+   {
+    "id": "Q019",
+    "declined": false,
+    "seconds": 1.63,
+    "number_recall": null,
+    "term_recall": 0.25,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Strauss Zelnick [1]."
+   },
+   {
+    "id": "Q020",
+    "declined": false,
+    "seconds": 2.16,
+    "number_recall": 0.0,
+    "term_recall": 0.455,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two agreed to buy Gearbox from Embracer Group AB [2][3][5]. The base price was $460.0, consisting of newly issued shares of Take-Two common stock [2][3][5]."
+   },
+   {
+    "id": "Q022",
+    "declined": true,
+    "seconds": 1.46,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q024",
+    "declined": false,
+    "seconds": 1.36,
+    "number_recall": 1.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "May 26, 2026 [1][2][3][4][5]"
+   },
+   {
+    "id": "Q025",
+    "declined": false,
+    "seconds": 1.39,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "November 19, 2026 [1][2][3][6]"
+   },
+   {
+    "id": "Q027",
+    "declined": false,
+    "seconds": 2.62,
+    "number_recall": 0.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The full-time headcount increased from 8,894 [3] to 9,639 [3] and then to 10,096 [7]. [1][3][7]"
+   },
+   {
+    "id": "Q028",
+    "declined": false,
+    "seconds": 1.57,
+    "number_recall": 0.0,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$1,601 [2]"
+   },
+   {
+    "id": "Q029",
+    "declined": true,
+    "seconds": 1.53,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q031",
+    "declined": false,
+    "seconds": 1.93,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "February 11, 2025 [1], February 11, 2025 [3], February 11, 2025 [4]"
+   },
+   {
+    "id": "Q032",
+    "declined": true,
+    "seconds": 1.07,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q034",
+    "declined": false,
+    "seconds": 3.7,
+    "number_recall": 1.0,
+    "term_recall": 0.6,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Several factors contributed to the year-over-year drop in Take-Two\u2019s Net Bookings in Q2 FY2027 [1][3][4][6]. The primary reasons cited are a high base effect resulting from consecutive major title releases during the same period last year [6], a 9% decline in recurrent consumer spending [6], and declines in revenue from franchises such as \u2018Borderlands\u2019, \u2018Mafia\u2019, and \u2018NBA 2K\u2019 [6]. Additionally, the launch of NBA 2K27 missed its forecast [3][4]. [1]"
+   },
+   {
+    "id": "Q035",
+    "declined": false,
+    "seconds": 2.76,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Pre-orders were tracking far in excess of initial expectations [3], and pre-order momentum for \u2018GTA VI\u2019 continues at an \u201cunprecedented level\u201d [4]. Sensor Tower estimates put total digital copies sold at approximately 10.31 million across PlayStation and Xbox platforms [1]. The figures are third-party estimates, not official revenue disclosures [1]. [6]"
+   },
+   {
+    "id": "Q036",
+    "declined": false,
+    "seconds": 2.18,
+    "number_recall": null,
+    "term_recall": 0.182,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Sensor Tower estimates video game sales based on in-app purchase revenue, combined App Store and Google Play data [1][2][3][4][5]. Sensor Tower estimates Grand Theft Auto VI pre-orders have reached $1 billion and 10.31 million units net of returns [6]. The data is based on Sensor tower Game Intelligence [1][2][3][4][5]."
+   },
+   {
+    "id": "Q037",
+    "declined": false,
+    "seconds": 1.6,
+    "number_recall": 0.333,
+    "term_recall": 0.143,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$1.43 billion [1][2]"
+   },
+   {
+    "id": "Q038",
+    "declined": false,
+    "seconds": 3.07,
+    "number_recall": 0.333,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "No, Take-Two\u2019s Q2 FY2027 Net Bookings of $1.6 billion did not meet the guidance of $8 billion to $8.2 billion given in August 2026 [1, 2, 4, 7]. [1][7]"
+   },
+   {
+    "id": "Q039",
+    "declined": false,
+    "seconds": 2.28,
+    "number_recall": 0.333,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s Net Bookings fell 18% from Q2 FY2026 to Q2 FY2027 [6]."
+   },
+   {
+    "id": "Q042",
+    "declined": false,
+    "seconds": 3.39,
+    "number_recall": 0.333,
+    "term_recall": 0.4,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Based on the provided evidence passages:\n\nTake-Two\u2019s fiscal 2026 Net Bookings outlook was raised to $6.05 to $6.15 billion in February 2026 [2, 3]. The final result for fiscal year 2026 was $6.72 billion [7]. [7]"
+   },
+   {
+    "id": "Q043",
+    "declined": false,
+    "seconds": 2.1,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive held its Q4 fiscal 2025 earnings call on May 15, 2025 [1][3][6]. Sources agree on this date [1][3][6]."
+   },
+   {
+    "id": "Q044",
+    "declined": false,
+    "seconds": 1.52,
+    "number_recall": 1.0,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "March 26, 2026 [2], May 26, 2026 [1][3][6]"
+   },
+   {
+    "id": "Q045",
+    "declined": false,
+    "seconds": 1.5,
+    "number_recall": 0.2,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "15.4% [1][6]"
+   },
+   {
+    "id": "Q047",
+    "declined": false,
+    "seconds": 1.66,
+    "number_recall": 1.0,
+    "term_recall": 0.143,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Recurrent consumer spending decreased 9% [2], and decreased 5% on a GAAP basis [3][5]."
+   },
+   {
+    "id": "Q048",
+    "declined": false,
+    "seconds": 4.14,
+    "number_recall": 0.4,
+    "term_recall": 0.636,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive Software, Inc. beat the Zacks Consensus Estimate of 90 cents by 11.1% [1]. For the first quarter of fiscal year 2027, Net Bookings were $1.39 billion, slightly above Company's guidance range [3]. Take-Two\u2019s Q3 & FY27 Outlook projects GAAP net revenues at $3.27-$3.42 billion, with earnings of $1.30-$1.44 per share [4]. CEO Strauss Zelnick stated that the launch of Grand Theft Auto VI is ten days away and pre-orders are reaching unprecedented levels [5]. [1][5]"
+   },
+   {
+    "id": "Q051",
+    "declined": false,
+    "seconds": 2.21,
+    "number_recall": 0.333,
+    "term_recall": 0.312,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "10.31 million units net of returns were pre-ordered across PlayStation and Xbox platforms [2], and over $1 billion in estimated digital presales [2]. Additionally, Take-Two CEO stated pre-orders were \u2018far in excess\u2019 of expectations [6]. [6]"
+   },
+   {
+    "id": "Q052",
+    "declined": false,
+    "seconds": 1.24,
+    "number_recall": 0.0,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "[1][3]"
+   },
+   {
+    "id": "Q053",
+    "declined": false,
+    "seconds": 1.9,
+    "number_recall": 0.0,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive expects capital expenditures to be approximately $290.0 for fiscal year 2027 [3][6]."
+   },
+   {
+    "id": "Q055",
+    "declined": false,
+    "seconds": 2.54,
+    "number_recall": 0.4,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "According to [1] and [5], GTA 6 pre-orders have reached $1 billion via pre-sales on PlayStation and Xbox, with PlayStation accounting for 75% of sales. [5] indicates that Sensor Tower estimates Grand Theft Auto VI has made over $1 billion already via pre-sales on PlayStation and Xbox."
+   },
+   {
+    "id": "Q056",
+    "declined": false,
+    "seconds": 1.67,
+    "number_recall": 0.667,
+    "term_recall": 0.167,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "235 million [2], 220 million [4]"
+   },
+   {
+    "id": "Q057",
+    "declined": false,
+    "seconds": 1.13,
+    "number_recall": 0.0,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Yes [1][2][3][4]."
+   },
+   {
+    "id": "Q058",
+    "declined": false,
+    "seconds": 2.79,
+    "number_recall": 0.5,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "No, Take-Two and GamesIndustry.biz disagree on Q2 FY2027 Net Bookings. [1] states Take-Two\u2019s net bookings were $1.60 billion, while [3] states they were $1.60 billion. [6] also states Take-Two\u2019s net bookings were $1.60 billion."
+   },
+   {
+    "id": "Q059",
+    "declined": false,
+    "seconds": 1.81,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$3.35 billion to $3.50 billion [1], $1.76 billion a year earlier [2]."
+   },
+   {
+    "id": "Q060",
+    "declined": true,
+    "seconds": 1.36,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q062",
+    "declined": false,
+    "seconds": 1.36,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "34% [2]"
+   },
+   {
+    "id": "Q063",
+    "declined": true,
+    "seconds": 1.52,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q065",
+    "declined": false,
+    "seconds": 1.39,
+    "number_recall": null,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Falling by nearly $30 per share in after-hours trading [1]."
+   },
+   {
+    "id": "Q066",
+    "declined": true,
+    "seconds": 1.28,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q068",
+    "declined": true,
+    "seconds": 0.84,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   }
+  ],
+  "pipeline: old verifier + short fix": [
+   {
+    "id": "Q001",
+    "declined": false,
+    "seconds": 3.5,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$1.60 billion [1], $1.6 billion [2], $1.6 billion [3], $1.60 billion [4], $1.60 billion [6]"
+   },
+   {
+    "id": "Q004",
+    "declined": false,
+    "seconds": 3.25,
+    "number_recall": 1.0,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$8 billion to $8.2 billion [1][2][3][4][5][6][7]"
+   },
+   {
+    "id": "Q006",
+    "declined": true,
+    "seconds": 8.46,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q007",
+    "declined": false,
+    "seconds": 3.2,
+    "number_recall": 1.0,
+    "term_recall": 0.2,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$3.79 billion [1]"
+   },
+   {
+    "id": "Q008",
+    "declined": false,
+    "seconds": 4.77,
+    "number_recall": 1.0,
+    "term_recall": 0.667,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "32.5 million units [1][3]"
+   },
+   {
+    "id": "Q009",
+    "declined": true,
+    "seconds": 3.22,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q010",
+    "declined": false,
+    "seconds": 2.74,
+    "number_recall": 1.0,
+    "term_recall": 0.667,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "220 million units [1][4]"
+   },
+   {
+    "id": "Q011",
+    "declined": false,
+    "seconds": 6.53,
+    "number_recall": 0.5,
+    "term_recall": 0.667,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Net Bookings from recurrent consumer spending decreased by 9% [7]."
+   },
+   {
+    "id": "Q012",
+    "declined": false,
+    "seconds": 3.82,
+    "number_recall": 0.667,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$5.65 billion [2] and $5.9 to $6.0 billion [2]."
+   },
+   {
+    "id": "Q013",
+    "declined": false,
+    "seconds": 4.03,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$6.72 billion [4] and $8.0 to $8.2 billion [2][4]."
+   },
+   {
+    "id": "Q014",
+    "declined": false,
+    "seconds": 4.22,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s Net Bookings in Q1 fiscal 2027 were $1.39 billion, slightly above the Company\u2019s guidance range [2][6]."
+   },
+   {
+    "id": "Q015",
+    "declined": false,
+    "seconds": 3.97,
+    "number_recall": 0.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive planned for approximately $290.0 million in capital expenditures for fiscal 2027 [1, 4]. This was raised from a prior forecast due to a planned real estate purchase [4]. [4]"
+   },
+   {
+    "id": "Q016",
+    "declined": false,
+    "seconds": 2.65,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "12,909 [5]"
+   },
+   {
+    "id": "Q018",
+    "declined": false,
+    "seconds": 2.03,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "LAINIE GOLDSTEIN is the Chief Financial Officer [2][3][4][5][6]."
+   },
+   {
+    "id": "Q019",
+    "declined": false,
+    "seconds": 3.4,
+    "number_recall": null,
+    "term_recall": 0.25,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Strauss Zelnick [1]."
+   },
+   {
+    "id": "Q020",
+    "declined": false,
+    "seconds": 8.68,
+    "number_recall": 1.0,
+    "term_recall": 0.727,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive agreed to buy Gearbox from Embracer Group AB and Gearbox Parent [2][7]. The base purchase price was $460 million [3][6]."
+   },
+   {
+    "id": "Q022",
+    "declined": true,
+    "seconds": 3.42,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q024",
+    "declined": false,
+    "seconds": 2.73,
+    "number_recall": 1.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "May 26, 2026 [1][2][3][4][5]"
+   },
+   {
+    "id": "Q025",
+    "declined": false,
+    "seconds": 2.73,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "November 19, 2026 [1][2][3][6]"
+   },
+   {
+    "id": "Q027",
+    "declined": true,
+    "seconds": 10.04,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q028",
+    "declined": false,
+    "seconds": 6.19,
+    "number_recall": 0.0,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Net Bookings were $1.7 billion to $1.75 billion [2]."
+   },
+   {
+    "id": "Q029",
+    "declined": false,
+    "seconds": 5.16,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "According to Take-Two boss Strauss Zelnick, development on GTA VI only began \u201cin earnest\u201d in 2020 [1][2][3]."
+   },
+   {
+    "id": "Q031",
+    "declined": true,
+    "seconds": 8.01,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q032",
+    "declined": true,
+    "seconds": 7.21,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q034",
+    "declined": true,
+    "seconds": 12.37,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q035",
+    "declined": true,
+    "seconds": 10.38,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q036",
+    "declined": true,
+    "seconds": 8.76,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q037",
+    "declined": false,
+    "seconds": 3.4,
+    "number_recall": 0.333,
+    "term_recall": 0.143,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$1.43 billion [1][2]"
+   },
+   {
+    "id": "Q038",
+    "declined": false,
+    "seconds": 6.16,
+    "number_recall": 0.333,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "No, Take-Two\u2019s Q2 FY2027 Net Bookings of $1.6 billion did not meet the guidance of $8 billion to $8.2 billion given in August 2026 [1, 2, 4, 7]. [1][7]"
+   },
+   {
+    "id": "Q039",
+    "declined": false,
+    "seconds": 4.1,
+    "number_recall": 0.333,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s Net Bookings fell 18% from Q2 FY2026 to Q2 FY2027 [6]."
+   },
+   {
+    "id": "Q042",
+    "declined": false,
+    "seconds": 12.47,
+    "number_recall": 1.0,
+    "term_recall": 0.4,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s fiscal 2026 Net Bookings outlook ranged from $6.65 to $6.7 billion in February 2026 [4], but the final result was $6.72 billion [1]."
+   },
+   {
+    "id": "Q043",
+    "declined": true,
+    "seconds": 9.48,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q044",
+    "declined": true,
+    "seconds": 8.5,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q045",
+    "declined": true,
+    "seconds": 6.57,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q047",
+    "declined": false,
+    "seconds": 6.65,
+    "number_recall": 0.0,
+    "term_recall": 0.071,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Recurrent consumer spending decreased [7]."
+   },
+   {
+    "id": "Q048",
+    "declined": false,
+    "seconds": 7.17,
+    "number_recall": 0.4,
+    "term_recall": 0.636,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive Software, Inc. beat the Zacks Consensus Estimate of 90 cents by 11.1% [1]. For the first quarter of fiscal year 2027, Net Bookings were $1.39 billion, slightly above Company's guidance range [3]. Take-Two\u2019s Q3 & FY27 Outlook projects GAAP net revenues at $3.27-$3.42 billion, with earnings of $1.30-$1.44 per share [4]. CEO Strauss Zelnick stated that the launch of Grand Theft Auto VI is ten days away and pre-orders are reaching unprecedented levels [5]. [1][5]"
+   },
+   {
+    "id": "Q051",
+    "declined": false,
+    "seconds": 4.1,
+    "number_recall": 0.333,
+    "term_recall": 0.312,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "10.31 million units net of returns were pre-ordered across PlayStation and Xbox platforms [2], and over $1 billion in estimated digital presales [2]. Additionally, Take-Two CEO stated pre-orders were \u2018far in excess\u2019 of expectations [6]. [6]"
+   },
+   {
+    "id": "Q052",
+    "declined": true,
+    "seconds": 8.51,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q053",
+    "declined": false,
+    "seconds": 7.17,
+    "number_recall": 0.0,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive anticipated capital expenditures of approximately $290.0 for fiscal year 2027 [1][2][3][4][5][6][7]."
+   },
+   {
+    "id": "Q055",
+    "declined": false,
+    "seconds": 4.37,
+    "number_recall": 0.4,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "According to [1] and [5], GTA 6 pre-orders have reached $1 billion via pre-sales on PlayStation and Xbox, with PlayStation accounting for 75% of sales. [5] indicates that Sensor Tower estimates Grand Theft Auto VI has made over $1 billion already via pre-sales on PlayStation and Xbox."
+   },
+   {
+    "id": "Q056",
+    "declined": false,
+    "seconds": 3.51,
+    "number_recall": 0.667,
+    "term_recall": 0.167,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "235 million [2], 220 million [4]"
+   },
+   {
+    "id": "Q057",
+    "declined": false,
+    "seconds": 2.46,
+    "number_recall": 0.0,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Yes [1][2][3][4]."
+   },
+   {
+    "id": "Q058",
+    "declined": false,
+    "seconds": 4.77,
+    "number_recall": 0.5,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "No, Take-Two and GamesIndustry.biz disagree on Q2 FY2027 Net Bookings. [1] states Take-Two\u2019s net bookings were $1.60 billion, while [3] states they were $1.60 billion. [6] also states Take-Two\u2019s net bookings were $1.60 billion."
+   },
+   {
+    "id": "Q059",
+    "declined": false,
+    "seconds": 3.27,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$3.35 billion to $3.50 billion [1], $1.76 billion a year earlier [2]."
+   },
+   {
+    "id": "Q060",
+    "declined": true,
+    "seconds": 2.81,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q062",
+    "declined": false,
+    "seconds": 2.79,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "34% [2]"
+   },
+   {
+    "id": "Q063",
+    "declined": true,
+    "seconds": 3.35,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   },
+   {
+    "id": "Q065",
+    "declined": false,
+    "seconds": 2.68,
+    "number_recall": null,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Falling by nearly $30 per share in after-hours trading [1]."
+   },
+   {
+    "id": "Q066",
+    "declined": false,
+    "seconds": 4.16,
+    "number_recall": 0.5,
+    "term_recall": 0.286,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "118 million hours [1]"
+   },
+   {
+    "id": "Q068",
+    "declined": true,
+    "seconds": 2.28,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents."
+   }
+  ],
+  "agent: warm start, no PoolRank": [
+   {
+    "id": "Q001",
+    "declined": false,
+    "seconds": 5.6,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$1.60 billion, $1.6 billion, $1.6 billion, $1.60 billion, $1.60 billion [1][2][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q004",
+    "declined": true,
+    "seconds": 13.0,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 4,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "answer",
+     "answer",
+     "answer",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q006",
+    "declined": false,
+    "seconds": 3.7,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$3,545.2 and $1,203.1 [1][3][5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q007",
+    "declined": true,
+    "seconds": 9.6,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q008",
+    "declined": true,
+    "seconds": 8.3,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 2,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q009",
+    "declined": true,
+    "seconds": 16.1,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 6,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "search",
+     "search",
+     "search",
+     "read",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q010",
+    "declined": false,
+    "seconds": 10.4,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "220 million units worldwide [1][2][4].",
+    "status": "answered_after_retry",
+    "tool_steps": 2,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q011",
+    "declined": false,
+    "seconds": 3.3,
+    "number_recall": 0.5,
+    "term_recall": 0.333,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Recurrent consumer spending decreased 9%, and decreased 5% [2][1].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q012",
+    "declined": false,
+    "seconds": 3.9,
+    "number_recall": 0.667,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$5.65 billion and $5.9 to $6.0 billion [2][2].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q013",
+    "declined": true,
+    "seconds": 13.6,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q014",
+    "declined": false,
+    "seconds": 4.3,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s Net Bookings in Q1 fiscal 2027 were $1.39 billion, slightly above the Company\u2019s guidance range [2][6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q015",
+    "declined": false,
+    "seconds": 4.1,
+    "number_recall": 0.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive planned for approximately $290.0 million in capital expenditures for fiscal 2027 [1][4]. This was raised from a prior forecast due to a planned real estate purchase [4][4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q016",
+    "declined": false,
+    "seconds": 2.7,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "12,909 [5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q018",
+    "declined": false,
+    "seconds": 8.8,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Lainie Goldstein is Take-Two\u2019s Chief Financial Officer [2][3][4].",
+    "status": "answered_after_retry",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q019",
+    "declined": false,
+    "seconds": 3.4,
+    "number_recall": null,
+    "term_recall": 0.25,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Strauss Zelnick [1].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q020",
+    "declined": false,
+    "seconds": 4.4,
+    "number_recall": 0.0,
+    "term_recall": 0.455,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two agreed to buy Gearbox from Embracer Group AB [2][3][5]. The base price was $460.0, consisting of newly issued shares of Take-Two common stock [2][3][5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q022",
+    "declined": true,
+    "seconds": 6.9,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 2,
+    "answers": 1,
+    "actions": [
+     "warm_start",
+     "search",
+     "search",
+     "decline"
+    ]
+   },
+   {
+    "id": "Q024",
+    "declined": false,
+    "seconds": 2.7,
+    "number_recall": 1.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "May 26, 2026 [1][2][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q025",
+    "declined": false,
+    "seconds": 9.5,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "November 19, 2026,, [2][3][4].",
+    "status": "answered_after_retry",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q027",
+    "declined": false,
+    "seconds": 5.2,
+    "number_recall": 0.0,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "The full-time headcount increased from 8,894 to 9,639 and then to 10,096 [3][3][7].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q028",
+    "declined": true,
+    "seconds": 20.1,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 5,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "answer",
+     "answer",
+     "answer",
+     "compare",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q029",
+    "declined": true,
+    "seconds": 7.8,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q031",
+    "declined": false,
+    "seconds": 3.7,
+    "number_recall": 1.0,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "February 11, 2025, February 11, 2025, February 11, 2025 [1][3][4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q032",
+    "declined": true,
+    "seconds": 8.9,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q034",
+    "declined": false,
+    "seconds": 23.9,
+    "number_recall": 1.0,
+    "term_recall": 0.8,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Several factors contributed to the year-over-year drop in Take-Two\u2019s Net Bookings in Q2 FY2027 [1][3][4]. Specifically, the drop was approximately 18% and largely attributed to a high base effect resulting from consecutive major title releases during the same period last year [3][4][5]. Unlike the prior-year period, which saw the back-to-back launches of \u2018Mafia: The Old Country\u2019 in August 2025 and \u2018Borderlands 4\u2019 in September, net bookings from full games and other items plummeted by approximately 44% in July\u2013September this year [8]. The decline in net bookings was also due to NBA 2K27 missing its forecast and a 9% decline in recurring consumer spending [1][3][4].",
+    "status": "answered_after_retry",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q035",
+    "declined": false,
+    "seconds": 5.0,
+    "number_recall": null,
+    "term_recall": 1.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Pre-orders were tracking far in excess of initial expectations, and pre-order momentum for \u2018GTA VI\u2019 continues at an \u201cunprecedented level\u201d [3][4]. Sensor Tower estimates put total digital copies sold at approximately 10.31 million across PlayStation and Xbox platforms [1]. The figures are third-party estimates, not official revenue disclosures [1][6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q036",
+    "declined": false,
+    "seconds": 17.1,
+    "number_recall": null,
+    "term_recall": 0.182,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Sensor Tower estimates video game sales based on in-app purchase revenue, combined App Store and Google Play data [1][2][3]. Sensor Tower estimates Grand Theft Auto VI pre-orders have reached $1 billion and 10.31 million units net of returns [6]. The data is based on Sensor tower Game Intelligence [1][2][3].",
+    "status": "answered_after_retry",
+    "tool_steps": 4,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "answer",
+     "answer",
+     "answer",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q037",
+    "declined": false,
+    "seconds": 21.7,
+    "number_recall": 0.333,
+    "term_recall": 0.143,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$1.43 billion [1][2].",
+    "status": "answered_after_retry",
+    "tool_steps": 6,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "calculate",
+     "search",
+     "calculate",
+     "calculate",
+     "calculate",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q038",
+    "declined": false,
+    "seconds": 6.2,
+    "number_recall": 0.333,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "No, Take-Two\u2019s Q2 FY2027 Net Bookings of $1.6 billion did not meet the guidance of $8 billion to $8.2 billion given in August 2026 [1][2][4].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q039",
+    "declined": true,
+    "seconds": 12.5,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 6,
+    "answers": 1,
+    "actions": [
+     "warm_start",
+     "answer",
+     "answer",
+     "answer",
+     "answer",
+     "answer",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q042",
+    "declined": true,
+    "seconds": 16.1,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 2,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q043",
+    "declined": false,
+    "seconds": 4.4,
+    "number_recall": 0.5,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive held its Q4 fiscal 2025 earnings call on May 15, 2025 [1][3][6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q044",
+    "declined": false,
+    "seconds": 3.0,
+    "number_recall": 1.0,
+    "term_recall": 0.1,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "March 26, 2026, May 26, 2026 [2][1][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q045",
+    "declined": false,
+    "seconds": 9.6,
+    "number_recall": 0.2,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "15.4% [1][2][3].",
+    "status": "answered_after_retry",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q047",
+    "declined": false,
+    "seconds": 3.4,
+    "number_recall": 1.0,
+    "term_recall": 0.143,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Recurrent consumer spending decreased 9%, and decreased 5% on a GAAP basis [2][3][5].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q048",
+    "declined": false,
+    "seconds": 18.6,
+    "number_recall": 0.6,
+    "term_recall": 0.636,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two Interactive missed expectations in Q2 FY2027 [3]. Net Bookings were $1.6 billion, while the consensus was $1.66 billion [3]. However, the company reported adjusted earnings of $1 per share, beating the Zacks Consensus Estimate of 90 cents [3].",
+    "status": "answered_after_retry",
+    "tool_steps": 2,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q051",
+    "declined": false,
+    "seconds": 10.3,
+    "number_recall": 0.167,
+    "term_recall": 0.188,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "10.31 million units net of returns and over $1 billion in estimated digital presales [1][6][1].",
+    "status": "answered_after_retry",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q052",
+    "declined": false,
+    "seconds": 8.7,
+    "number_recall": 0.5,
+    "term_recall": 0.091,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$3.79 billion [1][4][6].",
+    "status": "answered_after_retry",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q053",
+    "declined": true,
+    "seconds": 11.2,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q055",
+    "declined": true,
+    "seconds": 27.7,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 6,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "search",
+     "read",
+     "search",
+     "search",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q056",
+    "declined": true,
+    "seconds": 11.6,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q057",
+    "declined": false,
+    "seconds": 2.5,
+    "number_recall": 0.0,
+    "term_recall": 0.0,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Yes [1][2][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q058",
+    "declined": false,
+    "seconds": 4.8,
+    "number_recall": 0.5,
+    "term_recall": 0.5,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "No, Take-Two and GamesIndustry.biz disagree on Q2 FY2027 Net Bookings. states Take-Two\u2019s net bookings were $1.60 billion, while states they were $1.60 billion. also states Take-Two\u2019s net bookings were $1.60 billion [1][3][6].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q059",
+    "declined": false,
+    "seconds": 3.3,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "$3.35 billion to $3.50 billion, $1.76 billion a year earlier [1][2][3].",
+    "status": "answered",
+    "tool_steps": 0,
+    "answers": 1,
+    "actions": [
+     "warm_start"
+    ]
+   },
+   {
+    "id": "Q060",
+    "declined": true,
+    "seconds": 7.1,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 1,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q062",
+    "declined": true,
+    "seconds": 9.8,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 6,
+    "answers": 1,
+    "actions": [
+     "warm_start",
+     "answer",
+     "answer",
+     "answer",
+     "answer",
+     "answer",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q063",
+    "declined": true,
+    "seconds": 19.8,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 5,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "calculate",
+     "search",
+     "search",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q065",
+    "declined": false,
+    "seconds": 11.4,
+    "number_recall": null,
+    "term_recall": 0.2,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "Take-Two\u2019s stock price took a beating after the news was announced, falling by nearly $30 per share in after-hours trading [2].",
+    "status": "answered_after_retry",
+    "tool_steps": 2,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "read",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q066",
+    "declined": true,
+    "seconds": 21.6,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 6,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "search",
+     "search",
+     "read",
+     "search",
+     "search",
+     "answer"
+    ]
+   },
+   {
+    "id": "Q068",
+    "declined": true,
+    "seconds": 17.8,
+    "number_recall": null,
+    "term_recall": null,
+    "supported_share": null,
+    "verdict": null,
+    "answer": "I cannot answer this from the documents.",
+    "status": "abstained",
+    "tool_steps": 6,
+    "answers": 2,
+    "actions": [
+     "warm_start",
+     "search",
+     "search",
+     "search",
+     "search",
+     "read",
+     "search",
+     "answer"
+    ]
+   }
+  ]
+ }
+}

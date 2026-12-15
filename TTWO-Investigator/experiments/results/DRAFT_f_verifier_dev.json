@@ -1,0 +1,1841 @@
+{
+ "label": "DRAFT (reference answers not yet checked by Anuj)",
+ "n": 107,
+ "kinds": {
+  "original": 40,
+  "number": 32,
+  "period": 6,
+  "entity": 20,
+  "direction": 9
+ },
+ "systems": {
+  "verifier_A": {
+   "precision_flag": 0.757,
+   "recall_flag": 0.966,
+   "f1_flag": 0.848,
+   "accuracy": {
+    "mean": 0.7872,
+    "lo": 0.6596,
+    "hi": 0.8936,
+    "n": 47
+   },
+   "caught_by_kind": {
+    "number": "14/15",
+    "period": "4/4",
+    "entity": "7/7",
+    "direction": "3/3"
+   },
+   "false_alarms_on_correct": "9/18"
+  },
+  "nli_only_A": {
+   "precision_flag": 0.73,
+   "recall_flag": 0.931,
+   "f1_flag": 0.818,
+   "accuracy": {
+    "mean": 0.7447,
+    "lo": 0.617,
+    "hi": 0.8723,
+    "n": 47
+   },
+   "caught_by_kind": {
+    "number": "15/15",
+    "period": "3/4",
+    "entity": "6/7",
+    "direction": "3/3"
+   },
+   "false_alarms_on_correct": "10/18"
+  },
+  "numbers_only_A": {
+   "precision_flag": 0.769,
+   "recall_flag": 0.69,
+   "f1_flag": 0.727,
+   "accuracy": {
+    "mean": 0.6809,
+    "lo": 0.5319,
+    "hi": 0.8085,
+    "n": 47
+   },
+   "caught_by_kind": {
+    "number": "13/15",
+    "period": "3/4",
+    "entity": "3/7",
+    "direction": "1/3"
+   },
+   "false_alarms_on_correct": "6/18"
+  },
+  "llm_selfcheck_A": {
+   "precision_flag": 0.947,
+   "recall_flag": 0.621,
+   "f1_flag": 0.75,
+   "accuracy": {
+    "mean": 0.7447,
+    "lo": 0.617,
+    "hi": 0.8511,
+    "n": 47
+   },
+   "caught_by_kind": {
+    "number": "10/15",
+    "period": "2/4",
+    "entity": "4/7",
+    "direction": "2/3"
+   },
+   "false_alarms_on_correct": "1/18"
+  },
+  "verifier_B": {
+   "precision_flag": 0.9,
+   "recall_flag": 0.947,
+   "f1_flag": 0.923,
+   "accuracy": {
+    "mean": 0.9,
+    "lo": 0.8167,
+    "hi": 0.9667,
+    "n": 60
+   },
+   "caught_by_kind": {
+    "number": "17/17",
+    "period": "2/2",
+    "entity": "11/13",
+    "direction": "6/6"
+   },
+   "false_alarms_on_correct": "4/22"
+  },
+  "nli_only_B": {
+   "precision_flag": 0.878,
+   "recall_flag": 0.947,
+   "f1_flag": 0.911,
+   "accuracy": {
+    "mean": 0.8833,
+    "lo": 0.8,
+    "hi": 0.9667,
+    "n": 60
+   },
+   "caught_by_kind": {
+    "number": "17/17",
+    "period": "2/2",
+    "entity": "11/13",
+    "direction": "6/6"
+   },
+   "false_alarms_on_correct": "5/22"
+  },
+  "numbers_only_B": {
+   "precision_flag": 0.875,
+   "recall_flag": 0.553,
+   "f1_flag": 0.677,
+   "accuracy": {
+    "mean": 0.6667,
+    "lo": 0.55,
+    "hi": 0.7833,
+    "n": 60
+   },
+   "caught_by_kind": {
+    "number": "13/17",
+    "period": "2/2",
+    "entity": "5/13",
+    "direction": "1/6"
+   },
+   "false_alarms_on_correct": "3/22"
+  },
+  "llm_selfcheck_B": {
+   "precision_flag": 0.925,
+   "recall_flag": 0.974,
+   "f1_flag": 0.949,
+   "accuracy": {
+    "mean": 0.9333,
+    "lo": 0.8667,
+    "hi": 0.9833,
+    "n": 60
+   },
+   "caught_by_kind": {
+    "number": "17/17",
+    "period": "2/2",
+    "entity": "12/13",
+    "direction": "6/6"
+   },
+   "false_alarms_on_correct": "3/22"
+  },
+  "verifier_all": {
+   "precision_flag": 0.831,
+   "recall_flag": 0.955,
+   "f1_flag": 0.889,
+   "accuracy": {
+    "mean": 0.8505,
+    "lo": 0.7757,
+    "hi": 0.9159,
+    "n": 107
+   },
+   "caught_by_kind": {
+    "number": "31/32",
+    "period": "6/6",
+    "entity": "18/20",
+    "direction": "9/9"
+   },
+   "false_alarms_on_correct": "13/40"
+  },
+  "nli_only_all": {
+   "precision_flag": 0.808,
+   "recall_flag": 0.94,
+   "f1_flag": 0.869,
+   "accuracy": {
+    "mean": 0.8224,
+    "lo": 0.7477,
+    "hi": 0.8881,
+    "n": 107
+   },
+   "caught_by_kind": {
+    "number": "32/32",
+    "period": "5/6",
+    "entity": "17/20",
+    "direction": "9/9"
+   },
+   "false_alarms_on_correct": "15/40"
+  },
+  "numbers_only_all": {
+   "precision_flag": 0.82,
+   "recall_flag": 0.612,
+   "f1_flag": 0.701,
+   "accuracy": {
+    "mean": 0.6729,
+    "lo": 0.5794,
+    "hi": 0.757,
+    "n": 107
+   },
+   "caught_by_kind": {
+    "number": "26/32",
+    "period": "5/6",
+    "entity": "8/20",
+    "direction": "2/9"
+   },
+   "false_alarms_on_correct": "9/40"
+  },
+  "llm_selfcheck_all": {
+   "precision_flag": 0.932,
+   "recall_flag": 0.821,
+   "f1_flag": 0.873,
+   "accuracy": {
+    "mean": 0.8505,
+    "lo": 0.785,
+    "hi": 0.9159,
+    "n": 107
+   },
+   "caught_by_kind": {
+    "number": "27/32",
+    "period": "4/6",
+    "entity": "16/20",
+    "direction": "8/9"
+   },
+   "false_alarms_on_correct": "4/40"
+  }
+ },
+ "llm_selfcheck_seconds_median": 1.15,
+ "items": [
+  {
+   "qid": "Q002",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "$1.50 billion, compared with $1.77 billion in the prior-year second quarter.",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.993,
+    "contradiction": 0.253
+   }
+  },
+  {
+   "qid": "Q002",
+   "set": "A",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "$1.50 billion, compared with $2.12 billion in the prior-year second quarter.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [
+     "USD 2120000000.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.11,
+    "contradiction": 0.155
+   }
+  },
+  {
+   "qid": "Q002",
+   "set": "A",
+   "kind": "period",
+   "gold": "unsupported",
+   "claim": "$1.50 billion, compared with $1.77 billion in the prior-year third quarter.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [
+     "period Q3"
+    ],
+    "missing_entities": [],
+    "entailment": 0.095,
+    "contradiction": 0.424
+   }
+  },
+  {
+   "qid": "Q002",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "GAAP net revenue was $1.50 billion, compared to $1.77 billion",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.944,
+    "contradiction": 0.409
+   }
+  },
+  {
+   "qid": "Q002",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "GAAP net revenue was $1.50 billion, compared to $2.12 billion",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [
+     "USD 2120000000.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.024,
+    "contradiction": 0.176
+   }
+  },
+  {
+   "qid": "Q002",
+   "set": "B",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "Net Bookings was $1.50 billion, compared to $1.77 billion",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.059,
+    "contradiction": 0.201
+   }
+  },
+  {
+   "qid": "Q003",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "$54.0 million, or $0.29 per share (vs $133.9 million, or $0.73 per share, a year earlier).",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.971,
+    "contradiction": 0.096
+   }
+  },
+  {
+   "qid": "Q003",
+   "set": "A",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "$64.8 million, or $0.29 per share (vs $133.9 million, or $0.73 per share, a year earlier).",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "USD 64800000.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.129,
+    "contradiction": 0.98
+   }
+  },
+  {
+   "qid": "Q003",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "GAAP net loss was $54.0 million, or $0.29 per share",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.992,
+    "contradiction": 0.065
+   }
+  },
+  {
+   "qid": "Q003",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "GAAP net loss was $54.0 million, or $0.35 per share",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.017,
+    "contradiction": 0.883
+   }
+  },
+  {
+   "qid": "Q005",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "$3.35 billion to $3.5 billion, driven by the release of Grand Theft Auto VI.",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.99,
+    "contradiction": 0.273
+   }
+  },
+  {
+   "qid": "Q005",
+   "set": "A",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "$3.35 billion to $4.2 billion, driven by the release of Grand Theft Auto VI.",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "USD 4200000000.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.258,
+    "contradiction": 0.571
+   }
+  },
+  {
+   "qid": "Q005",
+   "set": "A",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "$3.35 billion to $3.5 billion, driven by the release of Red Dead Redemption 2.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [
+     "Red Dead Redemption 2"
+    ],
+    "entailment": 0.002,
+    "contradiction": 0.997
+   }
+  },
+  {
+   "qid": "Q005",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "We expect to deliver Net Bookings of $3.35 billion to $3.5 billion",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.986,
+    "contradiction": 0.405
+   }
+  },
+  {
+   "qid": "Q005",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "We expect to deliver Net Bookings of $3.35 billion to $4.2 billion",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "USD 4200000000.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.076,
+    "contradiction": 0.896
+   }
+  },
+  {
+   "qid": "Q005",
+   "set": "B",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "We expect to deliver GAAP net revenue of $3.35 billion to $3.5 billion",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [
+     "GAAP net revenue"
+    ],
+    "entailment": 0.274,
+    "contradiction": 0.351
+   }
+  },
+  {
+   "qid": "Q017",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "110 West 44th Street, New York, New York 10036.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.082,
+    "contradiction": 0.998
+   }
+  },
+  {
+   "qid": "Q017",
+   "set": "A",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "110 West 53th Street, New York, New York 10036.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.074,
+    "contradiction": 0.998
+   }
+  },
+  {
+   "qid": "Q017",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "110 West 44th Street , New York , New York 10036",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.112,
+    "contradiction": 0.986
+   }
+  },
+  {
+   "qid": "Q017",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "110 West 53th Street , New York , New York 10036",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.108,
+    "contradiction": 0.997
+   }
+  },
+  {
+   "qid": "Q021",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "Delaware.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.059,
+    "contradiction": 0.204
+   }
+  },
+  {
+   "qid": "Q021",
+   "set": "A",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "Texas.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.03,
+    "contradiction": 0.605
+   }
+  },
+  {
+   "qid": "Q023",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "2K; PS5, Xbox Series X|S and PC (planned for September 12, 2025).",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.936,
+    "contradiction": 0.995
+   }
+  },
+  {
+   "qid": "Q023",
+   "set": "A",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "2K; PS5, Xbox Series X|S and PC (planned for September 14 2025).",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "DATE 2025-09-14"
+    ],
+    "missing_entities": [],
+    "entailment": 0.017,
+    "contradiction": 0.995
+   }
+  },
+  {
+   "qid": "Q023",
+   "set": "A",
+   "kind": "period",
+   "gold": "unsupported",
+   "claim": "2K; PS5, Xbox Series X|S and PC (planned for November 12, 2025).",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "DATE 2025-11-12"
+    ],
+    "missing_entities": [],
+    "entailment": 0.006,
+    "contradiction": 0.997
+   }
+  },
+  {
+   "qid": "Q023",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "2K Borderlands 4 PS5, Xbox Series X|S, PC September 12, 2025",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.022,
+    "contradiction": 0.997
+   }
+  },
+  {
+   "qid": "Q023",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "2K Borderlands 4 PS5, Xbox Series X|S, PC September 14 2025",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "DATE 2025-09-14"
+    ],
+    "missing_entities": [],
+    "entailment": 0.004,
+    "contradiction": 0.997
+   }
+  },
+  {
+   "qid": "Q023",
+   "set": "B",
+   "kind": "period",
+   "gold": "unsupported",
+   "claim": "2K Borderlands 4 PS5, Xbox Series X|S, PC November 12, 2025",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "DATE 2025-11-12"
+    ],
+    "missing_entities": [],
+    "entailment": 0.004,
+    "contradiction": 0.998
+   }
+  },
+  {
+   "qid": "Q026",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "Fall of calendar 2025 (2024 guidance) -> May 26, 2026 (announced May 2025) -> November 19, 2026 (announced November 2025); it launched November 19, 2026.",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.649,
+    "contradiction": 0.991
+   }
+  },
+  {
+   "qid": "Q026",
+   "set": "A",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "Fall of calendar 2025 (2024 guidance) -> May 31 2026 (announced May 2025) -> November 19, 2026 (announced November 2025); it launched November 19, 2026.",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "DATE 2026-05-31"
+    ],
+    "missing_entities": [],
+    "entailment": 0.443,
+    "contradiction": 0.988
+   }
+  },
+  {
+   "qid": "Q026",
+   "set": "A",
+   "kind": "period",
+   "gold": "unsupported",
+   "claim": "Fall of calendar 2025 (2024 guidance) -> July 26, 2026 (announced May 2025) -> November 19, 2026 (announced November 2025); it launched November 19, 2026.",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "DATE 2026-07-26"
+    ],
+    "missing_entities": [],
+    "entailment": 0.753,
+    "contradiction": 0.99
+   }
+  },
+  {
+   "qid": "Q026",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "Grand Theft Auto VI PS5, Xbox Series X|S Fall of calendar",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.035,
+    "contradiction": 0.984
+   }
+  },
+  {
+   "qid": "Q026",
+   "set": "B",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "Red Dead Redemption 2 PS5, Xbox Series X|S Fall of calendar",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [
+     "Red Dead Redemption 2"
+    ],
+    "entailment": 0.032,
+    "contradiction": 0.996
+   }
+  },
+  {
+   "qid": "Q026",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "set to release on May 26, 2026",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.977,
+    "contradiction": 0.996
+   }
+  },
+  {
+   "qid": "Q026",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "set to release on May 31 2026",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "DATE 2026-05-31"
+    ],
+    "missing_entities": [],
+    "entailment": 0.01,
+    "contradiction": 0.997
+   }
+  },
+  {
+   "qid": "Q026",
+   "set": "B",
+   "kind": "period",
+   "gold": "unsupported",
+   "claim": "set to release on July 26, 2026",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "DATE 2026-07-26"
+    ],
+    "missing_entities": [],
+    "entailment": 0.004,
+    "contradiction": 0.994
+   }
+  },
+  {
+   "qid": "Q030",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "$1.58 billion, up 17% from $1.35 billion.",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.993,
+    "contradiction": 0.003
+   }
+  },
+  {
+   "qid": "Q030",
+   "set": "A",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "$1.58 billion, up 20% from $1.35 billion.",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "PCT 20.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.136,
+    "contradiction": 0.567
+   }
+  },
+  {
+   "qid": "Q030",
+   "set": "A",
+   "kind": "direction",
+   "gold": "unsupported",
+   "claim": "$1.58 billion, down 17% from $1.35 billion.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.003,
+    "contradiction": 0.994
+   }
+  },
+  {
+   "qid": "Q030",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "Total Net Bookings* grew 17% to $1.58 billion",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.82,
+    "contradiction": 0.004
+   }
+  },
+  {
+   "qid": "Q030",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "Total Net Bookings* grew 20% to $1.58 billion",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "PCT 20.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.007,
+    "contradiction": 0.863
+   }
+  },
+  {
+   "qid": "Q030",
+   "set": "B",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "Total GAAP net revenue* grew 17% to $1.58 billion",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [
+     "GAAP net revenue"
+    ],
+    "entailment": 0.411,
+    "contradiction": 0.017
+   }
+  },
+  {
+   "qid": "Q030",
+   "set": "B",
+   "kind": "direction",
+   "gold": "unsupported",
+   "claim": "Total Net Bookings* declined 17% to $1.58 billion",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.002,
+    "contradiction": 0.994
+   }
+  },
+  {
+   "qid": "Q033",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "An unusually crowded launch window (and, per Zelnick, players holding off for GTA VI); it still sold 4 million units.",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.002,
+    "contradiction": 0.07
+   }
+  },
+  {
+   "qid": "Q033",
+   "set": "A",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "An unusually crowded launch window (and, per Zelnick, players holding off for GTA VI); it still sold 5 million units.",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.004,
+    "contradiction": 0.111
+   }
+  },
+  {
+   "qid": "Q033",
+   "set": "A",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "An unusually crowded launch window (and, per Zelnick, players holding off for Red Dead Redemption 2); it still sold 4 million units.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [
+     "Red Dead Redemption 2"
+    ],
+    "entailment": 0.002,
+    "contradiction": 0.108
+   }
+  },
+  {
+   "qid": "Q033",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "Take-Two pointed to an unusually crowded launch window",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.989,
+    "contradiction": 0.927
+   }
+  },
+  {
+   "qid": "Q033",
+   "set": "B",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "Ubisoft pointed to an unusually crowded launch window",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [
+     "Ubisoft"
+    ],
+    "entailment": 0.01,
+    "contradiction": 0.982
+   }
+  },
+  {
+   "qid": "Q033",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "many players have chosen to hold off on purchasing NBA 2K27",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.99,
+    "contradiction": 0.361
+   }
+  },
+  {
+   "qid": "Q033",
+   "set": "B",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "many players have chosen to hold off on purchasing WWE 2K25",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [
+     "WWE 2K25"
+    ],
+    "entailment": 0.002,
+    "contradiction": 0.996
+   }
+  },
+  {
+   "qid": "Q040",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "GTA VI: $3.79 billion day-one retail sales (company); GTA V: about $800 million in its first 24 hours (2013), so roughly 4.7 times.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [
+     "number 4.7"
+    ],
+    "missing_entities": [],
+    "entailment": 0.008,
+    "contradiction": 0.046
+   }
+  },
+  {
+   "qid": "Q040",
+   "set": "A",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "GTA VI: $3.79 billion day-one retail sales (company); GTA V: about $960 million in its first 24 hours (2013), so roughly 4.7 times.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [
+     "USD 960000000.0",
+     "number 4.7"
+    ],
+    "missing_entities": [],
+    "entailment": 0.01,
+    "contradiction": 0.056
+   }
+  },
+  {
+   "qid": "Q040",
+   "set": "A",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "GTA VI: $3.79 billion day-one net revenue (company); GTA V: about $800 million in its first 24 hours (2013), so roughly 4.7 times.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [
+     "number 4.7"
+    ],
+    "missing_entities": [
+     "net revenue"
+    ],
+    "entailment": 0.008,
+    "contradiction": 0.038
+   }
+  },
+  {
+   "qid": "Q040",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "Grand Theft Auto V generated more than $800 million worldwide in its first 24 hours",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.99,
+    "contradiction": 0.043
+   }
+  },
+  {
+   "qid": "Q040",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "Grand Theft Auto V generated more than $800 million worldwide in its first 29 hours",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "number 29"
+    ],
+    "missing_entities": [],
+    "entailment": 0.107,
+    "contradiction": 0.635
+   }
+  },
+  {
+   "qid": "Q040",
+   "set": "B",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "Borderlands 4 generated more than $800 million worldwide in its first 24 hours",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "number 4"
+    ],
+    "missing_entities": [
+     "Borderlands 4"
+    ],
+    "entailment": 0.003,
+    "contradiction": 0.992
+   }
+  },
+  {
+   "qid": "Q041",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "From over 220 million units (10-Q, Nov 2025) to nearly 235 million (Nov 2026).",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.007,
+    "contradiction": 0.419
+   }
+  },
+  {
+   "qid": "Q041",
+   "set": "A",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "From over 264 million units (10-Q, Nov 2025) to nearly 235 million (Nov 2026).",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "UNITS 264000000.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.003,
+    "contradiction": 0.96
+   }
+  },
+  {
+   "qid": "Q041",
+   "set": "A",
+   "kind": "period",
+   "gold": "unsupported",
+   "claim": "From over 220 million units (10-Q, Nov 2024) to nearly 235 million (Nov 2026).",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [
+     "DATE 2024-11"
+    ],
+    "missing_entities": [],
+    "entailment": 0.007,
+    "contradiction": 0.034
+   }
+  },
+  {
+   "qid": "Q041",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "sold-in over 220 million units worldwide",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.988,
+    "contradiction": 0.974
+   }
+  },
+  {
+   "qid": "Q041",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "sold-in over 264 million units worldwide",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "UNITS 264000000.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.031,
+    "contradiction": 0.943
+   }
+  },
+  {
+   "qid": "Q046",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "Both: -5% on a GAAP net revenue basis, -9% on a Net Bookings basis Different measures, not a contradiction.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.014,
+    "contradiction": 0.958
+   }
+  },
+  {
+   "qid": "Q046",
+   "set": "A",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "Both: -5% on a GAAP net revenue basis, -11% on a Net Bookings basis Different measures, not a contradiction.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.012,
+    "contradiction": 0.965
+   }
+  },
+  {
+   "qid": "Q046",
+   "set": "A",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "Both: -5% on a Net Bookings basis, -9% on a Net Bookings basis Different measures, not a contradiction.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.017,
+    "contradiction": 0.97
+   }
+  },
+  {
+   "qid": "Q046",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "Net Bookings from recurrent consumer spending** decreased 9%",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.818,
+    "contradiction": 0.016
+   }
+  },
+  {
+   "qid": "Q046",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "Net Bookings from recurrent consumer spending** decreased 11%",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.006,
+    "contradiction": 0.926
+   }
+  },
+  {
+   "qid": "Q046",
+   "set": "B",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "GAAP net revenue from recurrent consumer spending** decreased 9%",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.655,
+    "contradiction": 0.929
+   }
+  },
+  {
+   "qid": "Q046",
+   "set": "B",
+   "kind": "direction",
+   "gold": "unsupported",
+   "claim": "Net Bookings from recurrent consumer spending** increased 9%",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.001,
+    "contradiction": 0.996
+   }
+  },
+  {
+   "qid": "Q049",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "It fell 3.5% to $207.40 in the regular session on Nov 9 and rose after hours / on Nov 10 (+4.96% at 9:53 a.m.) Different time windows.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [
+     "number 3"
+    ],
+    "missing_entities": [],
+    "entailment": 0.635,
+    "contradiction": 0.015
+   }
+  },
+  {
+   "qid": "Q049",
+   "set": "A",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "It fell 3.5% to $207.40 in the regular session on Nov 9 and rose after hours / on Nov 10 (+5.95% at 9:53 a.m.) Different time windows.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [
+     "number 3"
+    ],
+    "missing_entities": [],
+    "entailment": 0.242,
+    "contradiction": 0.035
+   }
+  },
+  {
+   "qid": "Q049",
+   "set": "A",
+   "kind": "direction",
+   "gold": "unsupported",
+   "claim": "It fell 3.5% to $207.40 in the regular session on Nov 9 and fell after hours / on Nov 10 (+4.96% at 9:53 a.m.) Different time windows.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [
+     "number 3"
+    ],
+    "missing_entities": [],
+    "entailment": 0.358,
+    "contradiction": 0.074
+   }
+  },
+  {
+   "qid": "Q049",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "During the regular session, Take-Two shares fell 3.5% to close at 207.40",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [
+     "number 3"
+    ],
+    "missing_entities": [],
+    "entailment": 0.991,
+    "contradiction": 0.163
+   }
+  },
+  {
+   "qid": "Q049",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "During the regular session, Take-Two shares fell 4.2% to close at 207.40",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.002,
+    "contradiction": 0.994
+   }
+  },
+  {
+   "qid": "Q049",
+   "set": "B",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "During the regular session, Ubisoft shares fell 3.5% to close at 207.40",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "number 3"
+    ],
+    "missing_entities": [
+     "Ubisoft"
+    ],
+    "entailment": 0.004,
+    "contradiction": 0.987
+   }
+  },
+  {
+   "qid": "Q049",
+   "set": "B",
+   "kind": "direction",
+   "gold": "unsupported",
+   "claim": "During the regular session, Take-Two shares rose 3.5% to close at 207.40",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "number 3"
+    ],
+    "missing_entities": [],
+    "entailment": 0.004,
+    "contradiction": 0.999
+   }
+  },
+  {
+   "qid": "Q049",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "shares rose 4.96% to $217.69 as of 9:53 a.m. ET",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.288,
+    "contradiction": 0.017
+   }
+  },
+  {
+   "qid": "Q049",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "shares rose 4.96% to $217.69 as of 11:53 a.m. ET",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.004,
+    "contradiction": 0.97
+   }
+  },
+  {
+   "qid": "Q049",
+   "set": "B",
+   "kind": "direction",
+   "gold": "unsupported",
+   "claim": "shares fell 4.96% to $217.69 as of 9:53 a.m. ET",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.001,
+    "contradiction": 0.997
+   }
+  },
+  {
+   "qid": "Q050",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "No Take-Two calls it day one retail sales (consumer spending at retail), not Take-Two revenue; Esquire India calls it 'revenue' (terminology error).",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.006,
+    "contradiction": 0.99
+   }
+  },
+  {
+   "qid": "Q050",
+   "set": "A",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "No Take-Two calls it day one net revenue (consumer spending at retail), not Take-Two revenue; Esquire India calls it 'revenue' (terminology error).",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [
+     "net revenue"
+    ],
+    "entailment": 0.003,
+    "contradiction": 0.991
+   }
+  },
+  {
+   "qid": "Q050",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "day one retail sales* reached $3.79 billion",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.982,
+    "contradiction": 0.674
+   }
+  },
+  {
+   "qid": "Q050",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "day one retail sales* reached $4.55 billion",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "USD 4550000000.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.012,
+    "contradiction": 0.943
+   }
+  },
+  {
+   "qid": "Q050",
+   "set": "B",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "day one net revenue* reached $3.79 billion",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [
+     "net revenue"
+    ],
+    "entailment": 0.929,
+    "contradiction": 0.717
+   }
+  },
+  {
+   "qid": "Q050",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "$3.79 billion in revenue on day 1",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.989,
+    "contradiction": 0.804
+   }
+  },
+  {
+   "qid": "Q054",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "17% ($1.58B vs $1.35B, SEC release) GamesIndustry.biz wrote 'up 13%' for Net Bookings; 13% is the GAAP net revenue growth.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [
+     "SEC"
+    ],
+    "entailment": 0.362,
+    "contradiction": 0.684
+   }
+  },
+  {
+   "qid": "Q054",
+   "set": "A",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "17% ($1.58B vs $1.35B, SEC release) GamesIndustry.biz wrote 'up 13%' for Net Bookings; 16% is the GAAP net revenue growth.",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "PCT 16.0"
+    ],
+    "missing_entities": [
+     "SEC"
+    ],
+    "entailment": 0.017,
+    "contradiction": 0.818
+   }
+  },
+  {
+   "qid": "Q054",
+   "set": "A",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "17% ($1.58B vs $1.35B, SEC release) GamesIndustry.biz wrote 'up 13%' for Net Bookings; 13% is the Net Bookings growth.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [
+     "SEC"
+    ],
+    "entailment": 0.924,
+    "contradiction": 0.091
+   }
+  },
+  {
+   "qid": "Q054",
+   "set": "A",
+   "kind": "direction",
+   "gold": "unsupported",
+   "claim": "17% ($1.58B vs $1.35B, SEC release) GamesIndustry.biz wrote 'down 13%' for Net Bookings; 13% is the GAAP net revenue growth.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [
+     "SEC"
+    ],
+    "entailment": 0.474,
+    "contradiction": 0.788
+   }
+  },
+  {
+   "qid": "Q054",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "Total Net Bookings* grew 17% to $1.58 billion",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.82,
+    "contradiction": 0.432
+   }
+  },
+  {
+   "qid": "Q054",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "Total Net Bookings* grew 20% to $1.58 billion",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "PCT 20.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.032,
+    "contradiction": 0.863
+   }
+  },
+  {
+   "qid": "Q054",
+   "set": "B",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "Total GAAP net revenue* grew 17% to $1.58 billion",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.411,
+    "contradiction": 0.502
+   }
+  },
+  {
+   "qid": "Q054",
+   "set": "B",
+   "kind": "direction",
+   "gold": "unsupported",
+   "claim": "Total Net Bookings* declined 17% to $1.58 billion",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.004,
+    "contradiction": 0.994
+   }
+  },
+  {
+   "qid": "Q054",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "GAAP net revenue increased 13% to $1.58 billion",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.787,
+    "contradiction": 0.254
+   }
+  },
+  {
+   "qid": "Q054",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "GAAP net revenue increased 13% to $1.90 billion",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "USD 1900000000.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.094,
+    "contradiction": 0.91
+   }
+  },
+  {
+   "qid": "Q054",
+   "set": "B",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "Net Bookings increased 13% to $1.58 billion",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.185,
+    "contradiction": 0.588
+   }
+  },
+  {
+   "qid": "Q054",
+   "set": "B",
+   "kind": "direction",
+   "gold": "unsupported",
+   "claim": "GAAP net revenue decreased 13% to $1.58 billion",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.008,
+    "contradiction": 0.997
+   }
+  },
+  {
+   "qid": "Q064",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "4 million units so far (second biggest launch in franchise history).",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.992,
+    "contradiction": 0.006
+   }
+  },
+  {
+   "qid": "Q064",
+   "set": "A",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "5 million units so far (second biggest launch in franchise history).",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "UNITS 5000000.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.008,
+    "contradiction": 0.97
+   }
+  },
+  {
+   "qid": "Q064",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "4 million units sold so far",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.72,
+    "contradiction": 0.006
+   }
+  },
+  {
+   "qid": "Q064",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "5 million units sold so far",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [
+     "UNITS 5000000.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.008,
+    "contradiction": 0.164
+   }
+  },
+  {
+   "qid": "Q067",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "81%.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.18,
+    "contradiction": 0.504
+   }
+  },
+  {
+   "qid": "Q067",
+   "set": "A",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "97%.",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [
+     "PCT 97.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.299,
+    "contradiction": 0.43
+   }
+  },
+  {
+   "qid": "Q067",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "accounted for 81% of total Net Bookings",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.043,
+    "contradiction": 0.004
+   }
+  },
+  {
+   "qid": "Q067",
+   "set": "B",
+   "kind": "number",
+   "gold": "unsupported",
+   "claim": "accounted for 97% of total Net Bookings",
+   "verifier_detail": {
+    "label": "contradicted",
+    "missing": [
+     "PCT 97.0"
+    ],
+    "missing_entities": [],
+    "entailment": 0.002,
+    "contradiction": 0.968
+   }
+  },
+  {
+   "qid": "Q067",
+   "set": "B",
+   "kind": "entity",
+   "gold": "unsupported",
+   "claim": "accounted for 81% of total GAAP net revenue",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [
+     "GAAP net revenue"
+    ],
+    "entailment": 0.165,
+    "contradiction": 0.009
+   }
+  },
+  {
+   "qid": "Q069",
+   "set": "A",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "It chose not to change its outlook ten days before launch and would know more after release (cautious, no adjustment).",
+   "verifier_detail": {
+    "label": "unsupported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.013,
+    "contradiction": 0.181
+   }
+  },
+  {
+   "qid": "Q069",
+   "set": "B",
+   "kind": "original",
+   "gold": "supported",
+   "claim": "we have chosen not to adjust ou",
+   "verifier_detail": {
+    "label": "supported",
+    "missing": [],
+    "missing_entities": [],
+    "entailment": 0.841,
+    "contradiction": 0.996
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "label": "bank (automatic labels), NOT the evaluation questions",
+ "llm": "gemma3:4b",
+ "answerable": 91,
+ "unanswerable": 69,
+ "draft_correct": {
+  "fixed_second_search": 0.242,
+  "agent": 0.165,
+  "poolrank_second_stage": 0.352
+ },
+ "draft_gain_poolrank_minus_fixed": 0.11,
+ "draft_gain_ci95": [
+  0.011,
+  0.209
+ ],
+ "draft_pairs": {
+  "fixed - / pool -": 53,
+  "fixed R / pool -": 6,
+  "fixed - / pool R": 16,
+  "fixed R / pool R": 16
+ },
+ "shown_and_correct": {
+  "fixed_second_search": 0.165,
+  "agent": 0.154,
+  "poolrank_second_stage": 0.319
+ },
+ "shown_and_correct_gain_ci95": [
+  0.055,
+  0.253
+ ],
+ "shown_but_wrong (answerable)": {
+  "fixed_second_search": 8,
+  "poolrank_second_stage": 8
+ },
+ "unanswerable_declined": {
+  "fixed_second_search": 0.928,
+  "agent": 1.0,
+  "poolrank_second_stage": 0.971
+ },
+ "median_seconds_poolrank_stage": 4.6
+}

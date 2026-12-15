@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 19155.15it/s]
+DRAFT pipeline check - queries not verified, NOT a result | split=dev n=18 chunks=w200 expansion=True
+strategy                    Hit@5                   MRR               nDCG@10        EvidenceCov@10  med ms
+dense            0.39 [0.17,0.61]      0.31 [0.14,0.51]      0.30 [0.14,0.48]      0.44 [0.24,0.65]     5.1
+auto             0.89 [0.72,1.00]      0.59 [0.43,0.75]      0.56 [0.41,0.70]      0.74 [0.57,0.89]     8.2
+  auto_vs_dense: MRR diff +0.281 [-0.001,+0.551] W/L/T 11/4/3
+saved experiments/results/DRAFT_b_retrieval_dev_w200_periodtwin_nonellm_s3.json

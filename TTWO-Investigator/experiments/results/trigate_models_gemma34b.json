@@ -1,0 +1,441 @@
+{
+ "label": "calibration bank (automatic labels), NOT the test set",
+ "llm": "gemma3:4b",
+ "splits": 100,
+ "train": "fit+cal parts of each split",
+ "seconds": 329,
+ "models": {
+  "logistic regression (TriGate)": {
+   "AUROC stage 1": {
+    "mean": 0.898,
+    "p5": 0.812,
+    "p95": 0.973
+   },
+   "AURC stage 1": {
+    "mean": 0.305,
+    "p5": 0.19,
+    "p95": 0.411
+   },
+   "Brier stage 1": {
+    "mean": 0.119,
+    "p5": 0.072,
+    "p95": 0.174
+   },
+   "ECE stage 1": {
+    "mean": 0.111,
+    "p5": 0.073,
+    "p95": 0.169
+   },
+   "AUROC stage 2": {
+    "mean": 0.915,
+    "p5": 0.862,
+    "p95": 0.972
+   },
+   "AURC stage 2": {
+    "mean": 0.294,
+    "p5": 0.205,
+    "p95": 0.381
+   },
+   "Brier stage 2": {
+    "mean": 0.111,
+    "p5": 0.07,
+    "p95": 0.15
+   },
+   "ECE stage 2": {
+    "mean": 0.099,
+    "p5": 0.059,
+    "p95": 0.155
+   },
+   "balanced: shown": {
+    "mean": 0.352,
+    "p5": 0.263,
+    "p95": 0.449
+   },
+   "balanced: error_shown": {
+    "mean": 0.207,
+    "p5": 0.088,
+    "p95": 0.404
+   },
+   "balanced: correct_answerable": {
+    "mean": 0.398,
+    "p5": 0.287,
+    "p95": 0.528
+   },
+   "balanced: wrong_answerable": {
+    "mean": 0.093,
+    "p5": 0.023,
+    "p95": 0.184
+   },
+   "balanced: unans_declined": {
+    "mean": 0.933,
+    "p5": 0.871,
+    "p95": 1.0
+   },
+   "balanced: retry": {
+    "mean": 0.78,
+    "p5": 0.693,
+    "p95": 0.855
+   }
+  },
+  "random forest": {
+   "AUROC stage 1": {
+    "mean": 0.874,
+    "p5": 0.751,
+    "p95": 0.965
+   },
+   "AURC stage 1": {
+    "mean": 0.306,
+    "p5": 0.194,
+    "p95": 0.417
+   },
+   "Brier stage 1": {
+    "mean": 0.132,
+    "p5": 0.089,
+    "p95": 0.181
+   },
+   "ECE stage 1": {
+    "mean": 0.152,
+    "p5": 0.099,
+    "p95": 0.204
+   },
+   "AUROC stage 2": {
+    "mean": 0.92,
+    "p5": 0.862,
+    "p95": 0.972
+   },
+   "AURC stage 2": {
+    "mean": 0.289,
+    "p5": 0.191,
+    "p95": 0.37
+   },
+   "Brier stage 2": {
+    "mean": 0.115,
+    "p5": 0.08,
+    "p95": 0.144
+   },
+   "ECE stage 2": {
+    "mean": 0.125,
+    "p5": 0.086,
+    "p95": 0.166
+   },
+   "balanced: shown": {
+    "mean": 0.316,
+    "p5": 0.229,
+    "p95": 0.388
+   },
+   "balanced: error_shown": {
+    "mean": 0.151,
+    "p5": 0.047,
+    "p95": 0.295
+   },
+   "balanced: correct_answerable": {
+    "mean": 0.383,
+    "p5": 0.265,
+    "p95": 0.495
+   },
+   "balanced: wrong_answerable": {
+    "mean": 0.059,
+    "p5": 0.021,
+    "p95": 0.112
+   },
+   "balanced: unans_declined": {
+    "mean": 0.946,
+    "p5": 0.9,
+    "p95": 1.0
+   },
+   "balanced: retry": {
+    "mean": 0.805,
+    "p5": 0.72,
+    "p95": 0.886
+   }
+  },
+  "gradient boosting": {
+   "AUROC stage 1": {
+    "mean": 0.883,
+    "p5": 0.803,
+    "p95": 0.962
+   },
+   "AURC stage 1": {
+    "mean": 0.309,
+    "p5": 0.196,
+    "p95": 0.428
+   },
+   "Brier stage 1": {
+    "mean": 0.133,
+    "p5": 0.082,
+    "p95": 0.195
+   },
+   "ECE stage 1": {
+    "mean": 0.12,
+    "p5": 0.068,
+    "p95": 0.185
+   },
+   "AUROC stage 2": {
+    "mean": 0.907,
+    "p5": 0.85,
+    "p95": 0.964
+   },
+   "AURC stage 2": {
+    "mean": 0.296,
+    "p5": 0.194,
+    "p95": 0.388
+   },
+   "Brier stage 2": {
+    "mean": 0.115,
+    "p5": 0.066,
+    "p95": 0.154
+   },
+   "ECE stage 2": {
+    "mean": 0.1,
+    "p5": 0.055,
+    "p95": 0.15
+   },
+   "balanced: shown": {
+    "mean": 0.349,
+    "p5": 0.278,
+    "p95": 0.438
+   },
+   "balanced: error_shown": {
+    "mean": 0.22,
+    "p5": 0.081,
+    "p95": 0.39
+   },
+   "balanced: correct_answerable": {
+    "mean": 0.389,
+    "p5": 0.282,
+    "p95": 0.5
+   },
+   "balanced: wrong_answerable": {
+    "mean": 0.094,
+    "p5": 0.034,
+    "p95": 0.163
+   },
+   "balanced: unans_declined": {
+    "mean": 0.928,
+    "p5": 0.869,
+    "p95": 0.979
+   },
+   "balanced: retry": {
+    "mean": 0.778,
+    "p5": 0.693,
+    "p95": 0.843
+   }
+  },
+  "NN 1 layer (16)": {
+   "AUROC stage 1": {
+    "mean": 0.8,
+    "p5": 0.633,
+    "p95": 0.929
+   },
+   "AURC stage 1": {
+    "mean": 0.372,
+    "p5": 0.224,
+    "p95": 0.576
+   },
+   "Brier stage 1": {
+    "mean": 0.182,
+    "p5": 0.119,
+    "p95": 0.248
+   },
+   "ECE stage 1": {
+    "mean": 0.158,
+    "p5": 0.094,
+    "p95": 0.242
+   },
+   "AUROC stage 2": {
+    "mean": 0.832,
+    "p5": 0.678,
+    "p95": 0.934
+   },
+   "AURC stage 2": {
+    "mean": 0.348,
+    "p5": 0.232,
+    "p95": 0.473
+   },
+   "Brier stage 2": {
+    "mean": 0.166,
+    "p5": 0.116,
+    "p95": 0.244
+   },
+   "ECE stage 2": {
+    "mean": 0.139,
+    "p5": 0.076,
+    "p95": 0.213
+   },
+   "balanced: shown": {
+    "mean": 0.379,
+    "p5": 0.267,
+    "p95": 0.534
+   },
+   "balanced: error_shown": {
+    "mean": 0.333,
+    "p5": 0.152,
+    "p95": 0.516
+   },
+   "balanced: correct_answerable": {
+    "mean": 0.352,
+    "p5": 0.241,
+    "p95": 0.455
+   },
+   "balanced: wrong_answerable": {
+    "mean": 0.163,
+    "p5": 0.063,
+    "p95": 0.315
+   },
+   "balanced: unans_declined": {
+    "mean": 0.904,
+    "p5": 0.818,
+    "p95": 0.978
+   },
+   "balanced: retry": {
+    "mean": 0.758,
+    "p5": 0.621,
+    "p95": 0.865
+   }
+  },
+  "NN 2 layers (64, 32)": {
+   "AUROC stage 1": {
+    "mean": 0.852,
+    "p5": 0.722,
+    "p95": 0.948
+   },
+   "AURC stage 1": {
+    "mean": 0.325,
+    "p5": 0.206,
+    "p95": 0.477
+   },
+   "Brier stage 1": {
+    "mean": 0.153,
+    "p5": 0.093,
+    "p95": 0.212
+   },
+   "ECE stage 1": {
+    "mean": 0.154,
+    "p5": 0.091,
+    "p95": 0.214
+   },
+   "AUROC stage 2": {
+    "mean": 0.879,
+    "p5": 0.793,
+    "p95": 0.95
+   },
+   "AURC stage 2": {
+    "mean": 0.313,
+    "p5": 0.21,
+    "p95": 0.413
+   },
+   "Brier stage 2": {
+    "mean": 0.141,
+    "p5": 0.084,
+    "p95": 0.199
+   },
+   "ECE stage 2": {
+    "mean": 0.133,
+    "p5": 0.082,
+    "p95": 0.209
+   },
+   "balanced: shown": {
+    "mean": 0.329,
+    "p5": 0.235,
+    "p95": 0.416
+   },
+   "balanced: error_shown": {
+    "mean": 0.217,
+    "p5": 0.075,
+    "p95": 0.389
+   },
+   "balanced: correct_answerable": {
+    "mean": 0.365,
+    "p5": 0.263,
+    "p95": 0.494
+   },
+   "balanced: wrong_answerable": {
+    "mean": 0.09,
+    "p5": 0.022,
+    "p95": 0.173
+   },
+   "balanced: unans_declined": {
+    "mean": 0.932,
+    "p5": 0.854,
+    "p95": 0.978
+   },
+   "balanced: retry": {
+    "mean": 0.786,
+    "p5": 0.697,
+    "p95": 0.872
+   }
+  },
+  "NN tuned (inner 3-fold CV)": {
+   "AUROC stage 1": {
+    "mean": 0.852,
+    "p5": 0.718,
+    "p95": 0.957
+   },
+   "AURC stage 1": {
+    "mean": 0.327,
+    "p5": 0.199,
+    "p95": 0.48
+   },
+   "Brier stage 1": {
+    "mean": 0.154,
+    "p5": 0.096,
+    "p95": 0.218
+   },
+   "ECE stage 1": {
+    "mean": 0.159,
+    "p5": 0.096,
+    "p95": 0.221
+   },
+   "AUROC stage 2": {
+    "mean": 0.875,
+    "p5": 0.745,
+    "p95": 0.95
+   },
+   "AURC stage 2": {
+    "mean": 0.317,
+    "p5": 0.22,
+    "p95": 0.444
+   },
+   "Brier stage 2": {
+    "mean": 0.143,
+    "p5": 0.09,
+    "p95": 0.209
+   },
+   "ECE stage 2": {
+    "mean": 0.136,
+    "p5": 0.088,
+    "p95": 0.208
+   },
+   "balanced: shown": {
+    "mean": 0.332,
+    "p5": 0.242,
+    "p95": 0.427
+   },
+   "balanced: error_shown": {
+    "mean": 0.225,
+    "p5": 0.071,
+    "p95": 0.4
+   },
+   "balanced: correct_answerable": {
+    "mean": 0.365,
+    "p5": 0.253,
+    "p95": 0.495
+   },
+   "balanced: wrong_answerable": {
+    "mean": 0.095,
+    "p5": 0.021,
+    "p95": 0.18
+   },
+   "balanced: unans_declined": {
+    "mean": 0.931,
+    "p5": 0.857,
+    "p95": 1.0
+   },
+   "balanced: retry": {
+    "mean": 0.785,
+    "p5": 0.697,
+    "p95": 0.87
+   }
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "grader": "Anuj (stated 2026-12-14: graded himself)",
+ "n": 50,
+ "sample": "50 random relations, seed 7, disjoint from Claude's 30 development sentences",
+ "overall": {
+  "fully_correct": {
+   "mean": 0.4,
+   "lo": 0.26,
+   "hi": 0.54,
+   "n": 50
+  },
+  "at_least_partly": {
+   "mean": 0.9,
+   "lo": 0.82,
+   "hi": 0.98,
+   "n": 50
+  },
+  "counts": {
+   "p": 25,
+   "y": 20,
+   "n": 5
+  }
+ },
+ "by_type": {
+  "metric_value": {
+   "n": 30,
+   "counts": {
+    "p": 23,
+    "y": 3,
+    "n": 4
+   },
+   "fully_correct": 0.1
+  },
+  "release_date": {
+   "n": 10,
+   "counts": {
+    "y": 7,
+    "n": 1,
+    "p": 2
+   },
+   "fully_correct": 0.7
+  },
+  "has_role": {
+   "n": 10,
+   "counts": {
+    "y": 10
+   },
+   "fully_correct": 1.0
+  },
+  "metric_value_sec": {
+   "n": 10,
+   "counts": {
+    "p": 6,
+    "y": 2,
+    "n": 2
+   }
+  },
+  "metric_value_company_ir": {
+   "n": 10,
+   "counts": {
+    "n": 2,
+    "y": 1,
+    "p": 7
+   }
+  },
+  "metric_value_news": {
+   "n": 10,
+   "counts": {
+    "p": 10
+   }
+  }
+ },
+ "run_utc": "2026-12-14T18:43:02+00:00"
+}

@@ -1,0 +1,87 @@
+{
+ "n_queries": 219,
+ "dims": 384,
+ "collections": {
+  "4579": {
+   "exact": {
+    "recall@10": 1.0,
+    "ms_per_query": 0.041,
+    "build_s": 0.0
+   },
+   "ivf nlist=270 nprobe=1": {
+    "recall@10": 0.417,
+    "ms_per_query": 0.013,
+    "build_s": 0.1
+   },
+   "ivf nlist=270 nprobe=4": {
+    "recall@10": 0.776,
+    "ms_per_query": 0.017,
+    "build_s": 0.1
+   },
+   "ivf nlist=270 nprobe=16": {
+    "recall@10": 0.923,
+    "ms_per_query": 0.035,
+    "build_s": 0.1
+   },
+   "ivf nlist=270 nprobe=64": {
+    "recall@10": 0.984,
+    "ms_per_query": 0.1,
+    "build_s": 0.1
+   }
+  },
+  "100000": {
+   "exact": {
+    "recall@10": 1.0,
+    "ms_per_query": 1.525,
+    "build_s": 0.0
+   },
+   "ivf nlist=1264 nprobe=1": {
+    "recall@10": 0.285,
+    "ms_per_query": 0.167,
+    "build_s": 9.2
+   },
+   "ivf nlist=1264 nprobe=4": {
+    "recall@10": 0.602,
+    "ms_per_query": 0.175,
+    "build_s": 9.2
+   },
+   "ivf nlist=1264 nprobe=16": {
+    "recall@10": 0.84,
+    "ms_per_query": 0.424,
+    "build_s": 9.2
+   },
+   "ivf nlist=1264 nprobe=64": {
+    "recall@10": 0.959,
+    "ms_per_query": 1.072,
+    "build_s": 9.2
+   }
+  },
+  "500000": {
+   "exact": {
+    "recall@10": 1.0,
+    "ms_per_query": 8.662,
+    "build_s": 0.0
+   },
+   "ivf nlist=2828 nprobe=1": {
+    "recall@10": 0.261,
+    "ms_per_query": 0.694,
+    "build_s": 52.2
+   },
+   "ivf nlist=2828 nprobe=4": {
+    "recall@10": 0.548,
+    "ms_per_query": 0.428,
+    "build_s": 52.2
+   },
+   "ivf nlist=2828 nprobe=16": {
+    "recall@10": 0.833,
+    "ms_per_query": 0.723,
+    "build_s": 52.2
+   },
+   "ivf nlist=2828 nprobe=64": {
+    "recall@10": 0.955,
+    "ms_per_query": 2.822,
+    "build_s": 52.2
+   }
+  }
+ }
+}

@@ -1,0 +1,44 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 14922.08it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 5873.11it/s]
+20/586 26.1s each | qa When did Take-Two Interactive complete the Zynga Acquisition -> 'INSUFFICIENT EVIDENCE: The passages do not state when the Zynga acquis' {'correct': False, 'how': 'span words 0.00'}
+40/586 25.6s each | xbrl What was Take-Two's cash and cash equivalents as of December -> "Take-Two's cash and cash equivalents were $1,206.8 million as of Decem" {'correct': True, 'how': 'exact'}
+60/586 25.3s each | xbrl How much total stockholders' equity did Take-Two have on Jun -> "Take-Two had $3,608.4 million in total stockholders' equity on June 30" {'correct': True, 'how': 'exact'}
+80/586 25.2s each | un_future Total cost of revenue of Take-Two for the fiscal year ended  -> 'INSUFFICIENT EVIDENCE: The passages only provide outlooks and data for' None
+100/586 26.4s each | un_removed How much prepaid expenses and other current assets did Take- -> 'Take-Two had $355.7 million in prepaid expenses and other current asse' {'correct': False, 'how': 'wrong value'}
+120/586 27.1s each | un_removed What was Take-Two's general and administrative expense in th -> 'INSUFFICIENT EVIDENCE: The question asks about the second quarter of f' {'correct': False, 'how': 'wrong value'}
+140/586 26.7s each | un_future How much total cost of revenue did Take-Two report for fisca -> 'INSUFFICIENT EVIDENCE: The question asks about the fiscal third quarte' None
+160/586 26.9s each | un_company What was Electronic Arts's net bookings in the three months  -> 'INSUFFICIENT EVIDENCE: Electronic Arts is not mentioned in any of the ' None
+180/586 26.4s each | xbrl Can you tell me Take-Two's interest expense on debt for the  -> "Take-Two's interest expense for the first quarter of fiscal 2026 was $" {'correct': False, 'how': 'wrong value'}
+200/586 25.9s each | qa What is Rockstar's president and founder's name? -> "INSUFFICIENT EVIDENCE: Rockstar's president and founder's name is miss" {'correct': False, 'how': 'span words 0.00'}
+220/586 25.7s each | un_removed What year was Grand Theft Auto IV released? -> 'Grand Theft Auto IV was released alongside other blockbuster entries i' {'correct': False, 'how': 'span words 1.00'}
+240/586 25.4s each | xbrl What was Take-Two's depreciation and amortization expense in -> "Take-Two's depreciation expense in Q1 FY2027 was $44 [1]. Their amorti" {'correct': False, 'how': 'wrong value'}
+260/586 25.5s each | qa What period does Take-Two project net bookings between $5.9  -> 'Take-Two initially projected net bookings between $5.9 to $6.0 billion' {'correct': False, 'how': 'span words 0.00'}
+280/586 25.7s each | xbrl How much short-term investments did Take-Two have on Septemb -> 'Take-Two had $246.4 of short-term investments on September 30, 2025 [2' {'correct': True, 'how': 'unit_missing'}
+300/586 25.7s each | xbrl How much general and administrative expense did Take-Two rep -> 'General and administrative expenses increased by $167.2 for the fiscal' {'correct': False, 'how': 'wrong value'}
+320/586 26.0s each | un_future How much depreciation and amortization expense did Take-Two  -> 'The third quarter of fiscal 2027 corresponds to the three months endin' None
+340/586 26.1s each | xbrl Loss before income taxes of Take-Two for Q2 fiscal 2027? -> 'The loss before income taxes for Take-Two for Q2 fiscal 2027 was $(111' {'correct': True, 'how': 'exact'}
+360/586 26.1s each | xbrl Can you tell me Take-Two's total cost of revenue for FY2026? -> "Take-Two's total cost of revenue for Fiscal Year 2026 is projected to " {'correct': False, 'how': 'wrong value'}
+380/586 25.9s each | un_future Can you tell me Take-Two's general and administrative expens -> 'INSUFFICIENT EVIDENCE: fiscal year 2030' None
+400/586 25.7s each | un_past How much interest expense on debt did Take-Two report for Q4 -> 'INSUFFICIENT EVIDENCE: The passages do not contain information about Q' None
+420/586 25.5s each | un_removed How much total current assets did Take-Two have on December  -> 'INSUFFICIENT EVIDENCE: The question asks for the total current assets ' {'correct': False, 'how': 'no value'}
+440/586 25.4s each | un_past What was Take-Two's comprehensive loss in fiscal first quart -> 'INSUFFICIENT EVIDENCE: The passages do not contain information about t' None
+460/586 25.2s each | un_removed What was Take-Two's general and administrative expense in Q1 -> 'INSUFFICIENT EVIDENCE: General and administrative expense is not menti' {'correct': False, 'how': 'no value'}
+480/586 25.2s each | xbrl What was Take-Two's fixed assets, net as of June 30, 2025? -> "Take-Two's fixed assets, net were $443.8 million as of June 30, 2025 [" {'correct': False, 'how': 'wrong value'}
+500/586 25.2s each | xbrl Can you tell me Take-Two's gross profit for the second quart -> 'INSUFFICIENT EVIDENCE: Gross profit is not mentioned in the provided p' {'correct': False, 'how': 'no value'}
+520/586 25.1s each | xbrl What was Take-Two's accounts receivable, net as of September -> "INSUFFICIENT EVIDENCE: The passages do not specify what Take-Two's acc" {'correct': False, 'how': 'no value'}
+540/586 25.2s each | xbrl Can you tell me Take-Two's income tax provision or benefit f -> "Take-Two's provision for income taxes for the three months ended March" {'correct': False, 'how': 'wrong value'}
+560/586 25.0s each | xbrl Can you tell me Take-Two's general and administrative expens -> 'INSUFFICIENT EVIDENCE: General and administrative expense is not menti' {'correct': False, 'how': 'no value'}
+580/586 24.9s each | xbrl What was Take-Two's income tax provision or benefit in the t -> 'The provision for income taxes for the three months ended September 30' {'correct': False, 'how': 'wrong value'}
+COLLECT_DONE
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 15039.31it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 12584.84it/s]
+CLAIMS_DONE 585
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13751.59it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 11946.21it/s]
+COLLECT_DONE
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13912.27it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 11974.58it/s]
+20/50 27.8s each | test How did Take-Two's full-time headcount change from March 202 -> "Take-Two's development staff headcount was 9,639 as of March 31, 2024 " None
+40/50 29.4s each | test How much had GTA VI pre-orders earned on PlayStation versus  -> 'GTA VI pre-orders have reached an estimated $1 billion in total across' None
+COLLECT_DONE
+CHAIN12_DONE

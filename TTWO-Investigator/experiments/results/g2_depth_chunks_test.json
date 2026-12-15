@@ -1,0 +1,164 @@
+{
+ "chunks_w200_o40|bm25": {
+  "1": {
+   "coverage": 0.263,
+   "hit": 0.333,
+   "tokens_median": 136
+  },
+  "3": {
+   "coverage": 0.396,
+   "hit": 0.489,
+   "tokens_median": 404
+  },
+  "5": {
+   "coverage": 0.463,
+   "hit": 0.556,
+   "tokens_median": 700
+  },
+  "10": {
+   "coverage": 0.548,
+   "hit": 0.644,
+   "tokens_median": 1415
+  },
+  "20": {
+   "coverage": 0.644,
+   "hit": 0.756,
+   "tokens_median": 2797
+  }
+ },
+ "chunks_w200_o40|dense": {
+  "1": {
+   "coverage": 0.096,
+   "hit": 0.133,
+   "tokens_median": 161
+  },
+  "3": {
+   "coverage": 0.23,
+   "hit": 0.289,
+   "tokens_median": 455
+  },
+  "5": {
+   "coverage": 0.252,
+   "hit": 0.311,
+   "tokens_median": 767
+  },
+  "10": {
+   "coverage": 0.341,
+   "hit": 0.4,
+   "tokens_median": 1565
+  },
+  "20": {
+   "coverage": 0.393,
+   "hit": 0.467,
+   "tokens_median": 3181
+  }
+ },
+ "chunks_w200_o40|auto": {
+  "1": {
+   "coverage": 0.148,
+   "hit": 0.222,
+   "tokens_median": 154
+  },
+  "3": {
+   "coverage": 0.3,
+   "hit": 0.444,
+   "tokens_median": 465
+  },
+  "5": {
+   "coverage": 0.4,
+   "hit": 0.556,
+   "tokens_median": 743
+  },
+  "10": {
+   "coverage": 0.474,
+   "hit": 0.644,
+   "tokens_median": 1577
+  },
+  "20": {
+   "coverage": 0.678,
+   "hit": 0.844,
+   "tokens_median": 3133
+  }
+ },
+ "chunks_w400_o60|bm25": {
+  "1": {
+   "coverage": 0.296,
+   "hit": 0.378,
+   "tokens_median": 189
+  },
+  "3": {
+   "coverage": 0.37,
+   "hit": 0.489,
+   "tokens_median": 679
+  },
+  "5": {
+   "coverage": 0.415,
+   "hit": 0.533,
+   "tokens_median": 1093
+  },
+  "10": {
+   "coverage": 0.559,
+   "hit": 0.667,
+   "tokens_median": 2182
+  },
+  "20": {
+   "coverage": 0.633,
+   "hit": 0.756,
+   "tokens_median": 4099
+  }
+ },
+ "chunks_w400_o60|dense": {
+  "1": {
+   "coverage": 0.096,
+   "hit": 0.133,
+   "tokens_median": 173
+  },
+  "3": {
+   "coverage": 0.259,
+   "hit": 0.333,
+   "tokens_median": 623
+  },
+  "5": {
+   "coverage": 0.304,
+   "hit": 0.378,
+   "tokens_median": 1043
+  },
+  "10": {
+   "coverage": 0.393,
+   "hit": 0.467,
+   "tokens_median": 2141
+  },
+  "20": {
+   "coverage": 0.444,
+   "hit": 0.556,
+   "tokens_median": 4764
+  }
+ },
+ "chunks_w400_o60|auto": {
+  "1": {
+   "coverage": 0.215,
+   "hit": 0.311,
+   "tokens_median": 288
+  },
+  "3": {
+   "coverage": 0.326,
+   "hit": 0.444,
+   "tokens_median": 716
+  },
+  "5": {
+   "coverage": 0.437,
+   "hit": 0.622,
+   "tokens_median": 1129
+  },
+  "10": {
+   "coverage": 0.567,
+   "hit": 0.733,
+   "tokens_median": 2366
+  },
+  "20": {
+   "coverage": 0.707,
+   "hit": 0.867,
+   "tokens_median": 4898
+  }
+ }
+}

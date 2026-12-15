@@ -1,0 +1,27 @@
+policy | answerable shown | shown with gold numbers | all gold numbers present | none present | mean number recall among shown | unanswerables declined
+== dev gemma34b
+trigate                   5/18   4   1   1  0.50  1/1
+trigate_fixed_0.5        12/18  11   5   1  0.67  1/1
+old_rule+short_fix       15/18  13   5   1  0.63  0/1
+draft_no_gate            18/18  15   7   1  0.68  0/1
+== dev gemma312b
+trigate                   2/18   1   0   0  0.50  1/1
+trigate_fixed_0.5        13/18  12   6   1  0.74  1/1
+old_rule+short_fix       14/18  13   7   0  0.82  1/1
+draft_no_gate            18/18  15   9   0  0.84  0/1
+== test gemma34b
+trigate                   6/45   5   3   0  0.80  5/5
+trigate_fixed_0.5        28/45  23   8   4  0.57  4/5
+old_rule+short_fix       32/45  29  11   5  0.59  3/5
+draft_no_gate            39/45  34  12   7  0.54  3/5
+first run: llm_only       2/45   2   0   2  0.00  5/5
+first run: basic_rag     35/45  29  10   6  0.55  4/5
+first run: full          24/45  19   9   1  0.68  4/5
+first run: full_round1   39/45  34  12   7  0.54  3/5
+== test gemma312b
+trigate                   2/45   2   1   0  0.75  5/5
+trigate_fixed_0.5        34/45  28  16   1  0.74  5/5
+old_rule+short_fix       32/45  28  18   1  0.78  4/5
+draft_no_gate            39/45  34  20   3  0.72  4/5
+first run: full          37/45  34  19   3  0.72  2/5
+first run: full_round1   39/45  34  20   3  0.72  4/5

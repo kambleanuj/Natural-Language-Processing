@@ -1,0 +1,58 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 44300.54it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 29653.14it/s]
+1/50 Q001 answered               0 steps  22.4s | "Take-Two's Net Bookings in the second quarter of fiscal 2027 were $1.60 billion [1][2][3]."
+2/50 Q004 abstained              0 steps  34.4s | 'I cannot answer this reliably from the documents.'
+3/50 Q006 answered               0 steps  15.7s | 'Take-Two Interactive recorded goodwill impairment charges of $3,545.2 in fiscal year 2025 '
+4/50 Q007 answered               0 steps  16.9s | 'Take-Two announced $3.79 billion in day-one retail sales for Grand Theft Auto VI [1][2]. T'
+5/50 Q008 abstained              0 steps  19.3s | 'I cannot answer this reliably from the documents.'
+6/50 Q009 answered_after_retry   0 steps  17.7s | 'Grand Theft Auto VI achieved a near perfect score of 99 on Metacritic [1].'
+7/50 Q010 abstained              0 steps  31.0s | 'I cannot answer this reliably from the documents.'
+8/50 Q011 answered_after_retry   0 steps  24.2s | 'Net Bookings from recurrent consumer spending decreased by 9% in Q2 FY2027 [6]. This contr'
+9/50 Q012 answered               0 steps  11.4s | "Take-Two's total Net Bookings for fiscal year 2025 were $5.65 billion [2]."
+10/50 Q013 abstained              0 steps  36.7s | 'I cannot answer this reliably from the documents.'
+11/50 Q014 answered               0 steps  14.7s | 'Take-Two\'s Net Bookings in Q1 fiscal 2027 were $1.39 billion [2][5]. This was "slightly ab'
+12/50 Q015 answered               0 steps  11.9s | 'Take-Two planned approximately $290 million in capital expenditures for fiscal year 2027 ['
+13/50 Q016 answered               0 steps   9.4s | 'Take-Two had 12,909 full-time employees as of March 31, 2026 [5].'
+14/50 Q018 answered               0 steps  12.7s | "Lainie Goldstein is Take-Two's Chief Financial Officer [1][2][3]. She has been with Take-T"
+15/50 Q019 answered               0 steps  12.7s | 'Strauss Zelnick is the Chairman and Chief Executive Officer of Take-Two Interactive Softwa'
+16/50 Q020 answered               0 steps  14.3s | 'Take-Two agreed to buy Gearbox from Embracer Group AB [2][3][5]. The purchase price is $46'
+17/50 Q022 abstained              0 steps  11.9s | 'I cannot answer this reliably from the documents.'
+18/50 Q024 answered               0 steps  14.3s | 'GTA VI was moved to May 26, 2026 [1][2][3]. Rockstar Games announced this delay on May 2, '
+19/50 Q025 answered               0 steps  17.1s | 'Take-Two initially stated GTA VI would release on May 26, 2026 [1][2][4]. Following the No'
+20/50 Q027 answered_after_retry   0 steps  29.1s | "Take-Two's full-time headcount changed from 9,639 in March 2024 to 9,998 in March 2026 [2]"
+21/50 Q028 answered               0 steps  14.4s | 'Net Bookings in Q2 FY2026 were $1.96 billion [3][5]. This represents a 33% growth compared'
+22/50 Q029 answered_after_retry   0 steps  20.0s | 'Grand Theft Auto VI development began in earnest in 2020 [1]. According to Take-Two boss S'
+23/50 Q031 answered               0 steps  13.3s | "Sid Meier's Civilization VII was scheduled to release on February 11, 2025 [3][4][5]. Prio"
+24/50 Q032 answered_after_retry   0 steps  21.4s | 'Rockstar postponed Grand Theft Auto VI to November 19, 2026, to allow "additional polish" '
+25/50 Q034 abstained              0 steps  38.5s | 'I cannot answer this reliably from the documents.'
+26/50 Q035 answered               0 steps  15.0s | 'Demand for GTA VI was described as "unprecedented" [4]. Pre-orders were tracking "far in e'
+27/50 Q036 answered               0 steps  11.7s | 'Sensor Tower estimates video game sales based on in-app purchase revenue, combined App Sto'
+28/50 Q037 answered_after_retry   0 steps  33.6s | "The gap between Take-Two's reported GTA 6 day-one retail sales and Sensor Tower's estimate"
+29/50 Q038 abstained              0 steps  40.0s | 'I cannot answer this reliably from the documents.'
+30/50 Q039 abstained              0 steps  35.1s | 'I cannot answer this reliably from the documents.'
+31/50 Q042 abstained              0 steps  36.3s | 'I cannot answer this reliably from the documents.'
+32/50 Q043 answered               0 steps  21.1s | 'Take-Two held its Q4 fiscal 2025 earnings call on May 15, 2025 [1][3][4]. Sources,,,,, and'
+33/50 Q044 answered               0 steps  12.7s | 'Outlets reported a new release date of May 26, 2026 for GTA VI on May 2, 2025 [1][2][3]. T'
+34/50 Q045 answered               0 steps  13.3s | "Take-Two's GAAP net revenue fell 15.4% [1][6]. The GAAP net revenue was $1.5 billion, down"
+35/50 Q047 answered               0 steps  15.7s | 'Recurrent consumer spending decreased in Q2 FY2027 [1][2][3]. Net Bookings from recurrent '
+36/50 Q048 answered               0 steps  17.5s | 'Take-Two Interactive beat the Zacks Consensus Estimate for adjusted earnings in Q2 FY2027 '
+37/50 Q051 answered               0 steps  14.9s | 'Grand Theft Auto VI has crossed $1 billion in estimated digital presales, with approximate'
+38/50 Q052 answered_after_retry   0 steps  32.5s | 'GTA VI made $3.79 billion in day-one retail sales [2][5]. Forbes estimates Sam Houser may '
+39/50 Q053 answered_after_retry   0 steps  28.5s | 'Take-Two anticipates capital expenditures to be approximately $290.0 in fiscal year 2027 ['
+40/50 Q055 answered_after_retry   0 steps  27.4s | 'Sensor Tower estimates that GTA 6 pre-orders have reached $1 billion and 10.31 million uni'
+41/50 Q056 abstained              0 steps  31.0s | 'I cannot answer this reliably from the documents.'
+42/50 Q057 answered               0 steps  16.5s | 'The GamesIndustry.biz report initially stated the release date was November 26, 2026 [1][2'
+43/50 Q058 answered               0 steps  16.9s | 'Take-Two Interactive reported Q2 FY2027 Net Bookings of $1.60 billion [1][4]. GamesIndustr'
+44/50 Q059 abstained              0 steps  12.5s | 'I cannot answer this reliably from the documents.'
+45/50 Q060 abstained              0 steps  32.0s | 'I cannot answer this reliably from the documents.'
+46/50 Q062 abstained              0 steps  11.3s | 'I cannot answer this reliably from the documents.'
+47/50 Q063 abstained              0 steps  11.3s | 'I cannot answer this reliably from the documents.'
+48/50 Q065 answered_after_retry   0 steps  24.5s | "Take-Two's stock price fell by nearly $30 per share in after-hours trading immediately aft"
+49/50 Q066 abstained              0 steps  17.2s | 'I cannot answer this reliably from the documents.'
+50/50 Q068 abstained              0 steps   8.8s | 'I cannot answer this reliably from the documents.'
+pipeline (live)                      {'number_recall_all': 0.479, 'all_numbers_right': 0.359, 'term_recall_all': 0.395, 'false_abstention_rate': 0.244, 'correct_declines': '5/5', 'median_seconds': 17.0, 'answerable_shown': '34/45', 'shown_all_numbers': 14, 'shown_no_numbers': 3, 'mean_number_recall_among_shown': 0.667}
+pipeline: TriGate balanced           {'number_recall_all': 0.532, 'all_numbers_right': 0.41, 'term_recall_all': 0.429, 'false_abstention_rate': 0.244, 'correct_declines': '5/5', 'median_seconds': 16.34, 'answerable_shown': '34/45', 'shown_all_numbers': 16, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.74}
+pipeline: draft, no gate             {'number_recall_all': 0.612, 'all_numbers_right': 0.5, 'term_recall_all': 0.46, 'false_abstention_rate': 0.133, 'correct_declines': '4/5', 'median_seconds': 6.92, 'answerable_shown': '39/45', 'shown_all_numbers': 20, 'shown_no_numbers': 3, 'mean_number_recall_among_shown': 0.72}
+pipeline: old verifier + short fix   {'number_recall_all': 0.531, 'all_numbers_right': 0.439, 'term_recall_all': 0.414, 'false_abstention_rate': 0.289, 'correct_declines': '4/5', 'median_seconds': 16.73, 'answerable_shown': '32/45', 'shown_all_numbers': 18, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.777}
+agent: warm start, no PoolRank       {'number_recall_all': 0.462, 'all_numbers_right': 0.35, 'term_recall_all': 0.37, 'false_abstention_rate': 0.289, 'correct_declines': '5/5', 'median_seconds': 20.75, 'answerable_shown': '32/45', 'shown_all_numbers': 14, 'shown_no_numbers': 2, 'mean_number_recall_among_shown': 0.684}
+agent actions: {'stage1': 50, 'stage2': 26} | status: {'answered': 24, 'abstained': 16, 'answered_after_retry': 10} | mean tool steps: 0.0

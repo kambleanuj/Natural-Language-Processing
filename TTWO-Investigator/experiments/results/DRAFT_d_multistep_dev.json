@@ -1,0 +1,147 @@
+{
+ "label": "DRAFT pipeline check - queries not verified, NOT a result",
+ "rows": [
+  {
+   "id": "Q026",
+   "type": "temporal",
+   "pattern": "timeline",
+   "n_steps": 1,
+   "n_evidence": 4,
+   "single_cov": 0.25,
+   "single_all": 0.0,
+   "multi10_cov": 0.25,
+   "multi10_all": 0.0,
+   "union_cov": 0.25,
+   "union_all": 0.0
+  },
+  {
+   "id": "Q033",
+   "type": "semantic",
+   "pattern": "single",
+   "n_steps": 1,
+   "n_evidence": 2,
+   "single_cov": 0.5,
+   "single_all": 0.0,
+   "multi10_cov": 0.5,
+   "multi10_all": 0.0,
+   "union_cov": 0.5,
+   "union_all": 0.0
+  },
+  {
+   "id": "Q040",
+   "type": "multi_hop",
+   "pattern": "two_entities",
+   "n_steps": 2,
+   "n_evidence": 2,
+   "single_cov": 0.5,
+   "single_all": 0.0,
+   "multi10_cov": 0.5,
+   "multi10_all": 0.0,
+   "union_cov": 0.5,
+   "union_all": 0.0
+  },
+  {
+   "id": "Q041",
+   "type": "multi_hop",
+   "pattern": "two_periods",
+   "n_steps": 2,
+   "n_evidence": 2,
+   "single_cov": 0.0,
+   "single_all": 0.0,
+   "multi10_cov": 0.0,
+   "multi10_all": 0.0,
+   "union_cov": 0.0,
+   "union_all": 0.0
+  },
+  {
+   "id": "Q046",
+   "type": "contradiction",
+   "pattern": "conflicts",
+   "n_steps": 1,
+   "n_evidence": 2,
+   "single_cov": 1.0,
+   "single_all": 1.0,
+   "multi10_cov": 1.0,
+   "multi10_all": 1.0,
+   "union_cov": 1.0,
+   "union_all": 1.0
+  },
+  {
+   "id": "Q049",
+   "type": "contradiction",
+   "pattern": "conflicts",
+   "n_steps": 1,
+   "n_evidence": 2,
+   "single_cov": 0.5,
+   "single_all": 0.0,
+   "multi10_cov": 0.5,
+   "multi10_all": 0.0,
+   "union_cov": 0.5,
+   "union_all": 0.0
+  },
+  {
+   "id": "Q050",
+   "type": "contradiction",
+   "pattern": "single",
+   "n_steps": 1,
+   "n_evidence": 2,
+   "single_cov": 0.5,
+   "single_all": 0.0,
+   "multi10_cov": 0.5,
+   "multi10_all": 0.0,
+   "union_cov": 0.5,
+   "union_all": 0.0
+  },
+  {
+   "id": "Q054",
+   "type": "contradiction",
+   "pattern": "single",
+   "n_steps": 1,
+   "n_evidence": 3,
+   "single_cov": 1.0,
+   "single_all": 1.0,
+   "multi10_cov": 1.0,
+   "multi10_all": 1.0,
+   "union_cov": 1.0,
+   "union_all": 1.0
+  }
+ ],
+ "summary": {
+  "single_cov": {
+   "mean": 0.5312,
+   "lo": 0.3125,
+   "hi": 0.75,
+   "n": 8
+  },
+  "multi10_cov": {
+   "mean": 0.5312,
+   "lo": 0.3125,
+   "hi": 0.75,
+   "n": 8
+  },
+  "union_cov": {
+   "mean": 0.5312,
+   "lo": 0.3125,
+   "hi": 0.75,
+   "n": 8
+  },
+  "single_all": {
+   "mean": 0.25,
+   "lo": 0.0,
+   "hi": 0.625,
+   "n": 8
+  },
+  "multi10_all": {
+   "mean": 0.25,
+   "lo": 0.0,
+   "hi": 0.625,
+   "n": 8
+  },
+  "union_all": {
+   "mean": 0.25,
+   "lo": 0.0,
+   "hi": 0.625,
+   "n": 8
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "tag": "none_s1_llmeval",
+ "config": {
+  "tag": "none_s1_llmeval",
+  "negatives": "twin",
+  "prefix": true,
+  "lambda_distill": 0.1,
+  "lambda_period": 0.0,
+  "period_dims": 64,
+  "n_neg": 2,
+  "epochs": 3,
+  "bs": 16,
+  "lr": 0.0005,
+  "r": 8,
+  "alpha": 16,
+  "tau": 0.05,
+  "max_len": 288,
+  "seed": 1,
+  "eval_only": true,
+  "eval_model": "models/periodtwin_none_s1",
+  "no_save": false,
+  "data": "template"
+ },
+ "device": "mps",
+ "data_stats": {
+  "chunks": 4579,
+  "chunks_with_period": 4238,
+  "chunks_with_twin": 3255,
+  "chunks_with_copy": 831,
+  "twin_sim": 0.85,
+  "examples": 1672,
+  "train": 1508,
+  "heldout": 152,
+  "pseudo_train": 3133,
+  "claim_queries_train": 182,
+  "holdout_periods": [
+   "Q3 FY2025"
+  ],
+  "seed": 20261211,
+  "mean_twins_per_chunk": 6.71
+ },
+ "heldout_before": {
+  "n": 152,
+  "MRR": 0.1449,
+  "Hit@1": 0.0658,
+  "Hit@10": 0.3947,
+  "median_rank": 15.0,
+  "wrong_period@1": 0.375
+ },
+ "n_train_queries": 1508,
+ "heldout_llm_before": {
+  "n": 214,
+  "MRR": 0.469,
+  "Hit@1": 0.3692,
+  "Hit@10": 0.6449,
+  "median_rank": 3.0,
+  "wrong_period@1": 0.1216
+ }
+}

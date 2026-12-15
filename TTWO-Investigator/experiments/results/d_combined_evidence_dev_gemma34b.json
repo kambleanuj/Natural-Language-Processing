@@ -1,0 +1,460 @@
+{
+ "run_utc": "2026-12-14T18:26:45+00:00",
+ "split": "dev",
+ "llm": "gemma3:4b",
+ "snapshot": "f8bea7c6d220",
+ "chunks": "chunks_w200_o40.jsonl",
+ "temperature": 0,
+ "seed": 0,
+ "summary": {
+  "n_questions": 8,
+  "all": {
+   "mean": 0.5435,
+   "lo": 0.3748,
+   "hi": 0.7206,
+   "n": 8
+  },
+  "best_single": {
+   "mean": 0.7009,
+   "lo": 0.5001,
+   "hi": 0.8855,
+   "n": 8
+  },
+  "mean_drop_one": {
+   "mean": 0.5849,
+   "lo": 0.416,
+   "hi": 0.75,
+   "n": 8
+  },
+  "all_minus_best_single": {
+   "diff": -0.1574,
+   "lo": -0.3545,
+   "hi": 0.0719,
+   "p_bootstrap": 0.1574,
+   "wins": 1,
+   "losses": 5,
+   "ties": 2
+  },
+  "depends_on_combined": "1/8"
+ },
+ "rows": [
+  {
+   "id": "Q026",
+   "type": "temporal",
+   "n_items": 4,
+   "basis": "numbers",
+   "conditions": {
+    "ALL": {
+     "recall": 0.5,
+     "declined": false,
+     "answer": "Here\u2019s an analysis of the changes in GTA VI\u2019s release date, based on the provided evidence passages, and identifying the most recent statement:\n\nInitially, the release was planned for 2025 [3], then later shifted to November 19, 2026 [4]. The most recent information states the release will be in Fall of 2025 [2], and finally, the most recent statement confirms the release date is November 19, 2026 [9]. \n\nTherefore, the most recent statement is [9].",
+     "n_passages": 9,
+     "evidence_chunks": 7
+    },
+    "DROP1": {
+     "recall": 1.0,
+     "declined": false,
+     "answer": "Here\u2019s a breakdown of the changes in the GTA VI release date, presented in chronological order, with the most recent information at the end:\n\n1.  **[3] (2024-08-09):** Initially, Rockstar planned to release Grand Theft Auto VI in the Fall of 2025 [3].\n2.  **[5] (2024-11-07):** The release date remained in the Fall of 2025 [5].\n3.  **[6] (2024-11-07):** The release date remained in the Fall of 2025 [6].\n4.  **[7] (2025-05-02):** The release date was pushed to March 26, 2026 [7].\n5.  **[8] (2025-11-06):** The release date was further pushed to November 19, 2026 [8].\n6.  **[9] (2026-11-20):** The release date was finalized at November 19, 2026 [9].\n\nThe most recent information is [9] (2026-11-20), confirming the final release date of November 19, 2026.",
+     "n_passages": 9,
+     "evidence_chunks": 3
+    },
+    "ONLY1": {
+     "recall": 0.0,
+     "declined": false,
+     "answer": "The planned release date of Grand Theft Auto VI has been subject to several updates. Initially, it was planned for the Fall of calendar 2025 [1][5][8]. However, the release date was later revised to Fall of calendar 2025 [3][5][7]. The most recent information confirms the release date remains Fall of calendar 2025 [8].",
+     "n_passages": 9,
+     "evidence_chunks": 4
+    },
+    "DROP2": {
+     "recall": 0.5,
+     "declined": false,
+     "answer": "Here\u2019s a breakdown of the changes in the planned GTA VI release date, presented in chronological order, with the most recent information at the end:\n\n*   **[2] (2024-05-22):** Initially, Rockstar Games announced that Grand Theft Auto VI would be released in the Fall of calendar 2025 [2].\n*   **[3] (2024-08-09):** The release date remained unchanged at Fall of calendar 2025 [3].\n*   **[4] (2025-11-06):** Rockstar Games announced a revised release date of November 19, 2026 [4].\n*   **[6] (2025-02-06):** The release date remained November 19, 2026 [6].\n*   **[7] (2025-02-06):** The release date remained November 19, 2026 [7].\n*   **[8] (2024-11-06):** The release date remained November 19, 2026 [8].\n*   **[9] (2026-11-20):** The release date was changed to Fall of calendar 2025 [9].\n\nThe most recent information regarding the release date is found in passage [9], stating that Grand Theft Auto VI will be released in Fall of calendar 2025.",
+     "n_passages": 9,
+     "evidence_chunks": 6
+    },
+    "ONLY2": {
+     "recall": 0.5,
+     "declined": false,
+     "answer": "The planned release date of GTA VI has been pushed back multiple times. Initially, it was slated for the Fall of calendar 2025 [2], [5], [6], [9]. However, Rockstar Games announced a delay to May 26, 2026 [7], [8]. The most recent statement confirms the release date is May 26, 2026 [9].",
+     "n_passages": 9,
+     "evidence_chunks": 1
+    },
+    "DROP3": {
+     "recall": 0.5,
+     "declined": false,
+     "answer": "Here\u2019s an analysis of the changes in the GTA VI release date, presented in chronological order, with the most recent information at the end:\n\nInitially, the release was planned for 2025 [2], but the Shortcut article reported a delay to March 26, 2026 [4]. The 10-Q document confirmed the Fall of calendar 2025 release date [3]. The 8-K/EX-99.1 release on November 20, 2026, announced that the game had achieved $3.79 billion in day one retail sales and launched as the highest-grossing entertainment property and highest-rated game of all time [9].\n\nTherefore, the most recent information regarding the release date is the November 20, 2026 announcement [9].",
+     "n_passages": 9,
+     "evidence_chunks": 6
+    },
+    "ONLY3": {
+     "recall": 1.0,
+     "declined": false,
+     "answer": "The planned release date of Grand Theft Auto VI has been pushed back multiple times. Initially, it was slated for the Fall of calendar 2025 [2], [5], [6], [9]. However, Rockstar Games announced a delay to November 19, 2026 [9], and then again to May 26, 2026 [7], [8]. The most recent statement confirms the release date is now November 19, 2026 [9].",
+     "n_passages": 9,
+     "evidence_chunks": 1
+    },
+    "DROP4": {
+     "recall": 1.0,
+     "declined": false,
+     "answer": "The planned release date of GTA VI has shifted multiple times. Initially, Rockstar Games aimed for a 2025 release [2], [3], but The Shortcut reported a delay to March 26, 2026 [4]. Later, Take-Two Interactive announced a further delay, pushing the release to November 19, 2026 [5]. Finally, Take-Two Interactive confirmed the release date remains Fall of calendar 2025 [7][8][9]. The most recent statement is [9].",
+     "n_passages": 9,
+     "evidence_chunks": 6
+    },
+    "ONLY4": {
+     "recall": 0.5,
+     "declined": false,
+     "answer": "Here\u2019s an analysis of the changes in the GTA VI release date, presented in chronological order based on the provided evidence:\n\n1.  **[1] (2024-05-16):** The initial plan was for Grand Theft Auto VI to be released in the Fall of 2025 [1].\n2.  **[2] (2024-05-22):** The release date remained in the Fall of 2025 [2].\n3.  **[3] (2024-08-09):** The release date was pushed back to the Fall of 2026 [3][5].\n4.  **[4] (2024-08-09):** The release date remained in the Fall of 2026 [4][6].\n5.  **[5] (2024-11-07):** The release date remained in the Fall of 2026 [5][6][7].\n6.  **[6] (2024-11-07):** The release date remained in the Fall of 2026 [6][7].\n7.  **[7] (2025-05-02):** The release date was pushed back to May 26, 2026 [7][8].\n8.  **[8] (2025-05-02):** The release date was pushed back to May 26, 2026 [8].\n9.  **[9] (2026-11-20):** The release date was set to November 26, 2026 [9].\n\nThe most recent information is [9]",
+     "n_passages": 9,
+     "evidence_chunks": 1
+    }
+   },
+   "all": 0.5,
+   "best_single": 1.0,
+   "mean_drop_one": 0.75,
+   "depends": false
+  },
+  {
+   "id": "Q033",
+   "type": "semantic",
+   "n_items": 2,
+   "basis": "numbers",
+   "conditions": {
+    "ALL": {
+     "recall": 1.0,
+     "declined": false,
+     "answer": "NBA 2K27 sold 4 million copies, falling short of Take-Two\u2019s sales expectations [1][3]. The crowded release schedule and competitors avoiding a launch alongside GTA VI impacted this title\u2019s performance [1].",
+     "n_passages": 4,
+     "evidence_chunks": 2
+    },
+    "DROP1": {
+     "recall": 1.0,
+     "declined": false,
+     "answer": "NBA 2K27 fell short of Take-Two\u2019s expectations due to several factors [1][2][3]. According to KuCoin [1], the sequential decline in performance was expected, and the sales of 4 million copies fell short of forecasts. GamesIndustry.biz [2] states that NBA 2K27 net bookings fell 18% to $1.6bn, and Take-Two said it had the second-highest net bookings launch in the series\u2019 history but still fell short of its forecast. TradingView (Zacks) [3] indicates that the launch trailed forecasts and the crowded release schedule impacted its performance.",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    },
+    "ONLY1": {
+     "recall": 1.0,
+     "declined": false,
+     "answer": "NBA 2K27 sold 4 million copies, falling short of Take-Two\u2019s sales expectations [1][3]. Take-Two attributed this to an unusually crowded launch window [2].",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    },
+    "DROP2": {
+     "recall": 1.0,
+     "declined": false,
+     "answer": "NBA 2K27 sold 4 million copies, falling short of Take-Two\u2019s sales expectations [1][3]. Take-Two attributed this to an unusually crowded launch window [2].",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    },
+    "ONLY2": {
+     "recall": 1.0,
+     "declined": false,
+     "answer": "NBA 2K27 fell short of Take-Two\u2019s expectations due to several factors [1][2][3]. According to KuCoin [1], the sequential decline in performance was expected, and the sales of 4 million copies fell short of forecasts. GamesIndustry.biz [2] states that NBA 2K27 net bookings fell 18% to $1.6bn, and Take-Two said it had the second-highest net bookings launch in the series\u2019 history but still fell short of its forecast. TradingView (Zacks) [3] indicates that the launch trailed forecasts and the crowded release schedule impacted its performance.",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    }
+   },
+   "all": 1.0,
+   "best_single": 1.0,
+   "mean_drop_one": 1.0,
+   "depends": false
+  },
+  {
+   "id": "Q040",
+   "type": "multi_hop",
+   "n_items": 2,
+   "basis": "numbers",
+   "conditions": {
+    "ALL": {
+     "recall": 0.75,
+     "declined": false,
+     "answer": "GTA VI\u2019s first-day sales of $3.79 billion significantly exceeded GTA V\u2019s first-day sales of $800 million [2]. Passage [3] states that GTA 6\u2019s sales outperformed GTA 5 by nearly five times, and that the GTA 6 estimate is worth 2.2 times the copies and nearly three times the revenue compared to the baseline of GTA 5. Passage [1] notes that GTA V generated more than $800 million in its first 24 hours, providing an earlier figure for comparison [1].",
+     "n_passages": 4,
+     "evidence_chunks": 2
+    },
+    "DROP1": {
+     "recall": 0.75,
+     "declined": false,
+     "answer": "GTA 6 achieved record retail sales of $3.79 billion within the first 24 hours of its release, marking the largest commercial launch of an entertainment product in history [2]. This significantly surpasses the numbers recorded by video games and films. GTA V achieved sales of about $800 million within the first 24 hours of its launch in 2013 [1][2]. The Arabic Trader article states that GTA 6 outperformed GTA V by nearly five times [2].",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    },
+    "ONLY1": {
+     "recall": 0.5,
+     "declined": false,
+     "answer": "GTA VI\u2019s first-day sales of $3.79 billion significantly outperformed GTA V\u2019s first-day sales of approximately $800 million [1][2]. Passage [2] states that GTA 6\u2019s sales were nearly five times greater than GTA V\u2019s launch sales, and that the GTA 6 estimate was 2.2 times the copies and nearly three times the revenue [2].",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    },
+    "DROP2": {
+     "recall": 0.5,
+     "declined": false,
+     "answer": "GTA VI\u2019s first-day sales of $3.79 billion significantly outperformed GTA V\u2019s first-day sales of approximately $800 million [1][2]. Passage [2] states that GTA 6\u2019s sales were nearly five times greater than GTA V\u2019s launch sales, and that the GTA 6 estimate was 2.2 times the copies and nearly three times the revenue [2].",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    },
+    "ONLY2": {
+     "recall": 0.75,
+     "declined": false,
+     "answer": "GTA 6 achieved record retail sales of $3.79 billion within the first 24 hours of its release, marking the largest commercial launch of an entertainment product in history [2]. This significantly surpasses the numbers recorded by video games and films. GTA V achieved sales of about $800 million within the first 24 hours of its launch in 2013 [1][2]. The Arabic Trader article states that GTA 6 outperformed GTA V by nearly five times [2].",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    }
+   },
+   "all": 0.75,
+   "best_single": 0.75,
+   "mean_drop_one": 0.625,
+   "depends": false
+  },
+  {
+   "id": "Q041",
+   "type": "multi_hop",
+   "n_items": 2,
+   "basis": "numbers",
+   "conditions": {
+    "ALL": {
+     "recall": 0.333,
+     "declined": false,
+     "answer": "Grand Theft Auto V sold nearly 235 million units worldwide by November 2026 [4].",
+     "n_passages": 4,
+     "evidence_chunks": 2
+    },
+    "DROP1": {
+     "recall": 0.333,
+     "declined": false,
+     "answer": "Between November 2025 and November 2026, Grand Theft Auto V sold nearly 235 million units worldwide [4]. Rockstar Games continued to expand its audience for the title [4]. The series grew a double digit percentage for both Recurrent Consumer Spending and average monthly members for GTA+ [4]. [4]",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    },
+    "ONLY1": {
+     "recall": 0.667,
+     "declined": false,
+     "answer": "According to [2], Grand Theft Auto V has sold-in over 220 million units to date. [2] Rockstar Games released GTA+ membership program in March 2022. [2] Rockstar Games released first trailer in December 2023 and the second in May 2025. [2] Rockstar Games\u2019 parent company Take-Two Interactive has issued new financial data to investors. [1]",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    },
+    "DROP2": {
+     "recall": 0.667,
+     "declined": false,
+     "answer": "According to [2], Grand Theft Auto V has sold-in over 220 million units to date. [2] Rockstar Games released GTA+ membership program in March 2022. [2] Rockstar Games released first trailer in December 2023 and the second in May 2025. [2] Rockstar Games\u2019 parent company Take-Two Interactive has issued new financial data to investors. [1]",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    },
+    "ONLY2": {
+     "recall": 0.333,
+     "declined": false,
+     "answer": "Between November 2025 and November 2026, Grand Theft Auto V sold nearly 235 million units worldwide [4]. Rockstar Games continued to expand its audience for the title [4]. The series grew a double digit percentage for both Recurrent Consumer Spending and average monthly members for GTA+ [4]. [4]",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    }
+   },
+   "all": 0.333,
+   "best_single": 0.667,
+   "mean_drop_one": 0.5,
+   "depends": false
+  },
+  {
+   "id": "Q046",
+   "type": "contradiction",
+   "n_items": 2,
+   "basis": "numbers",
+   "conditions": {
+    "ALL": {
+     "recall": 0.5,
+     "declined": false,
+     "answer": "Both [2] and [3] state that recurrent consumer spending decreased 9% [2], [3].",
+     "n_passages": 4,
+     "evidence_chunks": 2
+    },
+    "DROP1": {
+     "recall": 1.0,
+     "declined": false,
+     "answer": "Recurrent consumer spending fell 9% [3], and 5% [2][3].",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    },
+    "ONLY1": {
+     "recall": 0.5,
+     "declined": false,
+     "answer": "9% [2], 9% [4]",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    },
+    "DROP2": {
+     "recall": 0.5,
+     "declined": false,
+     "answer": "9% [2], 9% [4]",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    },
+    "ONLY2": {
+     "recall": 1.0,
+     "declined": false,
+     "answer": "Recurrent consumer spending fell 9% [3], and 5% [2][3].",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    }
+   },
+   "all": 0.5,
+   "best_single": 1.0,
+   "mean_drop_one": 0.75,
+   "depends": false
+  },
+  {
+   "id": "Q049",
+   "type": "contradiction",
+   "n_items": 2,
+   "basis": "numbers",
+   "conditions": {
+    "ALL": {
+     "recall": 0.333,
+     "declined": false,
+     "answer": "During the regular session, Take-Two shares fell 3.5% to close at 207.40 [3], and in after-hours trading, TTWO stock initially fell but then turned higher, up nearly 4% at 215.09 [3][4].",
+     "n_passages": 5,
+     "evidence_chunks": 3
+    },
+    "DROP1": {
+     "recall": 0.667,
+     "declined": false,
+     "answer": "Take-Two Interactive shares rose 4.96% to $217.69 as of 9:53 a.m. ET in regular trading on November 10, after management said Grand Theft Auto VI pre-orders are tracking \"far in excess\" of initial expectations [5].",
+     "n_passages": 5,
+     "evidence_chunks": 1
+    },
+    "ONLY1": {
+     "recall": 0.333,
+     "declined": false,
+     "answer": "During the regular session, Take-Two shares fell 3.5% to close at 207.40 [2], and in after-hours trading, TTWO stock initially fell but then turned higher, up nearly 4% at 215.09 [2][5].",
+     "n_passages": 5,
+     "evidence_chunks": 2
+    },
+    "DROP2": {
+     "recall": 0.333,
+     "declined": false,
+     "answer": "During the regular session, Take-Two shares fell 3.5% to close at 207.40 [2], and in after-hours trading, TTWO stock initially fell but then turned higher, up nearly 4% at 215.09 [2][5].",
+     "n_passages": 5,
+     "evidence_chunks": 2
+    },
+    "ONLY2": {
+     "recall": 0.667,
+     "declined": false,
+     "answer": "Take-Two Interactive shares rose 4.96% to $217.69 as of 9:53 a.m. ET in regular trading on November 10, after management said Grand Theft Auto VI pre-orders are tracking \"far in excess\" of initial expectations [5].",
+     "n_passages": 5,
+     "evidence_chunks": 1
+    }
+   },
+   "all": 0.333,
+   "best_single": 0.667,
+   "mean_drop_one": 0.5,
+   "depends": false
+  },
+  {
+   "id": "Q050",
+   "type": "contradiction",
+   "n_items": 2,
+   "basis": "terms",
+   "conditions": {
+    "ALL": {
+     "recall": 0.182,
+     "declined": false,
+     "answer": "Yes, GTA VI\u2019s $3.79 billion day-one figure was revenue [1][4]. Earlier estimates from passage [3] stated that the game had crossed $1 billion revenue and 10 million sales about a week before launch, but this was superseded by the $3.79 billion figure reported on November 20, 2026 [1][4].",
+     "n_passages": 4,
+     "evidence_chunks": 2
+    },
+    "DROP1": {
+     "recall": 0.273,
+     "declined": false,
+     "answer": "Yes, GTA 6 achieved record retail sales of $3.79 billion within the first 24 hours of its release [1]. Forbes estimates Sam Houser may already be owed up to $1 billion, with hundreds of millions to come [2]. Passage [3] states GTA 6 crossed $1 billion revenue and 10 million sales about a week before launch.",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    },
+    "ONLY1": {
+     "recall": 0.0,
+     "declined": false,
+     "answer": "Yes, GTA VI\u2019s day-one figure was $3.79 billion [1][4]. Earlier information indicated that the game sold 32.5 million copies before its launch [1][4].",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    },
+    "DROP2": {
+     "recall": 0.0,
+     "declined": false,
+     "answer": "Yes, GTA VI\u2019s day-one figure was $3.79 billion [1][4]. Earlier information indicated that the game sold 32.5 million copies before its launch [1][4].",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    },
+    "ONLY2": {
+     "recall": 0.273,
+     "declined": false,
+     "answer": "Yes, GTA 6 achieved record retail sales of $3.79 billion within the first 24 hours of its release [1]. Forbes estimates Sam Houser may already be owed up to $1 billion, with hundreds of millions to come [2]. Passage [3] states GTA 6 crossed $1 billion revenue and 10 million sales about a week before launch.",
+     "n_passages": 4,
+     "evidence_chunks": 1
+    }
+   },
+   "all": 0.182,
+   "best_single": 0.273,
+   "mean_drop_one": 0.137,
+   "depends": false
+  },
+  {
+   "id": "Q054",
+   "type": "contradiction",
+   "n_items": 3,
+   "basis": "numbers",
+   "conditions": {
+    "ALL": {
+     "recall": 0.75,
+     "declined": false,
+     "answer": "Total Net Bookings* grew 17% to $1.58 billion, as compared to $1.35 billion during last year\u2019s fiscal fourth quarter. [4][5]",
+     "n_passages": 7,
+     "evidence_chunks": 5
+    },
+    "DROP1": {
+     "recall": 0.25,
+     "declined": false,
+     "answer": "Net Bookings increased by 13% [2], 13% [2], and 13% [4].",
+     "n_passages": 7,
+     "evidence_chunks": 3
+    },
+    "ONLY1": {
+     "recall": 0.25,
+     "declined": false,
+     "answer": "Net Bookings grew by 17% [4, 7].",
+     "n_passages": 7,
+     "evidence_chunks": 2
+    },
+    "DROP2": {
+     "recall": 0.25,
+     "declined": false,
+     "answer": "17% [5]",
+     "n_passages": 7,
+     "evidence_chunks": 2
+    },
+    "ONLY2": {
+     "recall": 0.25,
+     "declined": false,
+     "answer": "17% [4]",
+     "n_passages": 7,
+     "evidence_chunks": 3
+    },
+    "DROP3": {
+     "recall": 0.75,
+     "declined": false,
+     "answer": "Total Net Bookings* grew 17% to $1.58 billion, as compared to $1.35 billion during last year\u2019s fiscal fourth quarter. [4][5]",
+     "n_passages": 7,
+     "evidence_chunks": 4
+    },
+    "ONLY3": {
+     "recall": 0.25,
+     "declined": false,
+     "answer": "13% [2]",
+     "n_passages": 7,
+     "evidence_chunks": 1
+    }
+   },
+   "all": 0.75,
+   "best_single": 0.25,
+   "mean_drop_one": 0.417,
+   "depends": true
+  }
+ ]
+}

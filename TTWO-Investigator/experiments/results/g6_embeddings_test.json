@@ -1,0 +1,59 @@
+{
+ "minilm": {
+  "hf": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "licence": "Apache-2.0",
+  "dims": 384,
+  "vectors_MB": 7.0,
+  "corpus_encode_s": 0.0,
+  "query_encode_ms_median": 2.6,
+  "dense": {
+   "MRR": 0.153,
+   "Hit@5": 0.333,
+   "EvidenceCov@10": 0.326
+  },
+  "auto": {
+   "MRR": 0.47,
+   "Hit@5": 0.622,
+   "EvidenceCov@10": 0.548
+  }
+ },
+ "bge-small": {
+  "hf": "BAAI/bge-small-en-v1.5",
+  "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "licence": "MIT",
+  "dims": 384,
+  "vectors_MB": 7.0,
+  "corpus_encode_s": 0.0,
+  "query_encode_ms_median": 4.4,
+  "dense": {
+   "MRR": 0.217,
+   "Hit@5": 0.311,
+   "EvidenceCov@10": 0.341
+  },
+  "auto": {
+   "MRR": 0.353,
+   "Hit@5": 0.556,
+   "EvidenceCov@10": 0.474
+  }
+ },
+ "bge-base": {
+  "hf": "BAAI/bge-base-en-v1.5",
+  "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+  "licence": "MIT",
+  "dims": 768,
+  "vectors_MB": 14.1,
+  "corpus_encode_s": 0.0,
+  "query_encode_ms_median": 7.4,
+  "dense": {
+   "MRR": 0.238,
+   "Hit@5": 0.356,
+   "EvidenceCov@10": 0.363
+  },
+  "auto": {
+   "MRR": 0.428,
+   "Hit@5": 0.667,
+   "EvidenceCov@10": 0.533
+  }
+ }
+}

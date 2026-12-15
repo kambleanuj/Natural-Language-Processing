@@ -1,0 +1,151 @@
+{
+ "question": "When was GTA VI released?",
+ "llm": "gemma3:12b",
+ "snapshot": "f8bea7c6d220",
+ "router": {
+  "features": {
+   "exact": false,
+   "semantic": false,
+   "relation": false,
+   "metric": false,
+   "temporal": false,
+   "n_entities": 1
+  },
+  "weights": {
+   "bm25": 1.0,
+   "dense": 1.0,
+   "lsa": 0.5,
+   "structured": 1.5
+  },
+  "reasons": [
+   "release/delay question about a game -> release_date facts used",
+   "no period in the question -> newer documents favoured (recency weight 0.25)"
+  ],
+  "entities": [
+   "game:grand_theft_auto_vi"
+  ],
+  "metrics": []
+ },
+ "time": {
+  "empty": true,
+  "latest": false,
+  "timeline": false
+ },
+ "decomposition": "single",
+ "top6": [
+  {
+   "rank": 1,
+   "publisher": "Variety",
+   "date": "2025-11-06",
+   "from": {
+    "bm25": 31,
+    "dense": 13,
+    "lsa": 8,
+    "structured": 17
+   },
+   "text": "\u2018GTA 6\u2019 Release Delayed to November 2026\nRockstar Games\n\u201cGrand Theft Auto VI\u201d has been delayed again by Take-Two Interactive\u2019s Rockstar Games, this time pushed "
+  },
+  {
+   "rank": 2,
+   "publisher": "heise online",
+   "date": "2025-05-02",
+   "from": {
+    "bm25": 1,
+    "dense": 5,
+    "lsa": 2,
+    "structured": 31
+   },
+   "text": "Rockstar Games: GTA VI delayed again and won't be released\nthis year\nFans of the open-world gangster saga must wait several more months, as developers require a"
+  },
+  {
+   "rank": 3,
+   "publisher": "GamesIndustry.biz",
+   "date": "2025-11-06",
+   "from": {
+    "bm25": 27,
+    "dense": 26,
+    "lsa": 9,
+    "structured": 20
+   },
+   "text": "Also mentioned Rockstar Games \u00b7 Take-Two Interactive\n\"We are trying very hard to deliver the most extraordinary interactive\nentertainment experience ever create"
+  },
+  {
+   "rank": 4,
+   "publisher": "heise online",
+   "date": "2025-05-02",
+   "from": {
+    "bm25": 2,
+    "dense": 23,
+    "lsa": 19,
+    "structured": 32
+   },
+   "text": "Record results predicted\nThe publicly listed publisher Take-Two Interactive, owner of Rockstar Games, also reported the\npostponement \u2013 combined with a forecast "
+  },
+  {
+   "rank": 5,
+   "publisher": "Take-Two Interactive (Investor Relations)",
+   "date": "2026-08-07",
+   "from": {
+    "bm25": 20,
+    "dense": 21,
+    "structured": 6
+   },
+   "text": "ROCKSTAR GAMES: DIVERSE PORTFOLIO OF\nINDUSTRY-LEADING OWNED INTELLECTUAL PROPERTY\n\u2022 One of the most successful, iconic and critically acclaimed brands in all of"
+  },
+  {
+   "rank": 6,
+   "publisher": "Take-Two Interactive (Investor Relations)",
+   "date": "2026-05-21",
+   "from": {
+    "bm25": 21,
+    "dense": 20,
+    "structured": 7
+   },
+   "text": "ROCKSTAR GAMES: DIVERSE PORTFOLIO OF\nINDUSTRY-LEADING OWNED INTELLECTUAL PROPERTY\n\u2022 One of the most successful, iconic and critically acclaimed brands in all of"
+  }
+ ],
+ "pipeline": {
+  "status": "answered",
+  "score": 0.9349832072554661,
+  "answer": "GTA VI is launching November 19, 2026 [5][6]. Earlier, the release date was provisionally set for May 26, 2026 [2][4].",
+  "seconds": 17.7,
+  "stages": [
+   {
+    "stage": 1,
+    "action": "accept",
+    "score": 0.935,
+    "draft": "GTA VI is launching November 19, 2026 [5][6]. Earlier, the release date was provisionally set for May 26, 2026 [2][4].",
+    "passages": [
+     "Variety 2025-11-06",
+     "heise online 2025-05-02",
+     "GamesIndustry.biz 2025-11-06",
+     "heise online 2025-05-02",
+     "Take-Two Interactive (Investor Relations) 2026-08-07",
+     "Take-Two Interactive (Investor Relations) 2026-05-21"
+    ],
+    "checks": {
+     "rule_frac": 1.0,
+     "period_ok": 1,
+     "ans_self": 9.21024036697596,
+     "core_entail": 0.992
+    }
+   }
+  ]
+ },
+ "agent": {
+  "status": "answered",
+  "score": 0.9349832072554661,
+  "answer": "GTA VI is launching November 19, 2026 [5][6]. Earlier, the release date was provisionally set for May 26, 2026 [2][4].",
+  "seconds": 13.0,
+  "trace": [
+   {
+    "step": 1,
+    "thought": "Start from the pipeline's first search and draft.",
+    "action": "warm_start",
+    "args": {},
+    "observation": "pipeline first search: 6 passages\n  E1 (Variety, 2025-11-06, news_article): \u2018GTA 6\u2019 Release Delayed to November 2026 Rockstar Games \u201cGrand Theft Auto VI\u201d has been delayed again by Take-Two Interactive\u2019s Rockstar Games, this time pushed six months from its previously set May 2026 release date. Along with its July-September quarterly ea...\n  E2 (heise online, 2025-05-02, news_article): Rockstar Games: GTA VI delayed again and won't be released this year Fans of the open-world gangster saga must wait several more months, as developers require additional time to ensure the game meets the highest q",
+    "seconds": 11.7
+   }
+  ]
+ }
+}

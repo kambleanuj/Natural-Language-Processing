@@ -1,0 +1,942 @@
+{
+ "label": "result",
+ "run_utc": "2026-12-14T17:15:09+00:00",
+ "snapshot": "snap_2026-12-11b",
+ "code_hash": "7a6bd1d74937",
+ "split": "dev",
+ "chunk_file": "chunks_w200_o40.jsonl",
+ "k": 10,
+ "query_expansion": true,
+ "recency_weight": 0.25,
+ "dense_model": "bge-small",
+ "n_queries_in_split": 19,
+ "n_evaluated": 18,
+ "n_not_answerable_skipped": 1,
+ "bootstrap": {
+  "B": 10000,
+  "seed": 0
+ },
+ "summary": {
+  "auto": {
+   "overall": {
+    "Hit@1": {
+     "mean": 0.1111,
+     "lo": 0.0,
+     "hi": 0.2778,
+     "n": 18
+    },
+    "Hit@5": {
+     "mean": 0.7222,
+     "lo": 0.5,
+     "hi": 0.8889,
+     "n": 18
+    },
+    "Recall@10": {
+     "mean": 0.6913,
+     "lo": 0.5172,
+     "hi": 0.8519,
+     "n": 18
+    },
+    "MRR": {
+     "mean": 0.4107,
+     "lo": 0.289,
+     "hi": 0.5391,
+     "n": 18
+    },
+    "nDCG@10": {
+     "mean": 0.4315,
+     "lo": 0.3232,
+     "hi": 0.5296,
+     "n": 18
+    },
+    "EvidenceCoverage@10": {
+     "mean": 0.7361,
+     "lo": 0.5694,
+     "hi": 0.8889,
+     "n": 18
+    },
+    "AllEvidence@10": {
+     "mean": 0.6111,
+     "lo": 0.3889,
+     "hi": 0.8333,
+     "n": 18
+    }
+   },
+   "by_type": {
+    "contradiction": {
+     "MRR": 0.4167,
+     "Hit@5": 0.75,
+     "EvidenceCoverage@10": 0.75
+    },
+    "exact": {
+     "MRR": 0.5714,
+     "Hit@5": 0.5,
+     "EvidenceCoverage@10": 1.0
+    },
+    "multi_hop": {
+     "MRR": 0.5,
+     "Hit@5": 0.5,
+     "EvidenceCoverage@10": 0.25
+    },
+    "numeric": {
+     "MRR": 0.375,
+     "Hit@5": 0.75,
+     "EvidenceCoverage@10": 1.0
+    },
+    "relationship": {
+     "MRR": 0.5,
+     "Hit@5": 1.0,
+     "EvidenceCoverage@10": 1.0
+    },
+    "semantic": {
+     "MRR": 0.25,
+     "Hit@5": 0.5,
+     "EvidenceCoverage@10": 0.25
+    },
+    "temporal": {
+     "MRR": 0.2917,
+     "Hit@5": 1.0,
+     "EvidenceCoverage@10": 0.625
+    }
+   },
+   "latency_ms": {
+    "median": 7.8,
+    "p95": 10.7
+   }
+  }
+ },
+ "paired_comparisons": {},
+ "per_query": {
+  "auto": {
+   "Q002": {
+    "MRR": 0.16666666666666666,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.3562071871080222,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q003": {
+    "MRR": 0.3333333333333333,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 1.0,
+    "nDCG@3": 0.5,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 1.0,
+    "nDCG@5": 0.5,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.5,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q005": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 1.0,
+    "nDCG@3": 0.6309297535714575,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 1.0,
+    "nDCG@5": 0.6309297535714575,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.6309297535714575,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q017": {
+    "MRR": 1.0,
+    "Hit@1": 1.0,
+    "Recall@1": 0.5,
+    "nDCG@1": 1.0,
+    "EvidenceCoverage@1": 1.0,
+    "AllEvidence@1": 1.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.5,
+    "nDCG@3": 0.6131471927654584,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.5,
+    "nDCG@5": 0.6131471927654584,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.8065735963827293,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q021": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 1.0,
+    "nDCG@3": 0.6309297535714575,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 1.0,
+    "nDCG@5": 0.6309297535714575,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.6309297535714575,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q023": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.3333333333333333,
+    "nDCG@3": 0.5307212739772434,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.3333333333333333,
+    "nDCG@5": 0.38356636737133565,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.6666666666666666,
+    "nDCG@10": 0.5454716605423198,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q026": {
+    "MRR": 0.3333333333333333,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.14285714285714285,
+    "nDCG@3": 0.23463936301137822,
+    "EvidenceCoverage@3": 0.25,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.14285714285714285,
+    "nDCG@5": 0.16958010263680806,
+    "EvidenceCoverage@5": 0.25,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.14285714285714285,
+    "nDCG@10": 0.13743816645714543,
+    "EvidenceCoverage@10": 0.25,
+    "AllEvidence@10": 0.0
+   },
+   "Q030": {
+    "MRR": 0.25,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.5,
+    "nDCG@5": 0.2640681225725909,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.46845052016107697,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q033": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.5,
+    "nDCG@3": 0.38685280723454163,
+    "EvidenceCoverage@3": 0.5,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.5,
+    "nDCG@5": 0.38685280723454163,
+    "EvidenceCoverage@5": 0.5,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.5,
+    "nDCG@10": 0.38685280723454163,
+    "EvidenceCoverage@10": 0.5,
+    "AllEvidence@10": 0.0
+   },
+   "Q040": {
+    "MRR": 1.0,
+    "Hit@1": 1.0,
+    "Recall@1": 0.5,
+    "nDCG@1": 1.0,
+    "EvidenceCoverage@1": 0.5,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.5,
+    "nDCG@3": 0.6131471927654584,
+    "EvidenceCoverage@3": 0.5,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.5,
+    "nDCG@5": 0.6131471927654584,
+    "EvidenceCoverage@5": 0.5,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.5,
+    "nDCG@10": 0.6131471927654584,
+    "EvidenceCoverage@10": 0.5,
+    "AllEvidence@10": 0.0
+   },
+   "Q041": {
+    "MRR": 0.0,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 0.0,
+    "Recall@10": 0.0,
+    "nDCG@10": 0.0,
+    "EvidenceCoverage@10": 0.0,
+    "AllEvidence@10": 0.0
+   },
+   "Q046": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.5,
+    "nDCG@3": 0.38685280723454163,
+    "EvidenceCoverage@3": 0.5,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.5,
+    "nDCG@5": 0.38685280723454163,
+    "EvidenceCoverage@5": 0.5,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.6052602440527057,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q049": {
+    "MRR": 0.16666666666666666,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.3333333333333333,
+    "nDCG@10": 0.16716045496620227,
+    "EvidenceCoverage@10": 0.5,
+    "AllEvidence@10": 0.0
+   },
+   "Q050": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.5,
+    "nDCG@3": 0.38685280723454163,
+    "EvidenceCoverage@3": 0.5,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.5,
+    "nDCG@5": 0.38685280723454163,
+    "EvidenceCoverage@5": 0.5,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.5,
+    "nDCG@10": 0.38685280723454163,
+    "EvidenceCoverage@10": 0.5,
+    "AllEvidence@10": 0.0
+   },
+   "Q054": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 0.2,
+    "nDCG@3": 0.2960819109658652,
+    "EvidenceCoverage@3": 0.3333333333333333,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 1.0,
+    "Recall@5": 0.4,
+    "nDCG@5": 0.34519134224686937,
+    "EvidenceCoverage@5": 0.6666666666666666,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 0.8,
+    "nDCG@10": 0.5681000400692752,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q064": {
+    "MRR": 0.14285714285714285,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.3333333333333333,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q067": {
+    "MRR": 0.5,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 1.0,
+    "Recall@3": 1.0,
+    "nDCG@3": 0.6309297535714575,
+    "EvidenceCoverage@3": 1.0,
+    "AllEvidence@3": 1.0,
+    "Hit@5": 1.0,
+    "Recall@5": 1.0,
+    "nDCG@5": 0.6309297535714575,
+    "EvidenceCoverage@5": 1.0,
+    "AllEvidence@5": 1.0,
+    "Hit@10": 1.0,
+    "Recall@10": 1.0,
+    "nDCG@10": 0.6309297535714575,
+    "EvidenceCoverage@10": 1.0,
+    "AllEvidence@10": 1.0
+   },
+   "Q069": {
+    "MRR": 0.0,
+    "Hit@1": 0.0,
+    "Recall@1": 0.0,
+    "nDCG@1": 0.0,
+    "EvidenceCoverage@1": 0.0,
+    "AllEvidence@1": 0.0,
+    "Hit@3": 0.0,
+    "Recall@3": 0.0,
+    "nDCG@3": 0.0,
+    "EvidenceCoverage@3": 0.0,
+    "AllEvidence@3": 0.0,
+    "Hit@5": 0.0,
+    "Recall@5": 0.0,
+    "nDCG@5": 0.0,
+    "EvidenceCoverage@5": 0.0,
+    "AllEvidence@5": 0.0,
+    "Hit@10": 0.0,
+    "Recall@10": 0.0,
+    "nDCG@10": 0.0,
+    "EvidenceCoverage@10": 0.0,
+    "AllEvidence@10": 0.0
+   }
+  }
+ },
+ "auto_details": [
+  {
+   "id": "Q002",
+   "type": "numeric",
+   "query": "What was Take-Two's GAAP net revenue in Q2 FY2027, and how did it compare with a year earlier?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 2.0
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "a financial metric is named -> metric facts used",
+    "time constraint ['q2 fy2027'] -> time filter / ordering",
+    "query expanded with: second quarter; fiscal 2027 fiscal year 2027"
+   ],
+   "MRR": 0.16666666666666666,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "TradingView (Zacks) 2026-11-10 news_article",
+    "KuCoin 2026-11-09 news_article",
+    "TradingView (Zacks) 2026-11-10 news_article"
+   ]
+  },
+  {
+   "id": "Q003",
+   "type": "numeric",
+   "query": "What GAAP net loss did Take-Two report for its fiscal second quarter 2027?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 2.0
+   },
+   "reasons": [
+    "a financial metric is named -> metric facts used",
+    "time constraint ['second quarter 2027'] -> time filter / ordering",
+    "query expanded with: second quarter; fiscal 2027 fiscal year 2027"
+   ],
+   "MRR": 0.3333333333333333,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "KuCoin 2026-11-09 news_article",
+    "KuCoin 2026-11-09 news_article",
+    "SEC EDGAR (Take-Two  2026-11-09 8-K/EX-99.1"
+   ]
+  },
+  {
+   "id": "Q005",
+   "type": "numeric",
+   "query": "What Net Bookings guidance did Take-Two give for Q3 fiscal 2027?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 2.0
+   },
+   "reasons": [
+    "a financial metric is named -> metric facts used",
+    "time constraint ['q3 fiscal 2027'] -> time filter / ordering",
+    "query expanded with: third quarter; fiscal 2027 fiscal year 2027"
+   ],
+   "MRR": 0.5,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "SEC EDGAR (Take-Two  2026-11-09 8-K/EX-99.1",
+    "Take-Two Interactive 2026-11-09 earnings_presentation",
+    "SEC EDGAR (Take-Two  2026-11-09 8-K/EX-99.1"
+   ]
+  },
+  {
+   "id": "Q017",
+   "type": "exact",
+   "query": "What is the address of Take-Two's principal executive offices?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 1.0
+   },
+   "reasons": [
+    "no period in the question -> newer documents favoured (recency weight 0.25)"
+   ],
+   "MRR": 1.0,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "SEC EDGAR (Take-Two  2024-04-01 8-K",
+    "SEC EDGAR (Take-Two  2024-05-22 10-K",
+    "SEC EDGAR (Take-Two  2024-04-16 8-K"
+   ]
+  },
+  {
+   "id": "Q021",
+   "type": "relationship",
+   "query": "In which jurisdiction is Rockstar Games, Inc. incorporated?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 1.0
+   },
+   "reasons": [
+    "no period in the question -> newer documents favoured (recency weight 0.25)"
+   ],
+   "MRR": 0.5,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "SEC EDGAR (Take-Two  2026-11-20 8-K",
+    "SEC EDGAR (Take-Two  2026-05-22 10-K/EX-21.1",
+    "SEC EDGAR (Take-Two  2024-05-22 10-K/EX-21.1"
+   ]
+  },
+  {
+   "id": "Q023",
+   "type": "relationship",
+   "query": "Which label publishes Borderlands 4 and on which platforms was it planned?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 2.0
+   },
+   "reasons": [
+    "relationship wording or several entities -> entity/relation retriever weighted up",
+    "no period in the question -> newer documents favoured (recency weight 0.25)"
+   ],
+   "MRR": 0.5,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "SEC EDGAR (Take-Two  2024-11-06 8-K/EX-99.1",
+    "SEC EDGAR (Take-Two  2025-08-07 8-K/EX-99.1",
+    "SEC EDGAR (Take-Two  2025-11-06 8-K/EX-99.1"
+   ]
+  },
+  {
+   "id": "Q026",
+   "type": "temporal",
+   "query": "How did the planned release date of GTA VI change over time?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 1.5
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "release/delay question about a game -> release_date facts used",
+    "time constraint  timeline -> time filter / ordering"
+   ],
+   "MRR": 0.3333333333333333,
+   "EvidenceCoverage@10": 0.25,
+   "top3": [
+    "heise online 2025-05-02 news_article",
+    "The Shortcut 2025-05-02 news_article",
+    "The Shortcut 2025-05-02 news_article"
+   ]
+  },
+  {
+   "id": "Q030",
+   "type": "temporal",
+   "query": "What were Take-Two's Net Bookings in Q4 fiscal 2025 and how much did they grow?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 2.0
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "a financial metric is named -> metric facts used",
+    "time constraint ['q4 fiscal 2025'] -> time filter / ordering",
+    "query expanded with: fourth quarter; fiscal 2025 fiscal year 2025"
+   ],
+   "MRR": 0.25,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "GamesIndustry.biz 2025-05-15 news_article",
+    "Take-Two Interactive 2025-05-15 earnings_release",
+    "SEC EDGAR (Take-Two  2025-05-15 8-K/EX-99.1"
+   ]
+  },
+  {
+   "id": "Q033",
+   "type": "semantic",
+   "query": "Why did NBA 2K27 fall short of Take-Two's expectations?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 2.0
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "relationship wording or several entities -> entity/relation retriever weighted up",
+    "no period in the question -> newer documents favoured (recency weight 0.25)"
+   ],
+   "MRR": 0.5,
+   "EvidenceCoverage@10": 0.5,
+   "top3": [
+    "KuCoin 2026-11-09 news_article",
+    "GameDev.net 2026-11-09 news_article",
+    "GamesIndustry.biz 2026-11-09 news_article"
+   ]
+  },
+  {
+   "id": "Q040",
+   "type": "multi_hop",
+   "query": "How does GTA VI's first-day sales compare with GTA V's first 24 hours?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 2.0
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "relationship wording or several entities -> entity/relation retriever weighted up",
+    "no period in the question -> newer documents favoured (recency weight 0.25)"
+   ],
+   "MRR": 1.0,
+   "EvidenceCoverage@10": 0.5,
+   "top3": [
+    "Yahoo Finance 2026-11-12 news_article",
+    "Arabic Trader 2026-11-21 news_article",
+    "Pasquale Pillitteri 2026-11-20 news_article"
+   ]
+  },
+  {
+   "id": "Q041",
+   "type": "multi_hop",
+   "query": "How did GTA V's sell-in grow between November 2025 and November 2026?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 1.0
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "time constraint ['november 2025'] -> time filter / ordering"
+   ],
+   "MRR": 0.0,
+   "EvidenceCoverage@10": 0.0,
+   "top3": [
+    "RockstarINTEL 2025-11-06 news_article",
+    "Take-Two Interactive 2025-11-06 investor_presentation",
+    "GameSpot 2025-11-06 news_article"
+   ]
+  },
+  {
+   "id": "Q046",
+   "type": "contradiction",
+   "query": "Did recurrent consumer spending fall 5% or 9% in Q2 FY2027?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 2.0
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "a financial metric is named -> metric facts used",
+    "time constraint ['q2 fy2027'] -> time filter / ordering",
+    "query expanded with: second quarter; fiscal 2027 fiscal year 2027"
+   ],
+   "MRR": 0.5,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "Take-Two Interactive 2026-11-09 earnings_presentation",
+    "SEC EDGAR (Take-Two  2026-11-09 8-K/EX-99.1",
+    "GamesBeat 2026-11-09 news_article"
+   ]
+  },
+  {
+   "id": "Q049",
+   "type": "contradiction",
+   "query": "Did Take-Two's stock fall or rise around the Q2 FY2027 report?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 1.0
+   },
+   "reasons": [
+    "time constraint ['q2 fy2027'] -> time filter / ordering",
+    "query expanded with: second quarter; fiscal 2027 fiscal year 2027"
+   ],
+   "MRR": 0.16666666666666666,
+   "EvidenceCoverage@10": 0.5,
+   "top3": [
+    "Take-Two Interactive 2026-11-09 earnings_presentation",
+    "SEC EDGAR (Take-Two  2026-11-09 8-K/EX-99.1",
+    "SEC EDGAR (Take-Two  2026-11-09 8-K/EX-99.1"
+   ]
+  },
+  {
+   "id": "Q050",
+   "type": "contradiction",
+   "query": "Was GTA VI's $3.79 billion day-one figure revenue?",
+   "weights": {
+    "bm25": 2.0,
+    "dense": 0.75,
+    "lsa": 0.0,
+    "structured": 2.0
+   },
+   "reasons": [
+    "exact terms/codes/amounts in the query -> lexical BM25 weighted up",
+    "a financial metric is named -> metric facts used",
+    "no period in the question -> newer documents favoured (recency weight 0.25)"
+   ],
+   "MRR": 0.5,
+   "EvidenceCoverage@10": 0.5,
+   "top3": [
+    "Arabic Trader 2026-11-21 news_article",
+    "Esquire India 2026-11-24 news_article",
+    "GamingBolt 2026-11-12 news_article"
+   ]
+  },
+  {
+   "id": "Q054",
+   "type": "contradiction",
+   "query": "By what percentage did Take-Two's Net Bookings grow in Q4 fiscal 2025?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 2.0
+   },
+   "reasons": [
+    "a financial metric is named -> metric facts used",
+    "time constraint ['q4 fiscal 2025'] -> time filter / ordering",
+    "query expanded with: fourth quarter; fiscal 2025 fiscal year 2025"
+   ],
+   "MRR": 0.5,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "Take-Two Interactive 2025-05-15 earnings_release",
+    "GamesIndustry.biz 2025-05-15 news_article",
+    "SEC EDGAR (Take-Two  2025-05-15 8-K/EX-99.1"
+   ]
+  },
+  {
+   "id": "Q064",
+   "type": "exact",
+   "query": "How many units did NBA 2K27 sell in its launch period, according to Zelnick?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 2.5
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "relationship wording or several entities -> entity/relation retriever weighted up",
+    "release/delay question about a game -> release_date facts used",
+    "no period in the question -> newer documents favoured (recency weight 0.25)"
+   ],
+   "MRR": 0.14285714285714285,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "Take-Two Interactive 2026-11-09 prepared_remarks",
+    "Take-Two Interactive 2026-11-09 prepared_remarks",
+    "GamesBeat 2026-11-09 news_article"
+   ]
+  },
+  {
+   "id": "Q067",
+   "type": "numeric",
+   "query": "What share of Take-Two's Q2 FY2027 Net Bookings came from recurrent consumer spending?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.0,
+    "lsa": 0.5,
+    "structured": 2.0
+   },
+   "reasons": [
+    "a financial metric is named -> metric facts used",
+    "time constraint ['q2 fy2027'] -> time filter / ordering",
+    "query expanded with: second quarter; fiscal 2027 fiscal year 2027"
+   ],
+   "MRR": 0.5,
+   "EvidenceCoverage@10": 1.0,
+   "top3": [
+    "KuCoin 2026-11-09 news_article",
+    "SEC EDGAR (Take-Two  2026-11-09 8-K/EX-99.1",
+    "TradingView (Zacks) 2026-11-10 news_article"
+   ]
+  },
+  {
+   "id": "Q069",
+   "type": "semantic",
+   "query": "What risks did Take-Two point to before GTA VI's launch in the Q2 FY2027 call?",
+   "weights": {
+    "bm25": 1.0,
+    "dense": 1.5,
+    "lsa": 0.75,
+    "structured": 2.5
+   },
+   "reasons": [
+    "explanatory wording or no known entity -> semantic retrievers (dense, LSA) weighted up",
+    "relationship wording or several entities -> entity/relation retriever weighted up",
+    "release/delay question about a game -> release_date facts used",
+    "time constraint ['q2 fy2027'] -> time filter / ordering",
+    "query expanded with: second quarter; fiscal 2027 fiscal year 2027"
+   ],
+   "MRR": 0.0,
+   "EvidenceCoverage@10": 0.0,
+   "top3": [
+    "GamesBeat 2026-11-09 news_article",
+    "KuCoin 2026-11-09 news_article",
+    "Inven Global 2026-11-09 news_article"
+   ]
+  }
+ ]
+}

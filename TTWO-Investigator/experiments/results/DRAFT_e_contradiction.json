@@ -1,0 +1,256 @@
+{
+ "label": "DRAFT - pair labels unverified; rules and pairs both written by Claude",
+ "n": 21,
+ "splits": {
+  "dev": {
+   "n": 5,
+   "accuracy_6way": 1.0,
+   "binary_contradiction": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "lookalikes_flagged_as_contradiction": "0/4"
+  },
+  "test": {
+   "n": 16,
+   "accuracy_6way": 0.875,
+   "binary_contradiction": {
+    "precision": 1.0,
+    "recall": 0.75,
+    "tp": 3,
+    "fp": 0,
+    "fn": 1
+   },
+   "lookalikes_flagged_as_contradiction": "0/7"
+  },
+  "all": {
+   "n": 21,
+   "accuracy_6way": 0.905,
+   "binary_contradiction": {
+    "precision": 1.0,
+    "recall": 0.8,
+    "tp": 4,
+    "fp": 0,
+    "fn": 1
+   },
+   "lookalikes_flagged_as_contradiction": "0/11"
+  }
+ },
+ "rows": [
+  {
+   "pair_id": "Q043-1",
+   "split": "test",
+   "gold": "contradiction",
+   "pred": "insufficient",
+   "method": "rule",
+   "reasons": [
+    "no comparable numbers; NLI contradiction 0.01, entailment 0.00",
+    "nothing comparable extracted"
+   ]
+  },
+  {
+   "pair_id": "Q044-2",
+   "split": "test",
+   "gold": "contradiction",
+   "pred": "contradiction",
+   "method": "rule",
+   "reasons": [
+    "different dates for the same event: ['March 26, 2026'] vs ['May 26, 2026']"
+   ]
+  },
+  {
+   "pair_id": "Q045-3",
+   "split": "test",
+   "gold": "consistent",
+   "pred": "consistent",
+   "method": "rule",
+   "reasons": [
+    "1 comparable value(s) agree within rounding"
+   ]
+  },
+  {
+   "pair_id": "Q045-4",
+   "split": "test",
+   "gold": "contradiction",
+   "pred": "contradiction",
+   "method": "rule",
+   "reasons": [
+    "changes differ beyond rounding: -15.61% vs -15.40% (tolerance 0.05)"
+   ]
+  },
+  {
+   "pair_id": "Q046-5",
+   "split": "dev",
+   "gold": "terminology",
+   "pred": "terminology",
+   "method": "rule",
+   "reasons": [
+    "same metric on different bases: gaap vs bookings"
+   ]
+  },
+  {
+   "pair_id": "Q047-6",
+   "split": "test",
+   "gold": "consistent",
+   "pred": "consistent",
+   "method": "nli",
+   "reasons": [
+    "no comparable numbers; NLI contradiction 0.00, entailment 0.96"
+   ]
+  },
+  {
+   "pair_id": "Q047-7",
+   "split": "test",
+   "gold": "different_scope",
+   "pred": "different_scope",
+   "method": "rule",
+   "reasons": [
+    "different scope: series/game:grand_theft_auto vs company/org:take_two_interactive_software_inc"
+   ]
+  },
+  {
+   "pair_id": "Q048-8",
+   "split": "test",
+   "gold": "different_scope",
+   "pred": "different_scope",
+   "method": "rule",
+   "reasons": [
+    "different measures: metric:earnings_per_share vs metric:net_bookings"
+   ]
+  },
+  {
+   "pair_id": "Q049-9",
+   "split": "dev",
+   "gold": "different_period",
+   "pred": "different_period",
+   "method": "rule",
+   "reasons": [
+    "different time windows: regular_session vs intraday"
+   ]
+  },
+  {
+   "pair_id": "Q050-10",
+   "split": "dev",
+   "gold": "terminology",
+   "pred": "terminology",
+   "method": "rule",
+   "reasons": [
+    "related but different metrics: metric:retail_sales vs metric:revenue_unspecified"
+   ]
+  },
+  {
+   "pair_id": "Q051-11",
+   "split": "test",
+   "gold": "different_entity",
+   "pred": "different_entity",
+   "method": "rule",
+   "reasons": [
+    "different kind of source: report (SEC EDGAR (Take-Two Interactive)) vs estimate (TweakTown)"
+   ]
+  },
+  {
+   "pair_id": "Q051-12",
+   "split": "test",
+   "gold": "different_entity",
+   "pred": "different_entity",
+   "method": "rule",
+   "reasons": [
+    "different kind of source: report (SEC EDGAR (Take-Two Interactive)) vs estimate (Esquire India)"
+   ]
+  },
+  {
+   "pair_id": "Q052-13",
+   "split": "test",
+   "gold": "different_period",
+   "pred": "different_period",
+   "method": "rule",
+   "reasons": [
+    "different time windows: day_one vs month_end"
+   ]
+  },
+  {
+   "pair_id": "Q053-14",
+   "split": "test",
+   "gold": "consistent",
+   "pred": "consistent",
+   "method": "rule",
+   "reasons": [
+    "1 comparable value(s) agree within rounding"
+   ]
+  },
+  {
+   "pair_id": "Q053-15",
+   "split": "test",
+   "gold": "contradiction",
+   "pred": "contradiction",
+   "method": "rule",
+   "reasons": [
+    "order-of-magnitude difference: 2.9e+08 vs 2.9e+09 USD"
+   ]
+  },
+  {
+   "pair_id": "Q054-16",
+   "split": "dev",
+   "gold": "terminology",
+   "pred": "terminology",
+   "method": "rule",
+   "reasons": [
+    "related but different metrics: metric:net_bookings vs metric:gaap_net_revenue"
+   ]
+  },
+  {
+   "pair_id": "Q054-17",
+   "split": "dev",
+   "gold": "contradiction",
+   "pred": "contradiction",
+   "method": "rule",
+   "reasons": [
+    "changes differ beyond rounding: +17.00% vs +13.00% (tolerance 0.50)"
+   ]
+  },
+  {
+   "pair_id": "Q055-18",
+   "split": "test",
+   "gold": "different_scope",
+   "pred": "different_scope",
+   "method": "rule",
+   "reasons": [
+    "different scope: platform/game:grand_theft_auto_vi vs game/game:grand_theft_auto_vi"
+   ]
+  },
+  {
+   "pair_id": "Q056-19",
+   "split": "test",
+   "gold": "different_period",
+   "pred": "different_period",
+   "method": "rule",
+   "reasons": [
+    "cumulative unit sales reported 367 days apart"
+   ]
+  },
+  {
+   "pair_id": "Q057-20",
+   "split": "test",
+   "gold": "consistent",
+   "pred": "insufficient",
+   "method": "rule",
+   "reasons": [
+    "no comparable numbers; NLI contradiction 0.00, entailment 0.00",
+    "nothing comparable extracted"
+   ]
+  },
+  {
+   "pair_id": "Q058-21",
+   "split": "test",
+   "gold": "consistent",
+   "pred": "consistent",
+   "method": "rule",
+   "reasons": [
+    "1 comparable value(s) agree within rounding"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,682 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 11347.36it/s]
+before training (held-out quarter): {'n': 152, 'MRR': 0.0315, 'Hit@1': 0.0066, 'Hit@10': 0.0724, 'median_rank': 249.5, 'wrong_period@1': 0.5526} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.2367, 'Hit@1': 0.1495, 'Hit@10': 0.4112, 'median_rank': 18.5, 'wrong_period@1': 0.6892}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 15003.08it/s]
+before training (held-out quarter): {'n': 152, 'MRR': 0.0363, 'Hit@1': 0.0197, 'Hit@10': 0.0592, 'median_rank': 169.5, 'wrong_period@1': 0.4803} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.3115, 'Hit@1': 0.2056, 'Hit@10': 0.5327, 'median_rank': 8.5, 'wrong_period@1': 0.6554}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 14049.73it/s]
+before training (held-out quarter): {'n': 152, 'MRR': 0.1849, 'Hit@1': 0.0921, 'Hit@10': 0.3618, 'median_rank': 20.5, 'wrong_period@1': 0.0526} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.4517, 'Hit@1': 0.3505, 'Hit@10': 0.6729, 'median_rank': 3.0, 'wrong_period@1': 0.1014}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 14255.86it/s]
+before training (held-out quarter): {'n': 152, 'MRR': 0.1163, 'Hit@1': 0.0526, 'Hit@10': 0.2303, 'median_rank': 24.0, 'wrong_period@1': 0.2303} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.384, 'Hit@1': 0.2617, 'Hit@10': 0.6355, 'median_rank': 5.5, 'wrong_period@1': 0.2162}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 15222.25it/s]
+before training (held-out quarter): {'n': 152, 'MRR': 0.1517, 'Hit@1': 0.0592, 'Hit@10': 0.3158, 'median_rank': 18.5, 'wrong_period@1': 0.1645} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.4414, 'Hit@1': 0.3178, 'Hit@10': 0.7009, 'median_rank': 3.0, 'wrong_period@1': 0.1284}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13653.29it/s]
+before training (held-out quarter): {'n': 152, 'MRR': 0.1609, 'Hit@1': 0.0724, 'Hit@10': 0.4079, 'median_rank': 19.5, 'wrong_period@1': 0.4474} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.4112, 'Hit@1': 0.3084, 'Hit@10': 0.5935, 'median_rank': 4.0, 'wrong_period@1': 0.2432}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 15680.08it/s]
+before training (held-out quarter): {'n': 152, 'MRR': 0.1568, 'Hit@1': 0.0724, 'Hit@10': 0.3421, 'median_rank': 17.5, 'wrong_period@1': 0.3816} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.3955, 'Hit@1': 0.2757, 'Hit@10': 0.6402, 'median_rank': 5.0, 'wrong_period@1': 0.1892}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13464.75it/s]
+before training (held-out quarter): {'n': 152, 'MRR': 0.093, 'Hit@1': 0.0066, 'Hit@10': 0.2697, 'median_rank': 26.0, 'wrong_period@1': 0.7763} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.4018, 'Hit@1': 0.2991, 'Hit@10': 0.6262, 'median_rank': 5.0, 'wrong_period@1': 0.3041}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 15205.89it/s]
+before training (held-out quarter): {'n': 152, 'MRR': 0.1449, 'Hit@1': 0.0658, 'Hit@10': 0.3947, 'median_rank': 15.0, 'wrong_period@1': 0.375} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.469, 'Hit@1': 0.3692, 'Hit@10': 0.6449, 'median_rank': 3.0, 'wrong_period@1': 0.1216}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 14687.33it/s]
+before training (held-out quarter): {'n': 152, 'MRR': 0.1352, 'Hit@1': 0.0592, 'Hit@10': 0.2961, 'median_rank': 20.0, 'wrong_period@1': 0.3618} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.4073, 'Hit@1': 0.285, 'Hit@10': 0.6636, 'median_rank': 5.0, 'wrong_period@1': 0.2162}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13961.14it/s]
+before training (held-out quarter): {'n': 152, 'MRR': 0.1403, 'Hit@1': 0.0658, 'Hit@10': 0.3224, 'median_rank': 20.0, 'wrong_period@1': 0.2237} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.4449, 'Hit@1': 0.3084, 'Hit@10': 0.7243, 'median_rank': 3.0, 'wrong_period@1': 0.1149}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 14414.16it/s]
+/Users/anuj/Documents/Claude/ttwo-investigator/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+before training (held-out quarter): {'n': 152, 'MRR': 0.0363, 'Hit@1': 0.0197, 'Hit@10': 0.0592, 'median_rank': 169.5, 'wrong_period@1': 0.4803} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.3115, 'Hit@1': 0.2056, 'Hit@10': 0.5327, 'median_rank': 8.5, 'wrong_period@1': 0.6554}
+LoRA parameters trained: 221,184 (model total 33,581,184)
+ep 0 step 10/615 loss 3.3223 (contrastive 3.3161)
+ep 0 step 20/615 loss 2.4814 (contrastive 2.4749)
+ep 0 step 30/615 loss 2.2988 (contrastive 2.2965)
+ep 0 step 40/615 loss 2.5046 (contrastive 2.5001)
+ep 0 step 50/615 loss 1.7977 (contrastive 1.7884)
+ep 0 step 60/615 loss 1.5278 (contrastive 1.5097)
+ep 0 step 70/615 loss 1.2428 (contrastive 1.2321)
+ep 0 step 80/615 loss 1.7011 (contrastive 1.6669)
+ep 0 step 90/615 loss 1.5836 (contrastive 1.5615)
+ep 0 step 100/615 loss 1.5424 (contrastive 1.5244)
+ep 0 step 110/615 loss 1.2532 (contrastive 1.2284)
+ep 0 step 120/615 loss 1.2654 (contrastive 1.2441)
+ep 0 step 130/615 loss 1.5109 (contrastive 1.4910)
+ep 0 step 140/615 loss 1.3633 (contrastive 1.3276)
+ep 0 step 150/615 loss 2.1126 (contrastive 2.0785)
+ep 0 step 160/615 loss 1.0559 (contrastive 1.0146)
+ep 0 step 170/615 loss 1.6223 (contrastive 1.5927)
+ep 0 step 180/615 loss 0.8345 (contrastive 0.8021)
+ep 0 step 190/615 loss 1.0195 (contrastive 0.9910)
+ep 0 step 200/615 loss 1.0336 (contrastive 1.0060)
+epoch 1 held-out: {'template': {'n': 152, 'MRR': 0.0904, 'Hit@1': 0.0197, 'Hit@10': 0.2105, 'median_rank': 28.0, 'wrong_period@1': 0.6513}, 'llm': {'n': 214, 'MRR': 0.4916, 'Hit@1': 0.3598, 'Hit@10': 0.771, 'median_rank': 3.0, 'wrong_period@1': 0.3041}}
+ep 1 step 210/615 loss 0.8033 (contrastive 0.7429)
+ep 1 step 220/615 loss 0.8136 (contrastive 0.7848)
+ep 1 step 230/615 loss 0.7858 (contrastive 0.7614)
+ep 1 step 240/615 loss 1.2831 (contrastive 1.2490)
+ep 1 step 250/615 loss 1.2711 (contrastive 1.2185)
+ep 1 step 260/615 loss 1.3351 (contrastive 1.3047)
+ep 1 step 270/615 loss 1.0221 (contrastive 0.9919)
+ep 1 step 280/615 loss 1.2280 (contrastive 1.1867)
+ep 1 step 290/615 loss 1.3547 (contrastive 1.3403)
+ep 1 step 300/615 loss 1.1598 (contrastive 1.1109)
+ep 1 step 310/615 loss 1.0122 (contrastive 0.9859)
+ep 1 step 320/615 loss 0.9740 (contrastive 0.9310)
+ep 1 step 330/615 loss 0.6568 (contrastive 0.6310)
+ep 1 step 340/615 loss 0.7596 (contrastive 0.7136)
+ep 1 step 350/615 loss 1.0568 (contrastive 1.0275)
+ep 1 step 360/615 loss 0.9915 (contrastive 0.9680)
+ep 1 step 370/615 loss 1.1382 (contrastive 1.0956)
+ep 1 step 380/615 loss 1.0047 (contrastive 0.9724)
+ep 1 step 390/615 loss 1.2840 (contrastive 1.2073)
+ep 1 step 400/615 loss 0.9778 (contrastive 0.9372)
+ep 1 step 410/615 loss 0.5224 (contrastive 0.4921)
+epoch 2 held-out: {'template': {'n': 152, 'MRR': 0.1713, 'Hit@1': 0.0592, 'Hit@10': 0.4079, 'median_rank': 16.5, 'wrong_period@1': 0.1382}, 'llm': {'n': 214, 'MRR': 0.5315, 'Hit@1': 0.3879, 'Hit@10': 0.8131, 'median_rank': 2.0, 'wrong_period@1': 0.25}}
+ep 2 step 420/615 loss 0.6292 (contrastive 0.5936)
+ep 2 step 430/615 loss 0.6620 (contrastive 0.6092)
+ep 2 step 440/615 loss 0.8796 (contrastive 0.8009)
+ep 2 step 450/615 loss 0.8962 (contrastive 0.8639)
+ep 2 step 460/615 loss 0.8522 (contrastive 0.8229)
+ep 2 step 470/615 loss 1.3891 (contrastive 1.3638)
+ep 2 step 480/615 loss 0.6085 (contrastive 0.5546)
+ep 2 step 490/615 loss 1.5630 (contrastive 1.5164)
+ep 2 step 500/615 loss 1.1457 (contrastive 1.1018)
+ep 2 step 510/615 loss 0.7610 (contrastive 0.7161)
+ep 2 step 520/615 loss 0.7770 (contrastive 0.7541)
+ep 2 step 530/615 loss 1.0121 (contrastive 0.9670)
+ep 2 step 540/615 loss 0.8621 (contrastive 0.8136)
+ep 2 step 550/615 loss 0.4702 (contrastive 0.4386)
+ep 2 step 560/615 loss 0.7518 (contrastive 0.7224)
+ep 2 step 570/615 loss 1.3878 (contrastive 1.3479)
+ep 2 step 580/615 loss 0.7632 (contrastive 0.7169)
+ep 2 step 590/615 loss 0.9654 (contrastive 0.9131)
+ep 2 step 600/615 loss 0.8593 (contrastive 0.7875)
+ep 2 step 610/615 loss 1.2737 (contrastive 1.2327)
+epoch 3 held-out: {'template': {'n': 152, 'MRR': 0.1822, 'Hit@1': 0.0658, 'Hit@10': 0.4145, 'median_rank': 17.0, 'wrong_period@1': 0.1382}, 'llm': {'n': 214, 'MRR': 0.5016, 'Hit@1': 0.3458, 'Hit@10': 0.7991, 'median_rank': 2.0, 'wrong_period@1': 0.277}}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 12.56it/s]
+after (merged): {'template': {'n': 152, 'MRR': 0.1822, 'Hit@1': 0.0658, 'Hit@10': 0.4145, 'median_rank': 17.0, 'wrong_period@1': 0.1382}, 'llm': {'n': 214, 'MRR': 0.5016, 'Hit@1': 0.3458, 'Hit@10': 0.7991, 'median_rank': 2.0, 'wrong_period@1': 0.277}}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 14524.78it/s]
+/Users/anuj/Documents/Claude/ttwo-investigator/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+before training (held-out quarter): {'n': 152, 'MRR': 0.0363, 'Hit@1': 0.0197, 'Hit@10': 0.0592, 'median_rank': 169.5, 'wrong_period@1': 0.4803} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.3115, 'Hit@1': 0.2056, 'Hit@10': 0.5327, 'median_rank': 8.5, 'wrong_period@1': 0.6554}
+LoRA parameters trained: 221,184 (model total 33,581,184)
+ep 0 step 10/615 loss 3.1442 (contrastive 3.1355)
+ep 0 step 20/615 loss 2.4684 (contrastive 2.4629)
+ep 0 step 30/615 loss 2.2258 (contrastive 2.2219)
+ep 0 step 40/615 loss 2.6893 (contrastive 2.6846)
+ep 0 step 50/615 loss 2.1877 (contrastive 2.1747)
+ep 0 step 60/615 loss 1.7338 (contrastive 1.7214)
+ep 0 step 70/615 loss 1.8076 (contrastive 1.7988)
+ep 0 step 80/615 loss 1.6616 (contrastive 1.6417)
+ep 0 step 90/615 loss 1.7503 (contrastive 1.7135)
+ep 0 step 100/615 loss 1.2736 (contrastive 1.2485)
+ep 0 step 110/615 loss 1.1318 (contrastive 1.0930)
+ep 0 step 120/615 loss 1.1771 (contrastive 1.1513)
+ep 0 step 130/615 loss 2.0096 (contrastive 1.9820)
+ep 0 step 140/615 loss 1.9674 (contrastive 1.9385)
+ep 0 step 150/615 loss 1.6176 (contrastive 1.5902)
+ep 0 step 160/615 loss 1.4859 (contrastive 1.4524)
+ep 0 step 170/615 loss 1.4717 (contrastive 1.4387)
+ep 0 step 180/615 loss 1.1558 (contrastive 1.1249)
+ep 0 step 190/615 loss 1.1484 (contrastive 1.1264)
+ep 0 step 200/615 loss 1.2110 (contrastive 1.1930)
+epoch 1 held-out: {'template': {'n': 152, 'MRR': 0.0945, 'Hit@1': 0.0329, 'Hit@10': 0.2434, 'median_rank': 24.0, 'wrong_period@1': 0.6842}, 'llm': {'n': 214, 'MRR': 0.5062, 'Hit@1': 0.3645, 'Hit@10': 0.7664, 'median_rank': 2.0, 'wrong_period@1': 0.2905}}
+ep 1 step 210/615 loss 1.3203 (contrastive 1.2932)
+ep 1 step 220/615 loss 0.9294 (contrastive 0.9100)
+ep 1 step 230/615 loss 1.6506 (contrastive 1.6328)
+ep 1 step 240/615 loss 1.3062 (contrastive 1.2704)
+ep 1 step 250/615 loss 1.3761 (contrastive 1.3581)
+ep 1 step 260/615 loss 1.2564 (contrastive 1.2247)
+ep 1 step 270/615 loss 1.2478 (contrastive 1.2198)
+ep 1 step 280/615 loss 1.4439 (contrastive 1.4089)
+ep 1 step 290/615 loss 0.7388 (contrastive 0.6990)
+ep 1 step 300/615 loss 0.9964 (contrastive 0.9740)
+ep 1 step 310/615 loss 1.4777 (contrastive 1.4364)
+ep 1 step 320/615 loss 0.8794 (contrastive 0.8242)
+ep 1 step 330/615 loss 0.9567 (contrastive 0.9201)
+ep 1 step 340/615 loss 1.5680 (contrastive 1.5281)
+ep 1 step 350/615 loss 1.1740 (contrastive 1.1451)
+ep 1 step 360/615 loss 0.9529 (contrastive 0.9281)
+ep 1 step 370/615 loss 0.8891 (contrastive 0.8715)
+ep 1 step 380/615 loss 1.2545 (contrastive 1.2111)
+ep 1 step 390/615 loss 0.9133 (contrastive 0.8857)
+ep 1 step 400/615 loss 1.1142 (contrastive 1.0673)
+ep 1 step 410/615 loss 0.8627 (contrastive 0.8324)
+epoch 2 held-out: {'template': {'n': 152, 'MRR': 0.1534, 'Hit@1': 0.0395, 'Hit@10': 0.3882, 'median_rank': 13.0, 'wrong_period@1': 0.4803}, 'llm': {'n': 214, 'MRR': 0.5334, 'Hit@1': 0.3785, 'Hit@10': 0.7944, 'median_rank': 2.0, 'wrong_period@1': 0.3446}}
+ep 2 step 420/615 loss 0.7243 (contrastive 0.6857)
+ep 2 step 430/615 loss 1.1995 (contrastive 1.1784)
+ep 2 step 440/615 loss 0.4106 (contrastive 0.3790)
+ep 2 step 450/615 loss 0.9777 (contrastive 0.9239)
+ep 2 step 460/615 loss 1.4361 (contrastive 1.3965)
+ep 2 step 470/615 loss 1.0793 (contrastive 1.0206)
+ep 2 step 480/615 loss 1.0854 (contrastive 1.0549)
+ep 2 step 490/615 loss 1.2591 (contrastive 1.2177)
+ep 2 step 500/615 loss 0.9986 (contrastive 0.9545)
+ep 2 step 510/615 loss 0.8955 (contrastive 0.8617)
+ep 2 step 520/615 loss 1.2163 (contrastive 1.1686)
+ep 2 step 530/615 loss 1.4299 (contrastive 1.3703)
+ep 2 step 540/615 loss 0.9225 (contrastive 0.8874)
+ep 2 step 550/615 loss 1.2635 (contrastive 1.2126)
+ep 2 step 560/615 loss 1.0698 (contrastive 1.0217)
+ep 2 step 570/615 loss 0.9173 (contrastive 0.8678)
+ep 2 step 580/615 loss 0.6647 (contrastive 0.6339)
+ep 2 step 590/615 loss 0.8703 (contrastive 0.8352)
+ep 2 step 600/615 loss 1.5422 (contrastive 1.5033)
+ep 2 step 610/615 loss 0.8435 (contrastive 0.8188)
+epoch 3 held-out: {'template': {'n': 152, 'MRR': 0.1605, 'Hit@1': 0.0263, 'Hit@10': 0.4211, 'median_rank': 13.5, 'wrong_period@1': 0.3421}, 'llm': {'n': 214, 'MRR': 0.5393, 'Hit@1': 0.3925, 'Hit@10': 0.7944, 'median_rank': 2.0, 'wrong_period@1': 0.3243}}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 14.88it/s]
+after (merged): {'template': {'n': 152, 'MRR': 0.1605, 'Hit@1': 0.0263, 'Hit@10': 0.4211, 'median_rank': 13.5, 'wrong_period@1': 0.3421}, 'llm': {'n': 214, 'MRR': 0.5393, 'Hit@1': 0.3925, 'Hit@10': 0.7944, 'median_rank': 2.0, 'wrong_period@1': 0.3243}}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13532.86it/s]
+/Users/anuj/Documents/Claude/ttwo-investigator/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+before training (held-out quarter): {'n': 152, 'MRR': 0.0363, 'Hit@1': 0.0197, 'Hit@10': 0.0592, 'median_rank': 169.5, 'wrong_period@1': 0.4803} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.3115, 'Hit@1': 0.2056, 'Hit@10': 0.5327, 'median_rank': 8.5, 'wrong_period@1': 0.6554}
+LoRA parameters trained: 221,184 (model total 33,581,184)
+ep 0 step 10/615 loss 2.1139 (contrastive 2.1080)
+ep 0 step 20/615 loss 1.6994 (contrastive 1.6963)
+ep 0 step 30/615 loss 1.2173 (contrastive 1.2133)
+ep 0 step 40/615 loss 1.1745 (contrastive 1.1665)
+ep 0 step 50/615 loss 1.2187 (contrastive 1.2099)
+ep 0 step 60/615 loss 0.9234 (contrastive 0.9140)
+ep 0 step 70/615 loss 0.6921 (contrastive 0.6730)
+ep 0 step 80/615 loss 0.8849 (contrastive 0.8606)
+ep 0 step 90/615 loss 1.0767 (contrastive 1.0436)
+ep 0 step 100/615 loss 0.7257 (contrastive 0.7017)
+ep 0 step 110/615 loss 0.5202 (contrastive 0.4845)
+ep 0 step 120/615 loss 0.5392 (contrastive 0.5026)
+ep 0 step 130/615 loss 1.1687 (contrastive 1.1403)
+ep 0 step 140/615 loss 0.5720 (contrastive 0.5338)
+ep 0 step 150/615 loss 1.3028 (contrastive 1.2728)
+ep 0 step 160/615 loss 0.6156 (contrastive 0.5893)
+ep 0 step 170/615 loss 1.1255 (contrastive 1.0893)
+ep 0 step 180/615 loss 0.3600 (contrastive 0.3333)
+ep 0 step 190/615 loss 0.4624 (contrastive 0.4302)
+ep 0 step 200/615 loss 0.4891 (contrastive 0.4532)
+epoch 1 held-out: {'template': {'n': 152, 'MRR': 0.1116, 'Hit@1': 0.0395, 'Hit@10': 0.2763, 'median_rank': 26.0, 'wrong_period@1': 0.7171}, 'llm': {'n': 214, 'MRR': 0.4607, 'Hit@1': 0.3037, 'Hit@10': 0.7804, 'median_rank': 3.0, 'wrong_period@1': 0.4392}}
+ep 1 step 210/615 loss 0.1624 (contrastive 0.1256)
+ep 1 step 220/615 loss 0.4920 (contrastive 0.4487)
+ep 1 step 230/615 loss 0.8242 (contrastive 0.7775)
+ep 1 step 240/615 loss 0.5545 (contrastive 0.5244)
+ep 1 step 250/615 loss 0.5241 (contrastive 0.4868)
+ep 1 step 260/615 loss 0.5927 (contrastive 0.5575)
+ep 1 step 270/615 loss 0.9745 (contrastive 0.9286)
+ep 1 step 280/615 loss 0.7203 (contrastive 0.6910)
+ep 1 step 290/615 loss 0.7222 (contrastive 0.6797)
+ep 1 step 300/615 loss 0.3012 (contrastive 0.2732)
+ep 1 step 310/615 loss 0.2205 (contrastive 0.1816)
+ep 1 step 320/615 loss 0.6905 (contrastive 0.6144)
+ep 1 step 330/615 loss 0.9364 (contrastive 0.8878)
+ep 1 step 340/615 loss 0.4366 (contrastive 0.3945)
+ep 1 step 350/615 loss 0.4117 (contrastive 0.3704)
+ep 1 step 360/615 loss 0.4502 (contrastive 0.4219)
+ep 1 step 370/615 loss 0.7822 (contrastive 0.7420)
+ep 1 step 380/615 loss 0.9094 (contrastive 0.8764)
+ep 1 step 390/615 loss 0.3325 (contrastive 0.3006)
+ep 1 step 400/615 loss 0.4075 (contrastive 0.3727)
+ep 1 step 410/615 loss 0.1014 (contrastive 0.0574)
+epoch 2 held-out: {'template': {'n': 152, 'MRR': 0.1256, 'Hit@1': 0.0329, 'Hit@10': 0.3618, 'median_rank': 18.0, 'wrong_period@1': 0.7237}, 'llm': {'n': 214, 'MRR': 0.4989, 'Hit@1': 0.3364, 'Hit@10': 0.8224, 'median_rank': 2.0, 'wrong_period@1': 0.4054}}
+ep 2 step 420/615 loss 0.3846 (contrastive 0.3582)
+ep 2 step 430/615 loss 0.9141 (contrastive 0.8884)
+ep 2 step 440/615 loss 0.6073 (contrastive 0.5757)
+ep 2 step 450/615 loss 0.4748 (contrastive 0.4500)
+ep 2 step 460/615 loss 0.4913 (contrastive 0.4448)
+ep 2 step 470/615 loss 0.7760 (contrastive 0.7353)
+ep 2 step 480/615 loss 0.4229 (contrastive 0.3888)
+ep 2 step 490/615 loss 0.2350 (contrastive 0.1913)
+ep 2 step 500/615 loss 0.4155 (contrastive 0.3821)
+ep 2 step 510/615 loss 0.4774 (contrastive 0.4405)
+ep 2 step 520/615 loss 0.3679 (contrastive 0.3355)
+ep 2 step 530/615 loss 0.8168 (contrastive 0.7855)
+ep 2 step 540/615 loss 0.4506 (contrastive 0.3951)
+ep 2 step 550/615 loss 0.6379 (contrastive 0.5989)
+ep 2 step 560/615 loss 0.7479 (contrastive 0.7188)
+ep 2 step 570/615 loss 0.2154 (contrastive 0.1921)
+ep 2 step 580/615 loss 0.5381 (contrastive 0.5183)
+ep 2 step 590/615 loss 0.5900 (contrastive 0.5379)
+ep 2 step 600/615 loss 0.7667 (contrastive 0.7266)
+ep 2 step 610/615 loss 0.4194 (contrastive 0.3792)
+epoch 3 held-out: {'template': {'n': 152, 'MRR': 0.1313, 'Hit@1': 0.0329, 'Hit@10': 0.3553, 'median_rank': 16.0, 'wrong_period@1': 0.6776}, 'llm': {'n': 214, 'MRR': 0.5045, 'Hit@1': 0.3551, 'Hit@10': 0.8084, 'median_rank': 2.0, 'wrong_period@1': 0.3514}}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 21.34it/s]
+after (merged): {'template': {'n': 152, 'MRR': 0.1313, 'Hit@1': 0.0329, 'Hit@10': 0.3553, 'median_rank': 16.0, 'wrong_period@1': 0.6776}, 'llm': {'n': 214, 'MRR': 0.5045, 'Hit@1': 0.3551, 'Hit@10': 0.8084, 'median_rank': 2.0, 'wrong_period@1': 0.3514}}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 42061.40it/s]
+/Users/anuj/Documents/Claude/ttwo-investigator/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+before training (held-out quarter): {'n': 152, 'MRR': 0.0363, 'Hit@1': 0.0197, 'Hit@10': 0.0592, 'median_rank': 169.5, 'wrong_period@1': 0.4803} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.3115, 'Hit@1': 0.2056, 'Hit@10': 0.5327, 'median_rank': 8.5, 'wrong_period@1': 0.6554}
+LoRA parameters trained: 221,184 (model total 33,581,184)
+ep 0 step 10/615 loss 2.7628 (contrastive 2.7574)
+ep 0 step 20/615 loss 2.8779 (contrastive 2.8730)
+ep 0 step 30/615 loss 1.9040 (contrastive 1.8978)
+ep 0 step 40/615 loss 2.2549 (contrastive 2.2499)
+ep 0 step 50/615 loss 2.3806 (contrastive 2.3688)
+ep 0 step 60/615 loss 1.4477 (contrastive 1.4274)
+ep 0 step 70/615 loss 0.8746 (contrastive 0.8470)
+ep 0 step 80/615 loss 1.8228 (contrastive 1.7859)
+ep 0 step 90/615 loss 1.3271 (contrastive 1.3050)
+ep 0 step 100/615 loss 1.2858 (contrastive 1.2569)
+ep 0 step 110/615 loss 1.6975 (contrastive 1.6656)
+ep 0 step 120/615 loss 0.8693 (contrastive 0.8337)
+ep 0 step 130/615 loss 1.2497 (contrastive 1.2138)
+ep 0 step 140/615 loss 1.3198 (contrastive 1.2900)
+ep 0 step 150/615 loss 1.2154 (contrastive 1.1849)
+ep 0 step 160/615 loss 1.8520 (contrastive 1.8050)
+ep 0 step 170/615 loss 0.8738 (contrastive 0.8301)
+ep 0 step 180/615 loss 1.3970 (contrastive 1.3645)
+ep 0 step 190/615 loss 1.1626 (contrastive 1.1338)
+ep 0 step 200/615 loss 0.5614 (contrastive 0.5393)
+epoch 1 held-out: {'template': {'n': 152, 'MRR': 0.0773, 'Hit@1': 0.0132, 'Hit@10': 0.1842, 'median_rank': 52.0, 'wrong_period@1': 0.6842}, 'llm': {'n': 214, 'MRR': 0.4646, 'Hit@1': 0.3178, 'Hit@10': 0.7664, 'median_rank': 3.0, 'wrong_period@1': 0.3514}}
+ep 1 step 210/615 loss 0.7400 (contrastive 0.7001)
+ep 1 step 220/615 loss 0.9919 (contrastive 0.9380)
+ep 1 step 230/615 loss 1.6919 (contrastive 1.6531)
+ep 1 step 240/615 loss 1.4282 (contrastive 1.3797)
+ep 1 step 250/615 loss 1.3073 (contrastive 1.2482)
+ep 1 step 260/615 loss 1.1935 (contrastive 1.1635)
+ep 1 step 270/615 loss 1.1064 (contrastive 1.0618)
+ep 1 step 280/615 loss 0.8254 (contrastive 0.7982)
+ep 1 step 290/615 loss 1.3037 (contrastive 1.2575)
+ep 1 step 300/615 loss 0.8429 (contrastive 0.8053)
+ep 1 step 310/615 loss 0.7431 (contrastive 0.7078)
+ep 1 step 320/615 loss 0.5189 (contrastive 0.4839)
+ep 1 step 330/615 loss 0.2687 (contrastive 0.2384)
+ep 1 step 340/615 loss 1.0969 (contrastive 1.0497)
+ep 1 step 350/615 loss 1.3283 (contrastive 1.2805)
+ep 1 step 360/615 loss 0.8377 (contrastive 0.7945)
+ep 1 step 370/615 loss 0.7513 (contrastive 0.7026)
+ep 1 step 380/615 loss 0.9223 (contrastive 0.8739)
+ep 1 step 390/615 loss 1.0629 (contrastive 1.0399)
+ep 1 step 400/615 loss 0.6311 (contrastive 0.6103)
+ep 1 step 410/615 loss 0.3269 (contrastive 0.2713)
+epoch 2 held-out: {'template': {'n': 152, 'MRR': 0.14, 'Hit@1': 0.0658, 'Hit@10': 0.3224, 'median_rank': 23.0, 'wrong_period@1': 0.3618}, 'llm': {'n': 214, 'MRR': 0.4747, 'Hit@1': 0.3318, 'Hit@10': 0.7617, 'median_rank': 3.0, 'wrong_period@1': 0.3446}}
+ep 2 step 420/615 loss 0.9420 (contrastive 0.8874)
+ep 2 step 430/615 loss 1.0360 (contrastive 0.9668)
+ep 2 step 440/615 loss 0.5468 (contrastive 0.5138)
+ep 2 step 450/615 loss 1.1014 (contrastive 1.0752)
+ep 2 step 460/615 loss 0.6525 (contrastive 0.6215)
+ep 2 step 470/615 loss 0.7722 (contrastive 0.7159)
+ep 2 step 480/615 loss 0.8676 (contrastive 0.8340)
+ep 2 step 490/615 loss 0.5686 (contrastive 0.5221)
+ep 2 step 500/615 loss 0.6568 (contrastive 0.6086)
+ep 2 step 510/615 loss 0.7000 (contrastive 0.6582)
+ep 2 step 520/615 loss 0.9232 (contrastive 0.8751)
+ep 2 step 530/615 loss 0.7472 (contrastive 0.7155)
+ep 2 step 540/615 loss 0.6664 (contrastive 0.6142)
+ep 2 step 550/615 loss 1.1525 (contrastive 1.1095)
+ep 2 step 560/615 loss 1.2301 (contrastive 1.1809)
+ep 2 step 570/615 loss 1.0943 (contrastive 1.0464)
+ep 2 step 580/615 loss 1.4918 (contrastive 1.4227)
+ep 2 step 590/615 loss 0.4562 (contrastive 0.3800)
+ep 2 step 600/615 loss 1.1117 (contrastive 1.0700)
+ep 2 step 610/615 loss 0.9433 (contrastive 0.8822)
+epoch 3 held-out: {'template': {'n': 152, 'MRR': 0.1475, 'Hit@1': 0.0592, 'Hit@10': 0.3816, 'median_rank': 19.0, 'wrong_period@1': 0.3882}, 'llm': {'n': 214, 'MRR': 0.4804, 'Hit@1': 0.3364, 'Hit@10': 0.7617, 'median_rank': 3.0, 'wrong_period@1': 0.3581}}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 16.43it/s]
+after (merged): {'template': {'n': 152, 'MRR': 0.1475, 'Hit@1': 0.0592, 'Hit@10': 0.3816, 'median_rank': 19.0, 'wrong_period@1': 0.3882}, 'llm': {'n': 214, 'MRR': 0.4804, 'Hit@1': 0.3364, 'Hit@10': 0.7617, 'median_rank': 3.0, 'wrong_period@1': 0.3581}}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 12353.35it/s]
+/Users/anuj/Documents/Claude/ttwo-investigator/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+before training (held-out quarter): {'n': 152, 'MRR': 0.0363, 'Hit@1': 0.0197, 'Hit@10': 0.0592, 'median_rank': 169.5, 'wrong_period@1': 0.4803} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.3115, 'Hit@1': 0.2056, 'Hit@10': 0.5327, 'median_rank': 8.5, 'wrong_period@1': 0.6554}
+LoRA parameters trained: 221,184 (model total 33,581,184)
+ep 0 step 10/615 loss 3.0862 (contrastive 3.0823)
+ep 0 step 20/615 loss 2.9438 (contrastive 2.9387)
+ep 0 step 30/615 loss 1.8738 (contrastive 1.8714)
+ep 0 step 40/615 loss 2.3962 (contrastive 2.3865)
+ep 0 step 50/615 loss 2.4254 (contrastive 2.4142)
+ep 0 step 60/615 loss 2.0493 (contrastive 2.0233)
+ep 0 step 70/615 loss 1.2469 (contrastive 1.2311)
+ep 0 step 80/615 loss 1.7853 (contrastive 1.7605)
+ep 0 step 90/615 loss 1.3121 (contrastive 1.2991)
+ep 0 step 100/615 loss 1.1984 (contrastive 1.1750)
+ep 0 step 110/615 loss 1.5563 (contrastive 1.5221)
+ep 0 step 120/615 loss 1.4151 (contrastive 1.3905)
+ep 0 step 130/615 loss 1.2274 (contrastive 1.2016)
+ep 0 step 140/615 loss 1.1697 (contrastive 1.1520)
+ep 0 step 150/615 loss 1.2149 (contrastive 1.1957)
+ep 0 step 160/615 loss 1.6916 (contrastive 1.6557)
+ep 0 step 170/615 loss 0.9407 (contrastive 0.9214)
+ep 0 step 180/615 loss 1.9690 (contrastive 1.9454)
+ep 0 step 190/615 loss 1.1869 (contrastive 1.1573)
+ep 0 step 200/615 loss 1.0911 (contrastive 1.0572)
+epoch 1 held-out: {'template': {'n': 152, 'MRR': 0.1171, 'Hit@1': 0.0592, 'Hit@10': 0.2105, 'median_rank': 32.0, 'wrong_period@1': 0.6118}, 'llm': {'n': 214, 'MRR': 0.5004, 'Hit@1': 0.3598, 'Hit@10': 0.771, 'median_rank': 2.0, 'wrong_period@1': 0.3716}}
+ep 1 step 210/615 loss 1.6654 (contrastive 1.6367)
+ep 1 step 220/615 loss 1.5092 (contrastive 1.4848)
+ep 1 step 230/615 loss 0.9133 (contrastive 0.8957)
+ep 1 step 240/615 loss 1.5176 (contrastive 1.4888)
+ep 1 step 250/615 loss 0.8320 (contrastive 0.7991)
+ep 1 step 260/615 loss 0.9470 (contrastive 0.9160)
+ep 1 step 270/615 loss 1.5482 (contrastive 1.5097)
+ep 1 step 280/615 loss 1.4219 (contrastive 1.3885)
+ep 1 step 290/615 loss 0.7225 (contrastive 0.6953)
+ep 1 step 300/615 loss 1.4286 (contrastive 1.3727)
+ep 1 step 310/615 loss 0.9640 (contrastive 0.9426)
+ep 1 step 320/615 loss 1.2725 (contrastive 1.2261)
+ep 1 step 330/615 loss 0.9153 (contrastive 0.8838)
+ep 1 step 340/615 loss 1.4672 (contrastive 1.4448)
+ep 1 step 350/615 loss 0.8741 (contrastive 0.8479)
+ep 1 step 360/615 loss 0.7706 (contrastive 0.7390)
+ep 1 step 370/615 loss 1.1996 (contrastive 1.1509)
+ep 1 step 380/615 loss 1.4915 (contrastive 1.4674)
+ep 1 step 390/615 loss 1.0425 (contrastive 1.0019)
+ep 1 step 400/615 loss 1.2232 (contrastive 1.1899)
+ep 1 step 410/615 loss 0.4073 (contrastive 0.3579)
+epoch 2 held-out: {'template': {'n': 152, 'MRR': 0.1203, 'Hit@1': 0.0461, 'Hit@10': 0.2368, 'median_rank': 24.5, 'wrong_period@1': 0.6711}, 'llm': {'n': 214, 'MRR': 0.4837, 'Hit@1': 0.3411, 'Hit@10': 0.7664, 'median_rank': 3.0, 'wrong_period@1': 0.4054}}
+ep 2 step 420/615 loss 1.0015 (contrastive 0.9665)
+ep 2 step 430/615 loss 1.2035 (contrastive 1.1804)
+ep 2 step 440/615 loss 0.9699 (contrastive 0.9286)
+ep 2 step 450/615 loss 1.1449 (contrastive 1.1091)
+ep 2 step 460/615 loss 1.1322 (contrastive 1.0992)
+ep 2 step 470/615 loss 1.1412 (contrastive 1.0982)
+ep 2 step 480/615 loss 0.9879 (contrastive 0.9422)
+ep 2 step 490/615 loss 0.9310 (contrastive 0.8816)
+ep 2 step 500/615 loss 1.3692 (contrastive 1.3238)
+ep 2 step 510/615 loss 1.7475 (contrastive 1.7098)
+ep 2 step 520/615 loss 0.9308 (contrastive 0.9055)
+ep 2 step 530/615 loss 1.3019 (contrastive 1.2738)
+ep 2 step 540/615 loss 1.0524 (contrastive 1.0282)
+ep 2 step 550/615 loss 1.1735 (contrastive 1.1471)
+ep 2 step 560/615 loss 0.6443 (contrastive 0.6069)
+ep 2 step 570/615 loss 0.9042 (contrastive 0.8614)
+ep 2 step 580/615 loss 0.7913 (contrastive 0.7637)
+ep 2 step 590/615 loss 1.1287 (contrastive 1.0959)
+ep 2 step 600/615 loss 1.0048 (contrastive 0.9511)
+ep 2 step 610/615 loss 0.9771 (contrastive 0.9430)
+epoch 3 held-out: {'template': {'n': 152, 'MRR': 0.1667, 'Hit@1': 0.0724, 'Hit@10': 0.3618, 'median_rank': 17.5, 'wrong_period@1': 0.5658}, 'llm': {'n': 214, 'MRR': 0.4851, 'Hit@1': 0.3364, 'Hit@10': 0.7897, 'median_rank': 3.0, 'wrong_period@1': 0.3784}}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 16.45it/s]
+after (merged): {'template': {'n': 152, 'MRR': 0.1667, 'Hit@1': 0.0724, 'Hit@10': 0.3618, 'median_rank': 17.5, 'wrong_period@1': 0.5658}, 'llm': {'n': 214, 'MRR': 0.4851, 'Hit@1': 0.3364, 'Hit@10': 0.7897, 'median_rank': 3.0, 'wrong_period@1': 0.3784}}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 15131.73it/s]
+/Users/anuj/Documents/Claude/ttwo-investigator/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+before training (held-out quarter): {'n': 152, 'MRR': 0.0363, 'Hit@1': 0.0197, 'Hit@10': 0.0592, 'median_rank': 169.5, 'wrong_period@1': 0.4803} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.3115, 'Hit@1': 0.2056, 'Hit@10': 0.5327, 'median_rank': 8.5, 'wrong_period@1': 0.6554}
+LoRA parameters trained: 221,184 (model total 33,581,184)
+ep 0 step 10/615 loss 1.8017 (contrastive 1.7970)
+ep 0 step 20/615 loss 1.9643 (contrastive 1.9576)
+ep 0 step 30/615 loss 0.9402 (contrastive 0.9360)
+ep 0 step 40/615 loss 1.4240 (contrastive 1.4172)
+ep 0 step 50/615 loss 1.5847 (contrastive 1.5700)
+ep 0 step 60/615 loss 0.9404 (contrastive 0.9180)
+ep 0 step 70/615 loss 0.3394 (contrastive 0.3159)
+ep 0 step 80/615 loss 1.1098 (contrastive 1.0730)
+ep 0 step 90/615 loss 0.5184 (contrastive 0.4717)
+ep 0 step 100/615 loss 0.7462 (contrastive 0.7207)
+ep 0 step 110/615 loss 0.7049 (contrastive 0.6666)
+ep 0 step 120/615 loss 0.5784 (contrastive 0.5234)
+ep 0 step 130/615 loss 0.5831 (contrastive 0.5620)
+ep 0 step 140/615 loss 0.6204 (contrastive 0.5875)
+ep 0 step 150/615 loss 0.5283 (contrastive 0.4991)
+ep 0 step 160/615 loss 0.8645 (contrastive 0.8373)
+ep 0 step 170/615 loss 0.2871 (contrastive 0.2594)
+ep 0 step 180/615 loss 0.7454 (contrastive 0.7022)
+ep 0 step 190/615 loss 0.4835 (contrastive 0.4498)
+ep 0 step 200/615 loss 0.2271 (contrastive 0.1918)
+epoch 1 held-out: {'template': {'n': 152, 'MRR': 0.1274, 'Hit@1': 0.0658, 'Hit@10': 0.2566, 'median_rank': 31.5, 'wrong_period@1': 0.5855}, 'llm': {'n': 214, 'MRR': 0.4929, 'Hit@1': 0.3271, 'Hit@10': 0.8178, 'median_rank': 2.5, 'wrong_period@1': 0.4324}}
+ep 1 step 210/615 loss 0.4562 (contrastive 0.4121)
+ep 1 step 220/615 loss 0.7191 (contrastive 0.6566)
+ep 1 step 230/615 loss 0.7232 (contrastive 0.6876)
+ep 1 step 240/615 loss 0.4933 (contrastive 0.4669)
+ep 1 step 250/615 loss 0.8065 (contrastive 0.7526)
+ep 1 step 260/615 loss 0.6286 (contrastive 0.5906)
+ep 1 step 270/615 loss 0.4470 (contrastive 0.4168)
+ep 1 step 280/615 loss 1.0953 (contrastive 1.0710)
+ep 1 step 290/615 loss 0.6620 (contrastive 0.6300)
+ep 1 step 300/615 loss 0.8484 (contrastive 0.8135)
+ep 1 step 310/615 loss 0.5327 (contrastive 0.5085)
+ep 1 step 320/615 loss 0.3222 (contrastive 0.2943)
+ep 1 step 330/615 loss 0.8133 (contrastive 0.7847)
+ep 1 step 340/615 loss 0.4358 (contrastive 0.4111)
+ep 1 step 350/615 loss 0.5984 (contrastive 0.5581)
+ep 1 step 360/615 loss 1.2387 (contrastive 1.1951)
+ep 1 step 370/615 loss 0.9007 (contrastive 0.8504)
+ep 1 step 380/615 loss 0.4481 (contrastive 0.4184)
+ep 1 step 390/615 loss 0.5120 (contrastive 0.4735)
+ep 1 step 400/615 loss 0.6079 (contrastive 0.5605)
+ep 1 step 410/615 loss 0.2751 (contrastive 0.2448)
+epoch 2 held-out: {'template': {'n': 152, 'MRR': 0.1223, 'Hit@1': 0.0197, 'Hit@10': 0.2961, 'median_rank': 24.0, 'wrong_period@1': 0.5592}, 'llm': {'n': 214, 'MRR': 0.5176, 'Hit@1': 0.3738, 'Hit@10': 0.7944, 'median_rank': 2.5, 'wrong_period@1': 0.277}}
+ep 2 step 420/615 loss 0.5856 (contrastive 0.5498)
+ep 2 step 430/615 loss 0.5252 (contrastive 0.4848)
+ep 2 step 440/615 loss 0.4715 (contrastive 0.4479)
+ep 2 step 450/615 loss 0.2946 (contrastive 0.2654)
+ep 2 step 460/615 loss 0.3385 (contrastive 0.2908)
+ep 2 step 470/615 loss 0.4005 (contrastive 0.3618)
+ep 2 step 480/615 loss 0.5813 (contrastive 0.5564)
+ep 2 step 490/615 loss 0.7777 (contrastive 0.7357)
+ep 2 step 500/615 loss 0.5756 (contrastive 0.5101)
+ep 2 step 510/615 loss 0.8538 (contrastive 0.7966)
+ep 2 step 520/615 loss 0.5736 (contrastive 0.5325)
+ep 2 step 530/615 loss 0.2915 (contrastive 0.2614)
+ep 2 step 540/615 loss 0.3923 (contrastive 0.3466)
+ep 2 step 550/615 loss 0.4628 (contrastive 0.4266)
+ep 2 step 560/615 loss 0.4655 (contrastive 0.4317)
+ep 2 step 570/615 loss 0.4880 (contrastive 0.4555)
+ep 2 step 580/615 loss 0.8012 (contrastive 0.7632)
+ep 2 step 590/615 loss 0.3898 (contrastive 0.3562)
+ep 2 step 600/615 loss 0.3743 (contrastive 0.3241)
+ep 2 step 610/615 loss 0.4371 (contrastive 0.4047)
+epoch 3 held-out: {'template': {'n': 152, 'MRR': 0.158, 'Hit@1': 0.0724, 'Hit@10': 0.3289, 'median_rank': 16.0, 'wrong_period@1': 0.4868}, 'llm': {'n': 214, 'MRR': 0.5275, 'Hit@1': 0.3785, 'Hit@10': 0.8131, 'median_rank': 2.0, 'wrong_period@1': 0.2703}}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 21.42it/s]
+after (merged): {'template': {'n': 152, 'MRR': 0.158, 'Hit@1': 0.0724, 'Hit@10': 0.3289, 'median_rank': 16.0, 'wrong_period@1': 0.4868}, 'llm': {'n': 214, 'MRR': 0.5275, 'Hit@1': 0.3785, 'Hit@10': 0.8131, 'median_rank': 2.0, 'wrong_period@1': 0.2703}}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 40636.15it/s]
+/Users/anuj/Documents/Claude/ttwo-investigator/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+before training (held-out quarter): {'n': 152, 'MRR': 0.0363, 'Hit@1': 0.0197, 'Hit@10': 0.0592, 'median_rank': 169.5, 'wrong_period@1': 0.4803} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.3115, 'Hit@1': 0.2056, 'Hit@10': 0.5327, 'median_rank': 8.5, 'wrong_period@1': 0.6554}
+LoRA parameters trained: 221,184 (model total 33,581,184)
+ep 0 step 10/615 loss 3.0636 (contrastive 3.0568)
+ep 0 step 20/615 loss 2.4532 (contrastive 2.4477)
+ep 0 step 30/615 loss 2.3352 (contrastive 2.3319)
+ep 0 step 40/615 loss 1.6746 (contrastive 1.6660)
+ep 0 step 50/615 loss 2.3227 (contrastive 2.3107)
+ep 0 step 60/615 loss 1.3594 (contrastive 1.3370)
+ep 0 step 70/615 loss 1.9579 (contrastive 1.9393)
+ep 0 step 80/615 loss 1.8200 (contrastive 1.7799)
+ep 0 step 90/615 loss 2.1195 (contrastive 2.0859)
+ep 0 step 100/615 loss 1.4713 (contrastive 1.4394)
+ep 0 step 110/615 loss 1.3570 (contrastive 1.3315)
+ep 0 step 120/615 loss 1.3502 (contrastive 1.3183)
+ep 0 step 130/615 loss 1.1489 (contrastive 1.1032)
+ep 0 step 140/615 loss 0.7227 (contrastive 0.6960)
+ep 0 step 150/615 loss 1.4313 (contrastive 1.4038)
+ep 0 step 160/615 loss 0.9018 (contrastive 0.8694)
+ep 0 step 170/615 loss 0.7576 (contrastive 0.7310)
+ep 0 step 180/615 loss 1.1826 (contrastive 1.1531)
+ep 0 step 190/615 loss 1.2523 (contrastive 1.2272)
+ep 0 step 200/615 loss 1.0695 (contrastive 1.0232)
+epoch 1 held-out: {'template': {'n': 152, 'MRR': 0.1123, 'Hit@1': 0.0263, 'Hit@10': 0.2566, 'median_rank': 23.0, 'wrong_period@1': 0.4474}, 'llm': {'n': 214, 'MRR': 0.4908, 'Hit@1': 0.3551, 'Hit@10': 0.771, 'median_rank': 3.0, 'wrong_period@1': 0.3041}}
+ep 1 step 210/615 loss 1.2416 (contrastive 1.1843)
+ep 1 step 220/615 loss 0.5703 (contrastive 0.5429)
+ep 1 step 230/615 loss 1.0796 (contrastive 1.0277)
+ep 1 step 240/615 loss 1.3198 (contrastive 1.2614)
+ep 1 step 250/615 loss 1.0741 (contrastive 1.0308)
+ep 1 step 260/615 loss 1.3098 (contrastive 1.2651)
+ep 1 step 270/615 loss 1.1850 (contrastive 1.1509)
+ep 1 step 280/615 loss 0.9438 (contrastive 0.9110)
+ep 1 step 290/615 loss 0.6400 (contrastive 0.5931)
+ep 1 step 300/615 loss 1.5322 (contrastive 1.4931)
+ep 1 step 310/615 loss 1.1920 (contrastive 1.1590)
+ep 1 step 320/615 loss 1.2563 (contrastive 1.2115)
+ep 1 step 330/615 loss 0.8253 (contrastive 0.7815)
+ep 1 step 340/615 loss 0.8915 (contrastive 0.8527)
+ep 1 step 350/615 loss 1.0202 (contrastive 0.9804)
+ep 1 step 360/615 loss 0.8326 (contrastive 0.7887)
+ep 1 step 370/615 loss 1.1546 (contrastive 1.1174)
+ep 1 step 380/615 loss 0.6470 (contrastive 0.5943)
+ep 1 step 390/615 loss 1.0581 (contrastive 1.0360)
+ep 1 step 400/615 loss 0.7605 (contrastive 0.7192)
+ep 1 step 410/615 loss 0.4414 (contrastive 0.3895)
+epoch 2 held-out: {'template': {'n': 152, 'MRR': 0.119, 'Hit@1': 0.0329, 'Hit@10': 0.3158, 'median_rank': 21.0, 'wrong_period@1': 0.2763}, 'llm': {'n': 214, 'MRR': 0.4869, 'Hit@1': 0.3271, 'Hit@10': 0.7897, 'median_rank': 2.5, 'wrong_period@1': 0.2905}}
+ep 2 step 420/615 loss 0.8626 (contrastive 0.8005)
+ep 2 step 430/615 loss 0.9663 (contrastive 0.9197)
+ep 2 step 440/615 loss 1.0285 (contrastive 0.9798)
+ep 2 step 450/615 loss 1.1151 (contrastive 1.0728)
+ep 2 step 460/615 loss 1.0135 (contrastive 0.9688)
+ep 2 step 470/615 loss 0.7462 (contrastive 0.7054)
+ep 2 step 480/615 loss 1.1628 (contrastive 1.1063)
+ep 2 step 490/615 loss 1.1909 (contrastive 1.1574)
+ep 2 step 500/615 loss 0.9998 (contrastive 0.9625)
+ep 2 step 510/615 loss 0.9438 (contrastive 0.9097)
+ep 2 step 520/615 loss 0.9613 (contrastive 0.9135)
+ep 2 step 530/615 loss 0.5282 (contrastive 0.4932)
+ep 2 step 540/615 loss 0.7683 (contrastive 0.7236)
+ep 2 step 550/615 loss 0.7631 (contrastive 0.7079)
+ep 2 step 560/615 loss 0.8917 (contrastive 0.8668)
+ep 2 step 570/615 loss 1.8561 (contrastive 1.8176)
+ep 2 step 580/615 loss 0.4762 (contrastive 0.4477)
+ep 2 step 590/615 loss 1.0485 (contrastive 0.9950)
+ep 2 step 600/615 loss 0.6713 (contrastive 0.6189)
+ep 2 step 610/615 loss 0.8083 (contrastive 0.7635)
+epoch 3 held-out: {'template': {'n': 152, 'MRR': 0.1665, 'Hit@1': 0.0592, 'Hit@10': 0.4276, 'median_rank': 12.0, 'wrong_period@1': 0.0395}, 'llm': {'n': 214, 'MRR': 0.5037, 'Hit@1': 0.3458, 'Hit@10': 0.7944, 'median_rank': 2.0, 'wrong_period@1': 0.223}}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 16.22it/s]
+after (merged): {'template': {'n': 152, 'MRR': 0.1665, 'Hit@1': 0.0592, 'Hit@10': 0.4276, 'median_rank': 12.0, 'wrong_period@1': 0.0395}, 'llm': {'n': 214, 'MRR': 0.5037, 'Hit@1': 0.3458, 'Hit@10': 0.7944, 'median_rank': 2.0, 'wrong_period@1': 0.223}}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 12645.31it/s]
+/Users/anuj/Documents/Claude/ttwo-investigator/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+before training (held-out quarter): {'n': 152, 'MRR': 0.0363, 'Hit@1': 0.0197, 'Hit@10': 0.0592, 'median_rank': 169.5, 'wrong_period@1': 0.4803} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.3115, 'Hit@1': 0.2056, 'Hit@10': 0.5327, 'median_rank': 8.5, 'wrong_period@1': 0.6554}
+LoRA parameters trained: 221,184 (model total 33,581,184)
+ep 0 step 10/615 loss 3.2784 (contrastive 3.2737)
+ep 0 step 20/615 loss 2.7267 (contrastive 2.7223)
+ep 0 step 30/615 loss 2.6339 (contrastive 2.6298)
+ep 0 step 40/615 loss 2.0582 (contrastive 2.0516)
+ep 0 step 50/615 loss 2.2957 (contrastive 2.2839)
+ep 0 step 60/615 loss 1.4760 (contrastive 1.4470)
+ep 0 step 70/615 loss 1.8459 (contrastive 1.8219)
+ep 0 step 80/615 loss 1.3814 (contrastive 1.3441)
+ep 0 step 90/615 loss 2.0065 (contrastive 1.9795)
+ep 0 step 100/615 loss 1.6000 (contrastive 1.5787)
+ep 0 step 110/615 loss 1.4090 (contrastive 1.3773)
+ep 0 step 120/615 loss 1.2934 (contrastive 1.2762)
+ep 0 step 130/615 loss 0.8995 (contrastive 0.8823)
+ep 0 step 140/615 loss 1.0948 (contrastive 1.0695)
+ep 0 step 150/615 loss 1.8458 (contrastive 1.8142)
+ep 0 step 160/615 loss 0.7208 (contrastive 0.6711)
+ep 0 step 170/615 loss 0.8480 (contrastive 0.8182)
+ep 0 step 180/615 loss 1.5281 (contrastive 1.5053)
+ep 0 step 190/615 loss 1.3963 (contrastive 1.3713)
+ep 0 step 200/615 loss 0.7589 (contrastive 0.7240)
+epoch 1 held-out: {'template': {'n': 152, 'MRR': 0.0781, 'Hit@1': 0.0197, 'Hit@10': 0.2171, 'median_rank': 24.0, 'wrong_period@1': 0.8092}, 'llm': {'n': 214, 'MRR': 0.5024, 'Hit@1': 0.3598, 'Hit@10': 0.7804, 'median_rank': 2.5, 'wrong_period@1': 0.4189}}
+ep 1 step 210/615 loss 1.1824 (contrastive 1.1492)
+ep 1 step 220/615 loss 1.2025 (contrastive 1.1719)
+ep 1 step 230/615 loss 1.0979 (contrastive 1.0371)
+ep 1 step 240/615 loss 1.2867 (contrastive 1.2586)
+ep 1 step 250/615 loss 0.9169 (contrastive 0.8718)
+ep 1 step 260/615 loss 1.2134 (contrastive 1.1746)
+ep 1 step 270/615 loss 1.2073 (contrastive 1.1790)
+ep 1 step 280/615 loss 1.7992 (contrastive 1.7592)
+ep 1 step 290/615 loss 0.7658 (contrastive 0.7371)
+ep 1 step 300/615 loss 1.3479 (contrastive 1.3155)
+ep 1 step 310/615 loss 0.7889 (contrastive 0.7586)
+ep 1 step 320/615 loss 0.9496 (contrastive 0.8854)
+ep 1 step 330/615 loss 1.3687 (contrastive 1.3414)
+ep 1 step 340/615 loss 1.1669 (contrastive 1.1419)
+ep 1 step 350/615 loss 1.4154 (contrastive 1.3739)
+ep 1 step 360/615 loss 1.4807 (contrastive 1.4215)
+ep 1 step 370/615 loss 1.1558 (contrastive 1.1229)
+ep 1 step 380/615 loss 1.2544 (contrastive 1.2215)
+ep 1 step 390/615 loss 1.0438 (contrastive 1.0042)
+ep 1 step 400/615 loss 1.2579 (contrastive 1.2120)
+ep 1 step 410/615 loss 0.3913 (contrastive 0.3486)
+epoch 2 held-out: {'template': {'n': 152, 'MRR': 0.1467, 'Hit@1': 0.0263, 'Hit@10': 0.4605, 'median_rank': 11.5, 'wrong_period@1': 0.6711}, 'llm': {'n': 214, 'MRR': 0.4933, 'Hit@1': 0.3271, 'Hit@10': 0.7944, 'median_rank': 2.0, 'wrong_period@1': 0.3784}}
+ep 2 step 420/615 loss 1.2112 (contrastive 1.1742)
+ep 2 step 430/615 loss 1.4401 (contrastive 1.4140)
+ep 2 step 440/615 loss 1.1254 (contrastive 1.0982)
+ep 2 step 450/615 loss 1.5891 (contrastive 1.5519)
+ep 2 step 460/615 loss 0.9106 (contrastive 0.8791)
+ep 2 step 470/615 loss 1.6608 (contrastive 1.6001)
+ep 2 step 480/615 loss 0.7970 (contrastive 0.7543)
+ep 2 step 490/615 loss 1.2230 (contrastive 1.1658)
+ep 2 step 500/615 loss 1.0033 (contrastive 0.9613)
+ep 2 step 510/615 loss 1.6195 (contrastive 1.5846)
+ep 2 step 520/615 loss 1.4491 (contrastive 1.4191)
+ep 2 step 530/615 loss 1.0781 (contrastive 1.0421)
+ep 2 step 540/615 loss 0.9236 (contrastive 0.8886)
+ep 2 step 550/615 loss 0.6604 (contrastive 0.6080)
+ep 2 step 560/615 loss 0.6676 (contrastive 0.6114)
+ep 2 step 570/615 loss 0.9666 (contrastive 0.9164)
+ep 2 step 580/615 loss 0.9522 (contrastive 0.9202)
+ep 2 step 590/615 loss 1.2460 (contrastive 1.2003)
+ep 2 step 600/615 loss 1.0626 (contrastive 1.0298)
+ep 2 step 610/615 loss 1.1767 (contrastive 1.1443)
+epoch 3 held-out: {'template': {'n': 152, 'MRR': 0.2498, 'Hit@1': 0.125, 'Hit@10': 0.5395, 'median_rank': 8.0, 'wrong_period@1': 0.2632}, 'llm': {'n': 214, 'MRR': 0.5193, 'Hit@1': 0.3505, 'Hit@10': 0.7991, 'median_rank': 2.0, 'wrong_period@1': 0.25}}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 15.43it/s]
+after (merged): {'template': {'n': 152, 'MRR': 0.2498, 'Hit@1': 0.125, 'Hit@10': 0.5395, 'median_rank': 8.0, 'wrong_period@1': 0.2632}, 'llm': {'n': 214, 'MRR': 0.5193, 'Hit@1': 0.3505, 'Hit@10': 0.7991, 'median_rank': 2.0, 'wrong_period@1': 0.25}}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 15098.61it/s]
+/Users/anuj/Documents/Claude/ttwo-investigator/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+before training (held-out quarter): {'n': 152, 'MRR': 0.0363, 'Hit@1': 0.0197, 'Hit@10': 0.0592, 'median_rank': 169.5, 'wrong_period@1': 0.4803} 19s
+before training (LLM held-out): {'n': 214, 'MRR': 0.3115, 'Hit@1': 0.2056, 'Hit@10': 0.5327, 'median_rank': 8.5, 'wrong_period@1': 0.6554}
+LoRA parameters trained: 221,184 (model total 33,581,184)
+ep 0 step 10/615 loss 2.0537 (contrastive 2.0472)
+ep 0 step 20/615 loss 1.5036 (contrastive 1.4990)
+ep 0 step 30/615 loss 1.6154 (contrastive 1.6087)
+ep 0 step 40/615 loss 0.9234 (contrastive 0.9141)
+ep 0 step 50/615 loss 1.3988 (contrastive 1.3874)
+ep 0 step 60/615 loss 0.8504 (contrastive 0.8317)
+ep 0 step 70/615 loss 1.1022 (contrastive 1.0717)
+ep 0 step 80/615 loss 0.6784 (contrastive 0.6430)
+ep 0 step 90/615 loss 1.3358 (contrastive 1.3123)
+ep 0 step 100/615 loss 0.5603 (contrastive 0.5338)
+ep 0 step 110/615 loss 0.4094 (contrastive 0.3825)
+ep 0 step 120/615 loss 0.4333 (contrastive 0.3979)
+ep 0 step 130/615 loss 0.8985 (contrastive 0.8669)
+ep 0 step 140/615 loss 0.3388 (contrastive 0.3120)
+ep 0 step 150/615 loss 0.5767 (contrastive 0.5533)
+ep 0 step 160/615 loss 0.2261 (contrastive 0.2071)
+ep 0 step 170/615 loss 0.2594 (contrastive 0.2397)
+ep 0 step 180/615 loss 0.5075 (contrastive 0.4778)
+ep 0 step 190/615 loss 0.7556 (contrastive 0.7270)
+ep 0 step 200/615 loss 0.3525 (contrastive 0.3184)
+epoch 1 held-out: {'template': {'n': 152, 'MRR': 0.1383, 'Hit@1': 0.0461, 'Hit@10': 0.3158, 'median_rank': 16.0, 'wrong_period@1': 0.4013}, 'llm': {'n': 214, 'MRR': 0.506, 'Hit@1': 0.3505, 'Hit@10': 0.7991, 'median_rank': 2.0, 'wrong_period@1': 0.3378}}
+ep 1 step 210/615 loss 1.0300 (contrastive 0.9869)
+ep 1 step 220/615 loss 0.8865 (contrastive 0.8514)
+ep 1 step 230/615 loss 0.7814 (contrastive 0.7461)
+ep 1 step 240/615 loss 0.8216 (contrastive 0.7824)
+ep 1 step 250/615 loss 0.6723 (contrastive 0.6455)
+ep 1 step 260/615 loss 0.8668 (contrastive 0.8271)
+ep 1 step 270/615 loss 0.6917 (contrastive 0.6560)
+ep 1 step 280/615 loss 0.6348 (contrastive 0.6061)
+ep 1 step 290/615 loss 0.7553 (contrastive 0.7175)
+ep 1 step 300/615 loss 0.3569 (contrastive 0.3107)
+ep 1 step 310/615 loss 0.7905 (contrastive 0.7495)
+ep 1 step 320/615 loss 0.8054 (contrastive 0.7663)
+ep 1 step 330/615 loss 0.4698 (contrastive 0.4331)
+ep 1 step 340/615 loss 0.7623 (contrastive 0.7234)
+ep 1 step 350/615 loss 0.3173 (contrastive 0.2802)
+ep 1 step 360/615 loss 0.4127 (contrastive 0.3790)
+ep 1 step 370/615 loss 0.5114 (contrastive 0.4581)
+ep 1 step 380/615 loss 0.4608 (contrastive 0.4224)
+ep 1 step 390/615 loss 0.7353 (contrastive 0.6970)
+ep 1 step 400/615 loss 0.5872 (contrastive 0.5646)
+ep 1 step 410/615 loss 0.0708 (contrastive 0.0220)
+epoch 2 held-out: {'template': {'n': 152, 'MRR': 0.1761, 'Hit@1': 0.0724, 'Hit@10': 0.4737, 'median_rank': 11.5, 'wrong_period@1': 0.1908}, 'llm': {'n': 214, 'MRR': 0.5459, 'Hit@1': 0.4019, 'Hit@10': 0.8224, 'median_rank': 2.0, 'wrong_period@1': 0.1892}}
+ep 2 step 420/615 loss 0.7232 (contrastive 0.6809)
+ep 2 step 430/615 loss 0.6054 (contrastive 0.5713)
+ep 2 step 440/615 loss 1.0621 (contrastive 1.0105)
+ep 2 step 450/615 loss 0.2016 (contrastive 0.1703)
+ep 2 step 460/615 loss 0.7881 (contrastive 0.7462)
+ep 2 step 470/615 loss 0.2439 (contrastive 0.1969)
+ep 2 step 480/615 loss 0.5542 (contrastive 0.5316)
+ep 2 step 490/615 loss 0.5937 (contrastive 0.5722)
+ep 2 step 500/615 loss 0.2362 (contrastive 0.2042)
+ep 2 step 510/615 loss 0.7438 (contrastive 0.7175)
+ep 2 step 520/615 loss 0.5637 (contrastive 0.5213)
+ep 2 step 530/615 loss 0.3707 (contrastive 0.3473)
+ep 2 step 540/615 loss 0.3564 (contrastive 0.3080)
+ep 2 step 550/615 loss 0.7577 (contrastive 0.7153)
+ep 2 step 560/615 loss 0.4841 (contrastive 0.4590)
+ep 2 step 570/615 loss 0.6293 (contrastive 0.5695)
+ep 2 step 580/615 loss 0.4167 (contrastive 0.3866)
+ep 2 step 590/615 loss 0.4407 (contrastive 0.3861)
+ep 2 step 600/615 loss 0.4129 (contrastive 0.3674)
+ep 2 step 610/615 loss 0.4564 (contrastive 0.4309)
+epoch 3 held-out: {'template': {'n': 152, 'MRR': 0.2032, 'Hit@1': 0.0724, 'Hit@10': 0.5132, 'median_rank': 10.0, 'wrong_period@1': 0.1513}, 'llm': {'n': 214, 'MRR': 0.5616, 'Hit@1': 0.4299, 'Hit@10': 0.8271, 'median_rank': 2.0, 'wrong_period@1': 0.1824}}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 21.11it/s]
+after (merged): {'template': {'n': 152, 'MRR': 0.2032, 'Hit@1': 0.0724, 'Hit@10': 0.5132, 'median_rank': 10.0, 'wrong_period@1': 0.1513}, 'llm': {'n': 214, 'MRR': 0.5616, 'Hit@1': 0.4299, 'Hit@10': 0.8271, 'median_rank': 2.0, 'wrong_period@1': 0.1824}}
+ALL_DONE

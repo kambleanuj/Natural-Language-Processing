@@ -1,0 +1,224 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 16592.78it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 13419.22it/s]
+1/160 B0003 qa          fixed R agent R answered_after_retry    34.5s (34s avg)
+2/160 B0010 un_company  fixed - agent - abstained                7.2s (21s avg)
+3/160 B0014 un_removed  fixed - agent - abstained               25.7s (22s avg)
+4/160 B0015 un_future   fixed - agent - abstained               16.7s (21s avg)
+5/160 B0022 un_company  fixed - agent - abstained               24.4s (22s avg)
+6/160 B0027 un_past     fixed - agent - abstained               20.7s (22s avg)
+7/160 B0028 un_past     fixed - agent - abstained               24.0s (22s avg)
+8/160 B0031 un_company  fixed - agent - abstained                7.5s (20s avg)
+9/160 B0035 un_future   fixed - agent - abstained               13.3s (19s avg)
+10/160 B0041 xbrl        fixed - agent - abstained               39.2s (21s avg)
+11/160 B0046 un_future   fixed - agent - abstained               38.2s (23s avg)
+12/160 B0052 xbrl        fixed - agent - abstained               22.0s (23s avg)
+13/160 B0053 un_removed  fixed R agent - abstained               35.6s (24s avg)
+14/160 B0056 xbrl        fixed - agent - abstained               33.8s (24s avg)
+15/160 B0061 xbrl        fixed - agent - abstained               34.9s (25s avg)
+16/160 B0063 un_company  fixed - agent - abstained                7.5s (24s avg)
+17/160 B0065 un_future   fixed - agent - abstained               22.7s (24s avg)
+18/160 B0070 xbrl        fixed - agent - abstained               71.7s (27s avg)
+19/160 B0073 xbrl        fixed R agent - abstained               51.6s (28s avg)
+20/160 B0076 qa          fixed - agent - abstained               22.4s (28s avg)
+21/160 B0078 un_past     fixed - agent - abstained               29.7s (28s avg)
+22/160 B0080 un_future   fixed - agent - abstained               48.6s (29s avg)
+23/160 B0082 un_removed  fixed - agent - abstained               50.1s (30s avg)
+24/160 B0085 un_past     fixed - agent - abstained               38.4s (30s avg)
+25/160 B0090 xbrl        fixed - agent - abstained               16.4s (29s avg)
+26/160 B0098 xbrl        fixed - agent R abstained               44.6s (30s avg)
+27/160 B0100 un_removed  fixed - agent - abstained               26.3s (30s avg)
+28/160 B0101 xbrl        fixed R agent R answered_after_retry    37.4s (30s avg)
+29/160 B0120 un_removed  fixed - agent - abstained               19.9s (30s avg)
+30/160 B0121 un_company  fixed - agent - abstained                7.1s (29s avg)
+31/160 B0130 un_future   fixed - agent - abstained               15.1s (29s avg)
+32/160 B0137 xbrl        fixed - agent - abstained               19.2s (28s avg)
+33/160 B0140 un_future   fixed - agent - abstained               49.5s (29s avg)
+34/160 B0145 un_future   fixed - agent - abstained               21.9s (29s avg)
+35/160 B0152 un_company  fixed - agent - abstained               22.9s (29s avg)
+36/160 B0154 xbrl        fixed - agent - abstained               20.4s (28s avg)
+37/160 B0155 un_removed  fixed - agent - abstained               77.7s (30s avg)
+38/160 B0164 un_removed  fixed - agent - abstained               76.6s (31s avg)
+39/160 B0165 xbrl        fixed - agent - abstained               50.7s (31s avg)
+40/160 B0167 un_future   fixed - agent - abstained               15.5s (31s avg)
+41/160 B0168 qa          fixed R agent - abstained               22.3s (31s avg)
+42/160 B0173 un_company  fixed - agent - abstained               24.7s (31s avg)
+43/160 B0177 xbrl        fixed - agent - abstained               40.3s (31s avg)
+44/160 B0178 un_past     fixed - agent - abstained               70.1s (32s avg)
+45/160 B0185 un_past     fixed - agent - abstained               33.9s (32s avg)
+46/160 B0189 un_company  fixed - agent - abstained                8.0s (31s avg)
+47/160 B0193 un_past     fixed - agent - abstained               55.7s (32s avg)
+48/160 B0207 qa          fixed - agent - abstained               43.4s (32s avg)
+49/160 B0208 xbrl        fixed - agent - abstained               24.2s (32s avg)
+50/160 B0209 xbrl        fixed - agent - abstained               21.9s (32s avg)
+51/160 B0212 un_company  fixed - agent - abstained                6.4s (31s avg)
+52/160 B0215 xbrl        fixed R agent R answered_after_retry    74.8s (32s avg)
+53/160 B0220 un_future   fixed - agent - abstained               26.3s (32s avg)
+54/160 B0228 xbrl        fixed - agent - abstained               29.0s (32s avg)
+55/160 B0229 xbrl        fixed R agent - abstained               25.0s (32s avg)
+56/160 B0230 xbrl        fixed - agent - abstained               29.2s (32s avg)
+57/160 B0234 xbrl        fixed - agent - abstained               35.9s (32s avg)
+58/160 B0235 xbrl        fixed - agent - abstained               22.2s (32s avg)
+59/160 B0236 xbrl        fixed - agent - abstained               29.9s (32s avg)
+60/160 B0243 un_removed  fixed - agent - abstained               26.7s (32s avg)
+61/160 B0246 xbrl        fixed - agent - abstained               59.5s (32s avg)
+62/160 B0251 un_company  fixed - agent - abstained                7.2s (32s avg)
+63/160 B0254 un_company  fixed - agent - abstained               33.1s (32s avg)
+64/160 B0262 xbrl        fixed - agent - abstained               33.0s (32s avg)
+65/160 B0268 un_removed  fixed - agent - abstained               27.3s (32s avg)
+66/160 B0270 xbrl        fixed - agent - abstained               62.4s (32s avg)
+67/160 B0279 xbrl        fixed R agent - abstained               40.7s (32s avg)
+68/160 B0291 un_future   fixed - agent - abstained               23.1s (32s avg)
+69/160 B0294 un_past     fixed - agent - abstained               43.4s (32s avg)
+70/160 B0296 un_company  fixed - agent - abstained                6.8s (32s avg)
+71/160 B0300 xbrl        fixed - agent - abstained               48.9s (32s avg)
+72/160 B0303 xbrl        fixed - agent - abstained               49.2s (32s avg)
+73/160 B0304 xbrl        fixed - agent - abstained               70.8s (33s avg)
+74/160 B0322 un_removed  fixed - agent - abstained               71.3s (33s avg)
+75/160 B0327 qa          fixed - agent R answered_after_retry    41.7s (33s avg)
+76/160 B0329 qa          fixed - agent - abstained               22.7s (33s avg)
+77/160 B0330 xbrl        fixed - agent - abstained               79.7s (34s avg)
+78/160 B0332 xbrl        fixed - agent R abstained               32.7s (34s avg)
+79/160 B0337 xbrl        fixed - agent - abstained               54.4s (34s avg)
+80/160 B0338 xbrl        fixed R agent - abstained               84.9s (35s avg)
+81/160 B0344 un_company  fixed - agent - abstained                7.4s (34s avg)
+82/160 B0345 xbrl        fixed R agent - abstained               17.9s (34s avg)
+83/160 B0349 xbrl        fixed - agent - abstained               49.2s (34s avg)
+84/160 B0352 un_future   fixed - agent - abstained               16.0s (34s avg)
+85/160 B0353 qa          fixed R agent R answered_after_retry    28.2s (34s avg)
+86/160 B0354 un_company  fixed - agent - abstained                7.9s (34s avg)
+87/160 B0355 xbrl        fixed R agent - abstained               34.9s (34s avg)
+88/160 B0357 qa          fixed - agent - abstained               72.4s (34s avg)
+89/160 B0359 un_past     fixed - agent - abstained               65.0s (35s avg)
+90/160 B0362 un_company  fixed - agent - abstained                7.1s (34s avg)
+91/160 B0363 xbrl        fixed - agent - abstained               69.4s (35s avg)
+92/160 B0366 xbrl        fixed R agent - abstained               22.5s (35s avg)
+93/160 B0368 xbrl        fixed - agent R answered_after_retry    27.3s (35s avg)
+94/160 B0371 xbrl        fixed - agent - abstained               43.3s (35s avg)
+95/160 B0373 xbrl        fixed R agent - abstained               24.2s (34s avg)
+96/160 B0374 xbrl        fixed - agent - abstained               51.2s (35s avg)
+97/160 B0379 un_past     fixed - agent - abstained               21.6s (35s avg)
+98/160 B0380 xbrl        fixed R agent - abstained               36.8s (35s avg)
+99/160 B0383 un_future   fixed - agent - abstained               15.1s (34s avg)
+100/160 B0384 un_removed  fixed - agent - abstained               14.5s (34s avg)
+101/160 B0386 xbrl        fixed R agent - abstained               20.3s (34s avg)
+102/160 B0389 un_company  fixed - agent - abstained               23.9s (34s avg)
+103/160 B0390 xbrl        fixed R agent - answered_after_retry    44.6s (34s avg)
+104/160 B0393 xbrl        fixed - agent - abstained               43.3s (34s avg)
+105/160 B0394 un_company  fixed - agent - abstained               20.2s (34s avg)
+106/160 B0403 un_removed  fixed - agent - abstained               69.6s (34s avg)
+107/160 B0407 un_company  fixed - agent - abstained               15.7s (34s avg)
+108/160 B0408 un_future   fixed - agent - abstained               15.0s (34s avg)
+109/160 B1000 un_future   fixed - agent - abstained               15.7s (34s avg)
+110/160 B1004 xbrl        fixed - agent - abstained               38.0s (34s avg)
+111/160 B1006 un_removed  fixed - agent - abstained               51.3s (34s avg)
+112/160 B1016 un_future   fixed - agent - abstained                9.6s (34s avg)
+113/160 B1020 un_company  fixed - agent - abstained                6.9s (34s avg)
+114/160 B1021 xbrl        fixed - agent - answered_after_retry    31.5s (34s avg)
+115/160 B1029 un_future   fixed - agent - abstained               19.1s (33s avg)
+116/160 B1031 xbrl        fixed - agent - abstained               41.7s (33s avg)
+117/160 B1034 un_removed  fixed - agent - abstained               56.4s (34s avg)
+118/160 B1035 xbrl        fixed - agent - abstained               31.9s (34s avg)
+119/160 B1037 xbrl        fixed - agent - abstained               49.2s (34s avg)
+120/160 B1041 un_company  fixed - agent - abstained               21.0s (34s avg)
+121/160 B1042 xbrl        fixed R agent - abstained               25.5s (34s avg)
+122/160 B1044 xbrl        fixed - agent - abstained               58.1s (34s avg)
+123/160 B1048 un_past     fixed - agent - abstained               77.8s (34s avg)
+124/160 B1050 xbrl        fixed - agent - abstained               46.3s (34s avg)
+125/160 B1052 xbrl        fixed R agent R answered_after_retry    34.3s (34s avg)
+126/160 B1055 un_removed  fixed - agent - abstained               24.6s (34s avg)
+127/160 B1057 un_company  fixed - agent - abstained                7.2s (34s avg)
+128/160 B1063 xbrl        fixed - agent - abstained               37.7s (34s avg)
+129/160 B1065 xbrl        fixed - agent - abstained               45.4s (34s avg)
+130/160 B1066 xbrl        fixed R agent - abstained               17.0s (34s avg)
+131/160 B1067 un_company  fixed - agent - abstained               20.4s (34s avg)
+132/160 B1072 un_removed  fixed - agent - abstained               16.0s (34s avg)
+133/160 B1076 un_company  fixed - agent - abstained                7.3s (34s avg)
+134/160 B1079 un_removed  fixed - agent - abstained               46.3s (34s avg)
+135/160 B1084 un_future   fixed - agent - abstained                7.0s (33s avg)
+136/160 B1085 xbrl        fixed R agent - abstained               24.7s (33s avg)
+137/160 B1088 un_removed  fixed - agent - abstained               46.1s (33s avg)
+138/160 B1089 un_company  fixed - agent - abstained                6.9s (33s avg)
+139/160 B1090 un_company  fixed - agent - abstained                7.4s (33s avg)
+140/160 B1092 un_future   fixed - agent - abstained               15.1s (33s avg)
+141/160 B1094 xbrl        fixed - agent - abstained               25.6s (33s avg)
+142/160 B1095 xbrl        fixed - agent - abstained               25.1s (33s avg)
+143/160 B1097 un_company  fixed - agent - abstained                6.5s (33s avg)
+144/160 B1103 xbrl        fixed R agent R answered_after_retry    32.1s (33s avg)
+145/160 B1116 xbrl        fixed - agent - abstained               29.6s (33s avg)
+146/160 B1121 xbrl        fixed - agent - abstained               27.3s (33s avg)
+147/160 B1123 xbrl        fixed - agent - abstained               15.6s (32s avg)
+148/160 B1135 xbrl        fixed - agent - abstained               26.2s (32s avg)
+149/160 B1136 un_future   fixed - agent - abstained               65.0s (33s avg)
+150/160 B1137 un_company  fixed - agent - abstained                7.7s (32s avg)
+151/160 B1140 xbrl        fixed - agent - abstained               49.8s (33s avg)
+152/160 B1146 xbrl        fixed - agent - abstained               21.5s (33s avg)
+153/160 B1148 xbrl        fixed - agent - abstained               49.2s (33s avg)
+154/160 B1157 xbrl        fixed R agent - abstained               94.5s (33s avg)
+155/160 B1159 xbrl        fixed - agent - abstained               24.0s (33s avg)
+156/160 B1164 un_future   fixed - agent - abstained               13.5s (33s avg)
+157/160 B1166 xbrl        fixed - agent - abstained               25.0s (33s avg)
+158/160 B1168 xbrl        fixed R agent R answered_after_retry    29.2s (33s avg)
+159/160 B1169 xbrl        fixed R agent R answered_after_retry    29.3s (33s avg)
+160/160 B1171 un_future   fixed - agent - abstained                8.8s (33s avg)
+{
+ "label": "bank (automatic labels), NOT the evaluation questions",
+ "llm": "gemma3:12b",
+ "seed": 0,
+ "population_retry": {
+  "answerable": 248,
+  "unanswerable": 149
+ },
+ "sample": {
+  "answerable": 100,
+  "unanswerable": 60
+ },
+ "answerable_draft": {
+  "both": 8,
+  "only_fixed": 17,
+  "only_agent": 4,
+  "neither": 71
+ },
+ "answerable_shown": {
+  "both": 7,
+  "only_fixed": 16,
+  "only_agent": 3,
+  "neither": 74
+ },
+ "unanswerable_declined": {
+  "both": 60,
+  "only_fixed": 0,
+  "only_agent": 0,
+  "neither": 0
+ },
+ "answerable_rates": {
+  "fixed_draft_correct": 0.25,
+  "agent_draft_correct": 0.12,
+  "either_correct (perfect picker)": 0.29,
+  "pick_by_trigate_score (indicative: gate fitted on this bank)": 0.27,
+  "disagreement_rate": 0.21,
+  "disagreement_rate_ci95": [
+   0.13,
+   0.29
+  ],
+  "perfect_picker_gain_over_best_single": 0.04,
+  "perfect_picker_gain_ci95": [
+   0.01,
+   0.08
+  ]
+ },
+ "agent_status": {
+  "answered_after_retry": 12,
+  "abstained": 148
+ },
+ "agent_actions": {
+  "warm_start": 160,
+  "search": 246,
+  "answer": 70,
+  "decline": 95,
+  "investigate": 20,
+  "read": 78,
+  "calculate": 9,
+  "compare": 1
+ },
+ "median_agent_seconds": 27.3
+}

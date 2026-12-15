@@ -1,0 +1,24 @@
+1/19 Q002 answered               6 steps  63.3s | "Take-Two's GAAP net revenue in Q2 FY2027 was $1.5 billion [1][2][4]. This represents a dec"
+2/19 Q003 answered               4 steps  49.3s | 'Take-Two reported a GAAP net loss of $54 million for its fiscal second quarter 2027 [1][2]'
+3/19 Q005 answered_after_retry   2 steps  50.1s | 'Take-Two expects Net Bookings of $3.35-$3.50 billion for Q3 fiscal 2027 [1].'
+4/19 Q017 answered               5 steps  55.1s | "Take-Two's principal executive offices are located at 110 West 44th Street (also known as "
+5/19 Q021 answered               2 steps  22.1s | 'Rockstar Games, Inc. is incorporated in Delaware [1][2][3].'
+6/19 Q023 answered               4 steps  47.4s | '2K and Gearbox publish Borderlands 4 [1]. It was planned for release on September 12th and'
+7/19 Q026 answered               2 steps  36.7s | 'The planned release date of GTA VI has changed multiple times [1][2][3]. Initially, it was'
+8/19 Q030 answered_after_retry   6 steps  87.8s | "Take-Two's Net Bookings in the fourth quarter of fiscal year 2025 were $1.58 billion [1][2"
+9/19 Q033 answered_after_retry   4 steps  78.0s | "NBA 2K27's sales were below Take-Two's internal projections [4][5]. This was partly due to"
+10/19 Q040 answered               2 steps  34.9s | 'GTA 6 achieved record retail sales of $3.79 billion within the first 24 hours of its relea'
+11/19 Q041 abstained              4 steps  59.5s | 'I cannot answer this reliably from the documents.'
+12/19 Q046 answered               1 steps  23.4s | 'Recurrent consumer spending decreased 5% according to passage, but decreased 9% according '
+13/19 Q049 answered_after_retry   3 steps  66.4s | 'Take-Two Interactive shares rose 4.96% to $217.69 [1]. This occurred as of 9:53 a.m [1][2]'
+14/19 Q050 abstained              6 steps  81.2s | 'I cannot answer this reliably from the documents.'
+15/19 Q054 answered               4 steps  47.3s | "Take-Two's Net Bookings grew 17% from Q4 FY2024 to Q4 FY2025 [1][2][3]. The Net Bookings f"
+16/19 Q061 declined_by_agent      3 steps  30.0s | 'I cannot answer this from the documents. development cost of GTA VI from Take-Two'
+17/19 Q064 declined_by_agent      3 steps  27.0s | "I cannot answer this from the documents. Zelnick's statement about NBA 2K27 launch sales"
+18/19 Q067 abstained              4 steps  77.0s | 'I cannot answer this reliably from the documents.'
+19/19 Q069 answered_after_retry   5 steps  78.1s | 'Take-Two pointed to several risks before the launch of Grand Theft Auto VI [1][4]. NBA 2K2'
+agent                                {'number_recall_all': 0.604, 'all_numbers_right': 0.312, 'term_recall_all': 0.388, 'false_abstention_rate': 0.222, 'correct_declines': '1/1', 'median_seconds': 50.1, 'answerable_shown': '14/18', 'shown_all_numbers': 5, 'shown_no_numbers': 0, 'mean_number_recall_among_shown': 0.806}
+pipeline: TriGate balanced           {'number_recall_all': 0.525, 'all_numbers_right': 0.353, 'term_recall_all': 0.436, 'false_abstention_rate': 0.278, 'correct_declines': '1/1', 'median_seconds': 22.2, 'answerable_shown': '13/18', 'shown_all_numbers': 6, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.743}
+pipeline: draft, no gate             {'number_recall_all': 0.844, 'all_numbers_right': 0.6, 'term_recall_all': 0.595, 'false_abstention_rate': 0, 'correct_declines': '0/1', 'median_seconds': 7.49, 'answerable_shown': '18/18', 'shown_all_numbers': 9, 'shown_no_numbers': 0, 'mean_number_recall_among_shown': 0.844}
+pipeline: old verifier + short fix   {'number_recall_all': 0.627, 'all_numbers_right': 0.412, 'term_recall_all': 0.529, 'false_abstention_rate': 0.222, 'correct_declines': '1/1', 'median_seconds': 16.21, 'answerable_shown': '14/18', 'shown_all_numbers': 7, 'shown_no_numbers': 0, 'mean_number_recall_among_shown': 0.821}
+agent actions: {'search': 40, 'calculate': 8, 'read': 17, 'investigate': 4, 'answer': 24, 'decline': 3, 'compare': 1} | status: {'answered': 9, 'answered_after_retry': 5, 'abstained': 3, 'declined_by_agent': 2} | mean tool steps: 3.68

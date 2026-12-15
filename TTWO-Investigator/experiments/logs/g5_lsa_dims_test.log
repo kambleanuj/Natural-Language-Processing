@@ -1,0 +1,6 @@
+split=test result (checked queries)
+dims 50   MRR 0.126  EvidenceCov@10 0.24  explained variance 0.30  fit 0.2s
+dims 100  MRR 0.146  EvidenceCov@10 0.28  explained variance 0.42  fit 0.2s
+dims 200  MRR 0.211  EvidenceCov@10 0.35  explained variance 0.57  fit 0.4s
+dims 400  MRR 0.296  EvidenceCov@10 0.40  explained variance 0.72  fit 0.7s
+dims 800  MRR 0.293  EvidenceCov@10 0.44  explained variance 0.87  fit 1.5s

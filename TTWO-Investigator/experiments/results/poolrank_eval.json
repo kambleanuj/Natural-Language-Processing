@@ -1,0 +1,151 @@
+{
+ "label": "bank (automatic labels), NOT the evaluation questions",
+ "k": 8,
+ "folds": 5,
+ "features": [
+  "rr_auto",
+  "rr_hybrid",
+  "rr_bm25",
+  "rr_dense",
+  "rr_structured",
+  "n_lists",
+  "in_stage1",
+  "period_same",
+  "period_has_column",
+  "period_other",
+  "period_unknown",
+  "term_overlap",
+  "num_density",
+  "doc_10-K",
+  "doc_10-Q",
+  "doc_8-K/EX-99.1",
+  "doc_earnings_release",
+  "doc_investor_presentation",
+  "doc_earnings_presentation",
+  "doc_prepared_remarks",
+  "doc_news_article",
+  "doc_8-K"
+ ],
+ "gemma312b": {
+  "questions": 383,
+  "stage1": 0.546,
+  "fixed2": 0.645,
+  "bm25_8": 0.624,
+  "rrf_pool": 0.598,
+  "poolrank": 0.877,
+  "in_pool": 0.919,
+  "poolrank_minus_fixed2": 0.232,
+  "poolrank_minus_fixed2_ci95": [
+   0.191,
+   0.279
+  ],
+  "by_stratum": {
+   "fact": {
+    "n": 1,
+    "fixed2": 0,
+    "rrf_pool": 0,
+    "poolrank": 0,
+    "in_pool": 1
+   },
+   "qa": {
+    "n": 64,
+    "fixed2": 51,
+    "rrf_pool": 43,
+    "poolrank": 51,
+    "in_pool": 62
+   },
+   "xbrl": {
+    "n": 318,
+    "fixed2": 196,
+    "rrf_pool": 186,
+    "poolrank": 285,
+    "in_pool": 289
+   }
+  },
+  "weights_standardised": {
+   "rr_auto": 0.126,
+   "rr_hybrid": -0.075,
+   "rr_bm25": 0.263,
+   "rr_dense": -0.054,
+   "rr_structured": -0.128,
+   "n_lists": 0.094,
+   "in_stage1": 0.048,
+   "period_same": 0.443,
+   "period_has_column": 0.416,
+   "period_other": -1.185,
+   "period_unknown": 0.701,
+   "term_overlap": 1.122,
+   "num_density": 0.528,
+   "doc_10-K": 0.152,
+   "doc_10-Q": 0.346,
+   "doc_8-K/EX-99.1": 0.208,
+   "doc_earnings_release": 0.121,
+   "doc_investor_presentation": 0.143,
+   "doc_earnings_presentation": -0.067,
+   "doc_prepared_remarks": -0.001,
+   "doc_news_article": -0.213,
+   "doc_8-K": -0.669
+  }
+ },
+ "gemma34b": {
+  "questions": 383,
+  "stage1": 0.546,
+  "fixed2": 0.666,
+  "bm25_8": 0.624,
+  "rrf_pool": 0.598,
+  "poolrank": 0.877,
+  "in_pool": 0.919,
+  "poolrank_minus_fixed2": 0.211,
+  "poolrank_minus_fixed2_ci95": [
+   0.17,
+   0.256
+  ],
+  "by_stratum": {
+   "fact": {
+    "n": 1,
+    "fixed2": 0,
+    "rrf_pool": 0,
+    "poolrank": 0,
+    "in_pool": 1
+   },
+   "qa": {
+    "n": 64,
+    "fixed2": 52,
+    "rrf_pool": 43,
+    "poolrank": 51,
+    "in_pool": 62
+   },
+   "xbrl": {
+    "n": 318,
+    "fixed2": 203,
+    "rrf_pool": 186,
+    "poolrank": 285,
+    "in_pool": 289
+   }
+  },
+  "weights_standardised": {
+   "rr_auto": 0.126,
+   "rr_hybrid": -0.075,
+   "rr_bm25": 0.263,
+   "rr_dense": -0.054,
+   "rr_structured": -0.128,
+   "n_lists": 0.094,
+   "in_stage1": 0.048,
+   "period_same": 0.443,
+   "period_has_column": 0.416,
+   "period_other": -1.185,
+   "period_unknown": 0.701,
+   "term_overlap": 1.122,
+   "num_density": 0.528,
+   "doc_10-K": 0.152,
+   "doc_10-Q": 0.346,
+   "doc_8-K/EX-99.1": 0.208,
+   "doc_earnings_release": 0.121,
+   "doc_investor_presentation": 0.143,
+   "doc_earnings_presentation": -0.067,
+   "doc_prepared_remarks": -0.001,
+   "doc_news_article": -0.213,
+   "doc_8-K": -0.669
+  }
+ }
+}

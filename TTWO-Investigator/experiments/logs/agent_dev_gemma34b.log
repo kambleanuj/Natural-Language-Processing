@@ -1,0 +1,24 @@
+1/19 Q002 answered_after_retry   5 steps  24.5s | 'GAAP net revenue was $1.50 billion in Q2 FY2027, which was a decrease of 27.0% compared to'
+2/19 Q003 answered               3 steps   8.9s | '$54.0 million, or $0.29 per share [1][2][4].'
+3/19 Q005 abstained              6 steps  18.7s | 'I cannot answer this reliably from the documents.'
+4/19 Q017 answered               2 steps   8.0s | '110 West 44th Street, New York, New York 10036 [1].'
+5/19 Q021 answered               1 steps   5.6s | 'Delaware [2].'
+6/19 Q023 answered_after_retry   6 steps  18.5s | '2K publishes Borderlands 4 on PS5, Xbox Series X|S, and PC [2][4].'
+7/19 Q026 abstained              5 steps  23.2s | 'I cannot answer this reliably from the documents.'
+8/19 Q030 answered               4 steps  13.4s | 'Take-Two’s Net Bookings in Q4 fiscal 2025 were $1.58 billion, and they grew by 17.037% [2]'
+9/19 Q033 answered_after_retry   3 steps  20.3s | 'NBA 2K27 sold more than 4 million units following its Sept. 4 launch, and it delivered the'
+10/19 Q040 answered_after_retry   6 steps  24.1s | 'GTA VI generated $3.79 billion within the first 24 hours of its release, while GTA V gener'
+11/19 Q041 abstained              4 steps  19.3s | 'I cannot answer this reliably from the documents.'
+12/19 Q046 answered               1 steps   7.0s | 'Both passages and state that recurrent consumer spending decreased by 5% and 9% respective'
+13/19 Q049 answered               3 steps   9.1s | 'The Take-Two Interactive stock price fell -1.72% around the Q2 FY2027 report [1].'
+14/19 Q050 abstained              2 steps   8.5s | 'I cannot answer this reliably from the documents.'
+15/19 Q054 abstained              5 steps  23.8s | 'I cannot answer this reliably from the documents.'
+16/19 Q061 abstained              6 steps  18.1s | 'I cannot answer this reliably from the documents.'
+17/19 Q064 answered_after_retry   6 steps  22.4s | '4 million units [5].'
+18/19 Q067 abstained              6 steps  19.1s | 'I cannot answer this reliably from the documents.'
+19/19 Q069 abstained              4 steps  21.3s | 'I cannot answer this reliably from the documents.'
+agent                                {'number_recall_all': 0.436, 'all_numbers_right': 0.294, 'term_recall_all': 0.324, 'false_abstention_rate': 0.389, 'correct_declines': '1/1', 'median_seconds': 18.7, 'answerable_shown': '11/18', 'shown_all_numbers': 5, 'shown_no_numbers': 0, 'mean_number_recall_among_shown': 0.742}
+pipeline: TriGate balanced           {'number_recall_all': 0.431, 'all_numbers_right': 0.294, 'term_recall_all': 0.314, 'false_abstention_rate': 0.333, 'correct_declines': '1/1', 'median_seconds': 5.18, 'answerable_shown': '12/18', 'shown_all_numbers': 5, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.667}
+pipeline: draft, no gate             {'number_recall_all': 0.683, 'all_numbers_right': 0.467, 'term_recall_all': 0.434, 'false_abstention_rate': 0, 'correct_declines': '0/1', 'median_seconds': 2.11, 'answerable_shown': '18/18', 'shown_all_numbers': 7, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.683}
+pipeline: old verifier + short fix   {'number_recall_all': 0.51, 'all_numbers_right': 0.312, 'term_recall_all': 0.32, 'false_abstention_rate': 0.167, 'correct_declines': '0/1', 'median_seconds': 4.01, 'answerable_shown': '15/18', 'shown_all_numbers': 5, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.628}
+agent actions: {'search': 29, 'calculate': 11, 'answer': 39, 'read': 29, 'compare': 1, 'investigate': 1} | status: {'answered_after_retry': 5, 'answered': 6, 'abstained': 8} | mean tool steps: 4.11

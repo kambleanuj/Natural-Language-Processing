@@ -1,0 +1,12 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 49750.64it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 30006.00it/s]
+20/173 6.7s each | un_removed Depreciation and amortization expense of Take-Two for Q2 FY2 -> 'Based on the evidence passages provided: [1] shows Depreciation Amorti' {'correct': False, 'how': 'wrong value'}
+40/173 6.9s each | un_past How much loss before income taxes did Take-Two report for fi -> 'INSUFFICIENT EVIDENCE: <what is missing>' None
+60/173 7.1s each | xbrl How much accrued software development royalties did Take-Two -> '$154.3 [2]' {'correct': False, 'how': 'wrong value'}
+80/173 7.2s each | un_removed What was Take-Two's selling and marketing expense in the thi -> '$444.9 million [1]' {'correct': False, 'how': 'wrong value'}
+100/173 7.1s each | xbrl Research and development expense of Take-Two for Q1 FY2027? -> '[2][4] Research and development 273.8 256.4' {'correct': True, 'how': 'unit_missing'}
+120/173 7.2s each | xbrl How much total current assets did Take-Two have on March 31, -> '3,199.5 [2]' {'correct': True, 'how': 'unit_missing'}
+140/173 7.1s each | un_future What was Take-Two's research and development expense in fisc -> 'INSUFFICIENT EVIDENCE: <what is missing>' None
+160/173 7.2s each | xbrl What was Take-Two's right-of-use assets as of September 30,  -> '321.9 [3]' {'correct': False, 'how': 'wrong value'}
+COLLECT_DONE
+EXT4_DONE

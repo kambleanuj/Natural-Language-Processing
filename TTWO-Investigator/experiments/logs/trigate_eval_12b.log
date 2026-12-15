@@ -1,0 +1,104 @@
+{"n": 586, "strata": {"fact": {"n": 1, "stage1_ok": 0.0}, "qa": {"n": 64, "stage1_ok": 0.641}, "un_company": {"n": 47, "stage1_ok": 0.0}, "un_future": {"n": 50, "stage1_ok": 0.0}, "un_past": {"n": 52, "stage1_ok": 0.0}, "un_removed": {"n": 54, "stage1_ok": 0.13}, "xbrl": {"n": 318, "stage1_ok": 0.425}}, "drafts": {"stage1_correct_answerable": 0.46, "stage2_correct_answerable": 0.509, "either_stage": 0.619, "stage1_insufficient_answerable": 0.227, "unanswerable_model_declines_s1": 0.783}, "final_gate": {"hi1": 0.96, "hi2": 0.96, "lo": 0.0, "weights_stage1": {"suff_self": 0.97, "row_rec": 0.81, "ans_self": 0.64, "col_ok": 0.62, "col_bad": -0.58, "period_ok": 0.5, "row_known": -0.5, "mean_p": 0.48, "fact_disagree": -0.43, "fact_agree": 0.39, "core_self": 0.38, "row_prec": 0.38, "min_self": 0.35, "top_margin": 0.32, "has_value": -0.31, "hedge": 0.29, "rule_frac": -0.28, "core_contra": 0.25, "bm25_top1": 0.22, "core_p": 0.2, "q_cover": 0.19, "top_score": -0.18, "cite_period": -0.16, "asked_period": 0.13, "metric_ok": -0.11, "core_entail": -0.05, "core_missing": 0.04, "min_p": 0.03, "n_claims": 0.02, "core_rule_ok": -0.01, "period_clash": 0.0, "name_cover": 0.0}}, "seconds": {"draft_median": 7.2, "check_median": 5.925000000000001}}
+answer everything (no gate)            shown 0.59 err 0.467 [0.325,0.591] correct 0.45 unans-declined 0.78 retry 0.00 over-alpha None empty None
+old verifier                           shown 0.37 err 0.425 [0.263,0.585] correct 0.30 unans-declined 0.87 retry 0.74 over-alpha None empty None
+old verifier + short-answer fix        shown 0.37 err 0.427 [0.264,0.585] correct 0.30 unans-declined 0.87 retry 0.74 over-alpha None empty None
+NLI only                               shown 0.21 err 0.42 [0.25,0.629] correct 0.17 unans-declined 0.94 retry 0.85 over-alpha None empty None
+LLM self-check only                    shown 0.61 err 0.414 [0.308,0.533] correct 0.51 unans-declined 0.82 retry 0.57 over-alpha None empty None
+rules AND self-check                   shown 0.31 err 0.315 [0.155,0.47] correct 0.30 unans-declined 0.90 retry 0.80 over-alpha None empty None
+rules OR self-check                    shown 0.65 err 0.468 [0.34,0.589] correct 0.50 unans-declined 0.79 retry 0.51 over-alpha None empty None
+answer-level self-check                shown 0.64 err 0.437 [0.325,0.547] correct 0.52 unans-declined 0.79 retry 0.52 over-alpha None empty None
+all three agree                        shown 0.28 err 0.269 [0.119,0.429] correct 0.30 unans-declined 0.92 retry 0.82 over-alpha None empty None
+TriGate                                shown 0.09 err 0.082 [0.0,0.239] correct 0.12 unans-declined 0.99 retry 0.94 over-alpha 0.329 empty 115
+TriGate, fixed 0.5 threshold           shown 0.45 err 0.195 [0.075,0.334] correct 0.52 unans-declined 0.92 retry 0.66 over-alpha 0.885 empty 0
+TriGate, no retry                      shown 0.08 err 0.072 [0.0,0.211] correct 0.10 unans-declined 1.00 retry 0.00 over-alpha 0.247 empty 111
+TriGate, one scorer for both stages    shown 0.10 err 0.063 [0.0,0.178] correct 0.13 unans-declined 0.99 retry 0.92 over-alpha 0.217 empty 108
+TriGate, no back-off                   shown 0.09 err 0.082 [0.0,0.239] correct 0.12 unans-declined 0.99 retry 0.94 over-alpha 0.329 empty 115
+TriGate, no table position checks      shown 0.03 err 0.122 [0.0,0.36] correct 0.04 unans-declined 0.99 retry 0.98 over-alpha 0.432 empty 163
+TriGate, no row check                  shown 0.07 err 0.086 [0.0,0.209] correct 0.10 unans-declined 0.99 retry 0.96 over-alpha 0.333 empty 125
+TriGate, no column check               shown 0.05 err 0.082 [0.0,0.272] correct 0.06 unans-declined 1.00 retry 0.97 over-alpha 0.273 empty 145
+TriGate, no stage agreement            shown 0.07 err 0.086 [0.0,0.219] correct 0.10 unans-declined 0.99 retry 0.94 over-alpha 0.343 empty 130
+TriGate, no self-check                 shown 0.04 err 0.114 [0.0,0.266] correct 0.05 unans-declined 1.00 retry 0.98 over-alpha 0.521 empty 152
+TriGate, no fact table                 shown 0.09 err 0.084 [0.0,0.232] correct 0.12 unans-declined 0.99 retry 0.94 over-alpha 0.277 empty 117
+TriGate, no rules+NLI                  shown 0.11 err 0.069 [0.0,0.167] correct 0.15 unans-declined 0.99 retry 0.93 over-alpha 0.236 empty 94
+TriGate, no period/name/metric         shown 0.11 err 0.076 [0.0,0.231] correct 0.14 unans-declined 0.99 retry 0.93 over-alpha 0.287 empty 99
+TriGate, no retrieval                  shown 0.11 err 0.076 [0.0,0.242] correct 0.15 unans-declined 0.99 retry 0.92 over-alpha 0.273 empty 101
+TriGate, alpha 0.05                    shown 0.02 err 0.079 [0.0,0.167] correct 0.03 unans-declined 1.00 retry 0.97 over-alpha 0.611 empty 182
+TriGate, alpha 0.15                    shown 0.16 err 0.104 [0.0,0.262] correct 0.21 unans-declined 0.98 retry 0.89 over-alpha 0.291 empty 83
+TriGate, alpha 0.2                     shown 0.27 err 0.14 [0.0,0.319] correct 0.32 unans-declined 0.96 retry 0.80 over-alpha 0.248 empty 47
+TriGate, alpha 0.25                    shown 0.33 err 0.189 [0.0,0.387] correct 0.37 unans-declined 0.94 retry 0.75 over-alpha 0.291 empty 42
+TriGate, alpha 0.3                     shown 0.40 err 0.239 [0.05,0.453] correct 0.43 unans-declined 0.92 retry 0.69 over-alpha 0.294 empty 30
+{'AUROC TriGate score': 0.912, 'AURC TriGate score': 0.19, 'AUROC claim self-check': 0.768, 'AURC claim self-check': 0.277, 'AUROC answer self-check': 0.787, 'AURC answer self-check': 0.259, 'AUROC rules': 0.538, 'AURC rules': 0.385, 'AUROC NLI': 0.531, 'AURC NLI': 0.41, 'AUROC retrieval score': 0.496, 'AURC retrieval score': 0.467, 'ECE TriGate score': 0.109}
+{
+"n": 585,
+"kinds": {
+"original": 170,
+"paraphrase": 166,
+"number": 105,
+"period": 56,
+"wrong_period_twin": 26,
+"entity": 45,
+"direction": 17
+},
+"auroc": {
+"claim scorer": 0.9490222795945688,
+"self-check": 0.8945902658252056,
+"NLI": 0.8910104704532416
+},
+"old verifier": {
+"errors_caught": 0.912,
+"false_alarms": 0.208,
+"accuracy": 0.843,
+"caught_by_kind": {
+"direction": "15/17",
+"entity": "43/45",
+"number": "91/105",
+"original": "31/170",
+"paraphrase": "39/166",
+"period": "52/56",
+"wrong_period_twin": "26/26"
+}
+},
+"NLI only": {
+"errors_caught": 0.791,
+"false_alarms": 0.134,
+"accuracy": 0.834,
+"caught_by_kind": {
+"direction": "15/17",
+"entity": "33/45",
+"number": "75/105",
+"original": "23/170",
+"paraphrase": "22/166",
+"period": "48/56",
+"wrong_period_twin": "26/26"
+}
+},
+"LLM self-check": {
+"errors_caught": 0.803,
+"false_alarms": 0.095,
+"accuracy": 0.862,
+"caught_by_kind": {
+"direction": "13/17",
+"entity": "45/45",
+"number": "74/105",
+"original": "12/170",
+"paraphrase": "20/166",
+"period": "45/56",
+"wrong_period_twin": "23/26"
+}
+},
+"claim scorer (TriGate)": {
+"errors_caught": 0.843,
+"false_alarms": 0.057,
+"accuracy": 0.901,
+"caught_by_kind": {
+"direction": "14/17",
+"entity": "43/45",
+"number": "80/105",
+"original": "6/170",
+"paraphrase": "13/166",
+"period": "50/56",
+"wrong_period_twin": "23/26"
+}
+}
+}
+python experiments/trigate_eval.py --llm gemma3:12b --splits 200  32.79s user 0.17s system 99% cpu 33.255 total

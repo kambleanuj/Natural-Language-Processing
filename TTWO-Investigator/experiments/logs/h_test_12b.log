@@ -1,0 +1,81 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4813.14it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 8126.86it/s]
+1/50 Q001 full: 1.0 | full_round1: 1.0
+2/50 Q004 full: 1.0 | full_round1: 1.0
+3/50 Q006 full: DECLINED | full_round1: 1.0
+4/50 Q007 full: 1.0 | full_round1: 1.0
+5/50 Q008 full: DECLINED | full_round1: DECLINED
+6/50 Q009 full: 1.0 | full_round1: DECLINED
+7/50 Q010 full: DECLINED | full_round1: 1.0
+8/50 Q011 full: 0.5 | full_round1: 0.5
+9/50 Q012 full: 0.333 | full_round1: 0.333
+10/50 Q013 full: 1.0 | full_round1: 1.0
+11/50 Q014 full: 1.0 | full_round1: 1.0
+12/50 Q015 full: 1.0 | full_round1: 1.0
+13/50 Q016 full: 0.5 | full_round1: 0.5
+14/50 Q018 full: DECLINED | full_round1: None
+15/50 Q019 full: None | full_round1: None
+16/50 Q020 full: 1.0 | full_round1: 0.0
+17/50 Q022 full: DECLINED | full_round1: DECLINED
+18/50 Q024 full: 1.0 | full_round1: 1.0
+19/50 Q025 full: 1.0 | full_round1: 1.0
+20/50 Q027 full: 0.0 | full_round1: 0.0
+21/50 Q028 full: 1.0 | full_round1: 1.0
+22/50 Q029 full: 0.5 | full_round1: DECLINED
+23/50 Q031 full: 1.0 | full_round1: 1.0
+24/50 Q032 full: DECLINED | full_round1: DECLINED
+25/50 Q034 full: 1.0 | full_round1: 1.0
+26/50 Q035 full: None | full_round1: None
+27/50 Q036 full: DECLINED | full_round1: None
+28/50 Q037 full: 1.0 | full_round1: 1.0
+29/50 Q038 full: 0.333 | full_round1: 0.333
+30/50 Q039 full: 0.0 | full_round1: 1.0
+31/50 Q042 full: 1.0 | full_round1: 1.0
+32/50 Q043 full: 0.5 | full_round1: 0.5
+33/50 Q044 full: 1.0 | full_round1: 1.0
+34/50 Q045 full: 0.6 | full_round1: 0.2
+35/50 Q047 full: 1.0 | full_round1: 1.0
+36/50 Q048 full: 0.2 | full_round1: 0.2
+37/50 Q051 full: 0.333 | full_round1: 0.333
+38/50 Q052 full: 1.0 | full_round1: 1.0
+39/50 Q053 full: 0.0 | full_round1: 0.0
+40/50 Q055 full: 0.4 | full_round1: 0.4
+41/50 Q056 full: 0.667 | full_round1: 0.667
+42/50 Q057 full: 1.0 | full_round1: 1.0
+43/50 Q058 full: 0.5 | full_round1: 0.5
+44/50 Q059 full: None | full_round1: DECLINED
+45/50 Q060 full: None | full_round1: None
+46/50 Q062 full: DECLINED | full_round1: DECLINED
+47/50 Q063 full: DECLINED | full_round1: DECLINED
+48/50 Q065 full: None | full_round1: None
+49/50 Q066 full: DECLINED | full_round1: DECLINED
+50/50 Q068 full: None | full_round1: DECLINED
+{
+ "full": {
+  "n": 50,
+  "n_answerable": 45,
+  "n_not_answerable": 5,
+  "number_recall": 0.717,
+  "term_recall": 0.522,
+  "supported_share": 1.0,
+  "verifier_pass_rate_answered": 1,
+  "false_abstention_rate": 0.178,
+  "correct_declines": "2/5",
+  "median_seconds": 14.45,
+  "p90_seconds": 20.6
+ },
+ "full_round1": {
+  "n": 50,
+  "n_answerable": 45,
+  "n_not_answerable": 5,
+  "number_recall": 0.72,
+  "term_recall": 0.535,
+  "supported_share": null,
+  "verifier_pass_rate_answered": 0.575,
+  "false_abstention_rate": 0.133,
+  "correct_declines": "4/5",
+  "median_seconds": 10.41,
+  "p90_seconds": 14.14
+ }
+}
+H_DONE

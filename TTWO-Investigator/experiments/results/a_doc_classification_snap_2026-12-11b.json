@@ -1,0 +1,285 @@
+{
+ "config": {
+  "snapshot": "snap_2026-12-11b",
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "n_splits": 3,
+  "head_chars": 5000,
+  "tfidf": {
+   "ngram_range": [
+    1,
+    2
+   ],
+   "sublinear_tf": true,
+   "min_df": 1,
+   "lowercase": true
+  },
+  "logreg": {
+   "alpha": 0.1,
+   "max_iter": 2000,
+   "class_weight": "balanced"
+  },
+  "time_split_date": "2026-01-01",
+  "groups": "copy clusters from dedup (IR release + identical SEC exhibit share a group, so a copy is never in train and test at once)"
+ },
+ "snapshot_id": "f8bea7c6d220",
+ "run_utc": "2026-12-11T16:06:37+00:00",
+ "n_docs": 131,
+ "label_counts": {
+  "8-K": 25,
+  "press_release": 26,
+  "10-K": 3,
+  "subsidiary_list": 3,
+  "10-Q": 8,
+  "investor_presentation": 12,
+  "earnings_presentation": 11,
+  "prepared_remarks": 11,
+  "news_article": 32
+ },
+ "n_groups": 121,
+ "cv": {
+  "majority": {
+   "accuracy": {
+    "mean": 0.2443,
+    "std": 0.0
+   },
+   "macro_f1": {
+    "mean": 0.0436,
+    "std": 0.0
+   }
+  },
+  "rules": {
+   "accuracy": {
+    "mean": 0.9618,
+    "std": 0.0
+   },
+   "macro_f1": {
+    "mean": 0.9698,
+    "std": 0.0
+   }
+  },
+  "tfidf_lr": {
+   "accuracy": {
+    "mean": 0.9847,
+    "std": 0.0
+   },
+   "macro_f1": {
+    "mean": 0.9865,
+    "std": 0.0
+   }
+  },
+  "tfidf_lr_leaky": {
+   "accuracy": {
+    "mean": 0.9847,
+    "std": 0.0
+   },
+   "macro_f1": {
+    "mean": 0.9865,
+    "std": 0.0
+   }
+  },
+  "tfidf_lr_per_class_f1_pooled": {
+   "10-K": 1.0,
+   "10-Q": 1.0,
+   "8-K": 1.0,
+   "press_release": 0.9804,
+   "subsidiary_list": 1.0,
+   "earnings_presentation": 0.9565,
+   "investor_presentation": 0.9565,
+   "prepared_remarks": 1.0,
+   "news_article": 0.9846
+  },
+  "tfidf_lr_confusion_seed0": {
+   "labels": [
+    "10-K",
+    "10-Q",
+    "8-K",
+    "press_release",
+    "subsidiary_list",
+    "earnings_presentation",
+    "investor_presentation",
+    "prepared_remarks",
+    "news_article"
+   ],
+   "matrix": [
+    [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     25,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     25,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     11,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     32
+    ]
+   ]
+  }
+ },
+ "time_split": {
+  "n_train": 83,
+  "n_test": 48,
+  "tfidf_lr": {
+   "accuracy": 1.0,
+   "macro_f1": 1.0
+  },
+  "rules": {
+   "accuracy": 0.9583,
+   "macro_f1": 0.9704
+  },
+  "test_label_counts": {
+   "8-K": 7,
+   "press_release": 8,
+   "10-Q": 3,
+   "10-K": 1,
+   "subsidiary_list": 1,
+   "investor_presentation": 4,
+   "earnings_presentation": 4,
+   "prepared_remarks": 4,
+   "news_article": 16
+  },
+  "errors": []
+ },
+ "errors_seed0": [
+  {
+   "model": "tfidf_lr",
+   "title": "8-K 2025-09-10 (ex-99.1)",
+   "publisher": "SEC EDGAR (Take-Two Interactive)",
+   "true": "investor_presentation",
+   "pred": "earnings_presentation"
+  },
+  {
+   "model": "tfidf_lr",
+   "title": "8-K 2026-11-20 (ex-99.1)",
+   "publisher": "SEC EDGAR (Take-Two Interactive)",
+   "true": "press_release",
+   "pred": "news_article"
+  },
+  {
+   "model": "rules",
+   "title": "Q2 2025 Earnings Release",
+   "publisher": "Take-Two Interactive (Investor Relations)",
+   "true": "press_release",
+   "pred": "earnings_presentation"
+  },
+  {
+   "model": "rules",
+   "title": "GTA 6 Release Delayed to November 2026 - Variety",
+   "publisher": "Variety",
+   "true": "news_article",
+   "pred": "earnings_presentation"
+  },
+  {
+   "model": "rules",
+   "title": "Take-Two Gives Restrained Outlook Before GTA 6 - Investors Business Da",
+   "publisher": "Investor's Business Daily",
+   "true": "news_article",
+   "pred": "earnings_presentation"
+  },
+  {
+   "model": "rules",
+   "title": "Take-Two Q2 net bookings fall 18pct to 1.6bn - GamesIndustry.biz",
+   "publisher": "GamesIndustry.biz",
+   "true": "news_article",
+   "pred": "earnings_presentation"
+  },
+  {
+   "model": "rules",
+   "title": "Take-Two Interactive Stock Slips After GTA 6 Outlook - Investopedia",
+   "publisher": "Investopedia",
+   "true": "news_article",
+   "pred": "earnings_presentation"
+  }
+ ]
+}

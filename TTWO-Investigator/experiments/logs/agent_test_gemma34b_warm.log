@@ -1,0 +1,57 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 14018.11it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 12828.56it/s]
+1/50 Q001 answered               0 steps   5.6s | '$1.60 billion, $1.6 billion, $1.6 billion, $1.60 billion, $1.60 billion [1][2][3].'
+2/50 Q004 abstained              4 steps  13.0s | 'I cannot answer this reliably from the documents.'
+3/50 Q006 answered               0 steps   3.7s | '$3,545.2 and $1,203.1 [1][3][5].'
+4/50 Q007 abstained              1 steps   9.6s | 'I cannot answer this reliably from the documents.'
+5/50 Q008 abstained              2 steps   8.3s | 'I cannot answer this reliably from the documents.'
+6/50 Q009 abstained              6 steps  16.1s | 'I cannot answer this reliably from the documents.'
+7/50 Q010 answered_after_retry   2 steps  10.4s | '220 million units worldwide [1][2][4].'
+8/50 Q011 answered               0 steps   3.3s | 'Recurrent consumer spending decreased 9%, and decreased 5% [2][1].'
+9/50 Q012 answered               0 steps   3.9s | '$5.65 billion and $5.9 to $6.0 billion [2][2].'
+10/50 Q013 abstained              1 steps  13.6s | 'I cannot answer this reliably from the documents.'
+11/50 Q014 answered               0 steps   4.3s | 'Take-Two’s Net Bookings in Q1 fiscal 2027 were $1.39 billion, slightly above the Company’s'
+12/50 Q015 answered               0 steps   4.1s | 'Take-Two Interactive planned for approximately $290.0 million in capital expenditures for '
+13/50 Q016 answered               0 steps   2.7s | '12,909 [5].'
+14/50 Q018 answered_after_retry   1 steps   8.8s | 'Lainie Goldstein is Take-Two’s Chief Financial Officer [2][3][4].'
+15/50 Q019 answered               0 steps   3.4s | 'Strauss Zelnick [1].'
+16/50 Q020 answered               0 steps   4.4s | 'Take-Two agreed to buy Gearbox from Embracer Group AB [2][3][5]. The base price was $460.0'
+17/50 Q022 abstained              2 steps   6.9s | 'I cannot answer this reliably from the documents.'
+18/50 Q024 answered               0 steps   2.7s | 'May 26, 2026 [1][2][3].'
+19/50 Q025 answered_after_retry   1 steps   9.5s | 'November 19, 2026,, [2][3][4].'
+20/50 Q027 answered               0 steps   5.2s | 'The full-time headcount increased from 8,894 to 9,639 and then to 10,096 [3][3][7].'
+21/50 Q028 abstained              5 steps  20.1s | 'I cannot answer this reliably from the documents.'
+22/50 Q029 abstained              1 steps   7.8s | 'I cannot answer this reliably from the documents.'
+23/50 Q031 answered               0 steps   3.7s | 'February 11, 2025, February 11, 2025, February 11, 2025 [1][3][4].'
+24/50 Q032 abstained              1 steps   8.9s | 'I cannot answer this reliably from the documents.'
+25/50 Q034 answered_after_retry   1 steps  23.9s | 'Several factors contributed to the year-over-year drop in Take-Two’s Net Bookings in Q2 FY'
+26/50 Q035 answered               0 steps   5.0s | 'Pre-orders were tracking far in excess of initial expectations, and pre-order momentum for'
+27/50 Q036 answered_after_retry   4 steps  17.1s | 'Sensor Tower estimates video game sales based on in-app purchase revenue, combined App Sto'
+28/50 Q037 answered_after_retry   6 steps  21.7s | '$1.43 billion [1][2].'
+29/50 Q038 answered               0 steps   6.2s | 'No, Take-Two’s Q2 FY2027 Net Bookings of $1.6 billion did not meet the guidance of $8 bill'
+30/50 Q039 abstained              6 steps  12.5s | 'I cannot answer this reliably from the documents.'
+31/50 Q042 abstained              2 steps  16.1s | 'I cannot answer this reliably from the documents.'
+32/50 Q043 answered               0 steps   4.4s | 'Take-Two Interactive held its Q4 fiscal 2025 earnings call on May 15, 2025 [1][3][6].'
+33/50 Q044 answered               0 steps   3.0s | 'March 26, 2026, May 26, 2026 [2][1][3].'
+34/50 Q045 answered_after_retry   1 steps   9.6s | '15.4% [1][2][3].'
+35/50 Q047 answered               0 steps   3.4s | 'Recurrent consumer spending decreased 9%, and decreased 5% on a GAAP basis [2][3][5].'
+36/50 Q048 answered_after_retry   2 steps  18.6s | 'Take-Two Interactive missed expectations in Q2 FY2027 [3]. Net Bookings were $1.6 billion,'
+37/50 Q051 answered_after_retry   1 steps  10.3s | '10.31 million units net of returns and over $1 billion in estimated digital presales [1][6'
+38/50 Q052 answered_after_retry   1 steps   8.7s | '$3.79 billion [1][4][6].'
+39/50 Q053 abstained              1 steps  11.2s | 'I cannot answer this reliably from the documents.'
+40/50 Q055 abstained              6 steps  27.7s | 'I cannot answer this reliably from the documents.'
+41/50 Q056 abstained              1 steps  11.6s | 'I cannot answer this reliably from the documents.'
+42/50 Q057 answered               0 steps   2.5s | 'Yes [1][2][3].'
+43/50 Q058 answered               0 steps   4.8s | 'No, Take-Two and GamesIndustry.biz disagree on Q2 FY2027 Net Bookings. states Take-Two’s n'
+44/50 Q059 answered               0 steps   3.3s | '$3.35 billion to $3.50 billion, $1.76 billion a year earlier [1][2][3].'
+45/50 Q060 abstained              1 steps   7.1s | 'I cannot answer this reliably from the documents.'
+46/50 Q062 abstained              6 steps   9.8s | 'I cannot answer this reliably from the documents.'
+47/50 Q063 abstained              5 steps  19.8s | 'I cannot answer this reliably from the documents.'
+48/50 Q065 answered_after_retry   2 steps  11.4s | 'Take-Two’s stock price took a beating after the news was announced, falling by nearly $30 '
+49/50 Q066 abstained              6 steps  21.6s | 'I cannot answer this reliably from the documents.'
+50/50 Q068 abstained              6 steps  17.8s | 'I cannot answer this reliably from the documents.'
+agent                                {'number_recall_all': 0.357, 'all_numbers_right': 0.225, 'term_recall_all': 0.314, 'false_abstention_rate': 0.333, 'correct_declines': '4/5', 'median_seconds': 8.75, 'answerable_shown': '30/45', 'shown_all_numbers': 9, 'shown_no_numbers': 4, 'mean_number_recall_among_shown': 0.572}
+pipeline: TriGate balanced           {'number_recall_all': 0.326, 'all_numbers_right': 0.2, 'term_recall_all': 0.265, 'false_abstention_rate': 0.378, 'correct_declines': '4/5', 'median_seconds': 4.88, 'answerable_shown': '28/45', 'shown_all_numbers': 8, 'shown_no_numbers': 4, 'mean_number_recall_among_shown': 0.567}
+pipeline: draft, no gate             {'number_recall_all': 0.462, 'all_numbers_right': 0.3, 'term_recall_all': 0.359, 'false_abstention_rate': 0.133, 'correct_declines': '3/5', 'median_seconds': 1.67, 'answerable_shown': '39/45', 'shown_all_numbers': 12, 'shown_no_numbers': 7, 'mean_number_recall_among_shown': 0.544}
+pipeline: old verifier + short fix   {'number_recall_all': 0.404, 'all_numbers_right': 0.262, 'term_recall_all': 0.326, 'false_abstention_rate': 0.289, 'correct_declines': '3/5', 'median_seconds': 4.13, 'answerable_shown': '32/45', 'shown_all_numbers': 11, 'shown_no_numbers': 5, 'mean_number_recall_among_shown': 0.585}
+agent actions: {'warm_start': 50, 'answer': 48, 'read': 18, 'search': 40, 'decline': 1, 'compare': 1, 'calculate': 5} | status: {'answered': 20, 'abstained': 19, 'answered_after_retry': 11} | mean tool steps: 1.7

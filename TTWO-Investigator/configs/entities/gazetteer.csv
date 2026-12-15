@@ -1,0 +1,236 @@
+entity_id,type,canonical,aliases,source,status,note
+org:take_two_interactive_software_inc,ORG,"Take-Two Interactive Software, Inc.",Take-Two|Take-Two Interactive|Take Two Interactive|Take-Two Interactive Software|Take Two|TTWO,curated,draft,the company itself
+label:rockstar_games,LABEL,Rockstar Games,Rockstar,curated,draft,label
+label:2k,LABEL,2K,2K Games,curated,draft,label
+label:zynga,LABEL,Zynga,,curated,draft,label (mobile)
+label:gearbox,LABEL,Gearbox,Gearbox Software|Gearbox Entertainment,curated,draft,label/studio
+studio:firaxis_games,STUDIO,Firaxis Games,Firaxis,curated,draft,
+studio:ghost_story_games,STUDIO,Ghost Story Games,,curated,draft,
+studio:hangar_13,STUDIO,Hangar 13,,curated,draft,
+studio:visual_concepts,STUDIO,Visual Concepts,,curated,draft,
+studio:cat_daddy_games,STUDIO,Cat Daddy Games,Cat Daddy,curated,draft,
+studio:31st_union,STUDIO,31st Union,,curated,draft,
+studio:nordeus,STUDIO,Nordeus,,curated,draft,
+studio:socialpoint,STUDIO,Socialpoint,Social Point,curated,draft,
+studio:rollic,STUDIO,Rollic,Rollic Games,curated,draft,
+studio:small_giant_games,STUDIO,Small Giant Games,,curated,draft,
+studio:naturalmotion,STUDIO,NaturalMotion,,curated,draft,
+studio:gram_games,STUDIO,Gram Games,,curated,draft,
+org:chartboost,ORG,Chartboost,,curated,draft,ad tech (Zynga)
+person:strauss_zelnick,PERSON,Strauss Zelnick,Zelnick,signatures,official,Chairman and Chief Executive Officer
+person:karl_slatoff,PERSON,Karl Slatoff,Slatoff,curated,draft,President
+person:lainie_goldstein,PERSON,Lainie Goldstein,Goldstein,signatures,official,Chief Financial Officer
+person:sam_houser,PERSON,Sam Houser,,curated,draft,Rockstar co-founder
+person:dan_houser,PERSON,Dan Houser,,curated,draft,Rockstar co-founder (left 2020)
+game:grand_theft_auto_vi,GAME,Grand Theft Auto VI,GTA VI|GTA 6|GTA6|Grand Theft Auto 6,curated,draft,
+game:grand_theft_auto_v,GAME,Grand Theft Auto V,GTA V|GTA 5|Grand Theft Auto 5,curated,draft,
+game:grand_theft_auto_online,GAME,Grand Theft Auto Online,GTA Online,curated,draft,
+game:grand_theft_auto,GAME,Grand Theft Auto,GTA,curated,draft,franchise
+game:red_dead_redemption_2,GAME,Red Dead Redemption 2,,curated,draft,
+game:red_dead_online,GAME,Red Dead Online,,curated,draft,
+game:red_dead_redemption,GAME,Red Dead Redemption,,curated,draft,game / franchise
+game:nba_2k24,GAME,NBA 2K24,,curated,draft,
+game:nba_2k25,GAME,NBA 2K25,,curated,draft,
+game:nba_2k26,GAME,NBA 2K26,,curated,draft,
+game:nba_2k27,GAME,NBA 2K27,,curated,draft,
+game:nba_2k,GAME,NBA 2K,,curated,draft,franchise
+game:wwe_2k24,GAME,WWE 2K24,,curated,draft,
+game:wwe_2k25,GAME,WWE 2K25,,curated,draft,
+game:wwe_2k26,GAME,WWE 2K26,,curated,draft,
+game:wwe_2k,GAME,WWE 2K,,curated,draft,franchise
+game:pga_2k,GAME,PGA 2K,PGA 2K25,curated,draft,
+game:topspin_2k25,GAME,TopSpin 2K25,TopSpin,curated,draft,
+game:borderlands_4,GAME,Borderlands 4,,curated,draft,
+game:borderlands,GAME,Borderlands,,curated,draft,franchise
+game:mafia_the_old_country,GAME,Mafia: The Old Country,Mafia : The Old Country,curated,draft,
+game:mafia,GAME,Mafia,,curated,draft,franchise; case-sensitive
+game:sid_meier_s_civilization_vii,GAME,Sid Meier's Civilization VII,Civilization VII|Sid Meier’s Civilization VII,curated,draft,
+game:bioshock,GAME,BioShock,,curated,draft,franchise
+game:xcom,GAME,XCOM,,curated,draft,franchise
+game:judas,GAME,Judas,,curated,draft,case-sensitive
+game:toon_blast,GAME,Toon Blast,,curated,draft,
+game:toy_blast,GAME,Toy Blast,,curated,draft,
+game:empires_puzzles,GAME,Empires & Puzzles,,curated,draft,
+game:match_factory,GAME,Match Factory!,Match Factory,curated,draft,
+game:color_block_jam,GAME,Color Block Jam,,curated,draft,
+game:words_with_friends,GAME,Words With Friends,,curated,draft,
+game:merge_dragons,GAME,Merge Dragons!,Merge Dragons,curated,draft,
+game:zynga_poker,GAME,Zynga Poker,,curated,draft,
+game:top_goal,GAME,Top Goal,,curated,draft,
+platform:playstation_5,PLATFORM,PlayStation 5,PS5,curated,draft,
+platform:playstation_5_pro,PLATFORM,PlayStation 5 Pro,PS5 Pro,curated,draft,
+platform:playstation_4,PLATFORM,PlayStation 4,PS4,curated,draft,
+platform:xbox_series_x_s,PLATFORM,Xbox Series X|S,Xbox Series X/S|Xbox Series X and S|Xbox Series X|Xbox Series S|XBSX,curated,draft,
+platform:xbox_one,PLATFORM,Xbox One,,curated,draft,
+platform:nintendo_switch_2,PLATFORM,Nintendo Switch 2,Switch 2,curated,draft,
+platform:nintendo_switch,PLATFORM,Nintendo Switch,,curated,draft,
+platform:pc,PLATFORM,PC,,curated,draft,case-sensitive
+platform:steam,PLATFORM,Steam,,curated,draft,case-sensitive (steam)
+org:sony,ORG,Sony,Sony Interactive Entertainment|Sony Group,curated,draft,
+org:microsoft,ORG,Microsoft,,curated,draft,
+org:nintendo,ORG,Nintendo,,curated,draft,company (platform names are longer and win)
+org:electronic_arts,ORG,Electronic Arts,EA,curated,draft,
+org:ubisoft,ORG,Ubisoft,,curated,draft,
+org:nexon,ORG,Nexon,,curated,draft,
+org:tencent,ORG,Tencent,,curated,draft,
+org:embracer,ORG,Embracer,Embracer Group,curated,draft,
+org:activision,ORG,Activision,Activision Blizzard,curated,draft,
+org:valve,ORG,Valve,,curated,draft,case-sensitive (valve)
+org:epic_games,ORG,Epic Games,,curated,draft,
+org:netflix,ORG,Netflix,,curated,draft,
+org:sensor_tower,ORG,Sensor Tower,,curated,draft,market data firm
+org:circana,ORG,Circana,,curated,draft,market data firm
+org:newzoo,ORG,Newzoo,,curated,draft,market data firm
+org:u_s_securities_and_exchange_commission,ORG,U.S. Securities and Exchange Commission,Securities and Exchange Commission|SEC,curated,draft,regulator
+metric:net_bookings,METRIC,Net Bookings,net bookings|bookings,curated,draft,non-GAAP operating metric
+metric:gaap_net_revenue,METRIC,GAAP net revenue,net revenue|GAAP revenue|net revenues|GAAP net revenues,curated,draft,GAAP
+metric:revenue_unspecified,METRIC,revenue (unspecified),revenue|revenues,curated,draft,word used loosely in news; may mean bookings or retail sales
+metric:recurrent_consumer_spending,METRIC,recurrent consumer spending,RCS,curated,draft,
+metric:net_loss,METRIC,net loss,GAAP net loss,curated,draft,
+metric:net_income,METRIC,net income,GAAP net income,curated,draft,
+metric:earnings_per_share,METRIC,earnings per share,EPS|loss per share|diluted loss per share|diluted net loss per share,curated,draft,
+metric:operating_cash_flow,METRIC,operating cash flow,net cash from operating activities|cash from operations,curated,draft,
+metric:adjusted_ebitda,METRIC,adjusted EBITDA,Adjusted Unrestricted Operating Cash Flow,curated,draft,
+metric:goodwill_impairment,METRIC,goodwill impairment,goodwill impairment charge,curated,draft,
+metric:capital_expenditures,METRIC,capital expenditures,capital expenditure|capex,curated,draft,added 2026-12-11 (gap found by the contradiction checker)
+metric:retail_sales,METRIC,retail sales,day-one retail sales|day one retail sales,curated,draft,"consumer spending at retail, not company revenue"
+subsidiary:2k_czech_s_r_o,SUBSIDIARY,"2K Czech, s.r.o.",,ex21,official,jurisdiction: Czech Republic; listed in 10-K filed 2026-05-22
+subsidiary:2k_games_chengdu_co_ltd,SUBSIDIARY,"2K Games (Chengdu) Co., Ltd.",,ex21,official,jurisdiction: China; listed in 10-K filed 2026-05-22
+subsidiary:2k_games_dublin_limited,SUBSIDIARY,2K Games Dublin Limited,,ex21,official,jurisdiction: Ireland; listed in 10-K filed 2026-05-22
+subsidiary:2k_games_madrid_s_l,SUBSIDIARY,2K Games Madrid S.L.,,ex21,official,jurisdiction: Spain; listed in 10-K filed 2026-05-22
+subsidiary:2k_games_shanghai_co_ltd,SUBSIDIARY,"2K Games (Shanghai) Co., Ltd.",,ex21,official,jurisdiction: China; listed in 10-K filed 2026-05-22
+subsidiary:2k_games_inc,SUBSIDIARY,"2K Games, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:2k_inc,SUBSIDIARY,"2K, Inc.",,ex21,official,jurisdiction: New York; listed in 10-K filed 2026-05-22
+subsidiary:2k_marin_inc,SUBSIDIARY,"2K Marin, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:2k_play_inc,SUBSIDIARY,"2K Play, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:2k_games_songs_llc,SUBSIDIARY,2K Games Songs LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:2k_games_sounds_llc,SUBSIDIARY,2K Games Sounds LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:2k_games_tunes_llc,SUBSIDIARY,2K Games Tunes LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:2k_studios_montreal_inc,SUBSIDIARY,"2K Studios Montreal, Inc.",,ex21,official,jurisdiction: Quebec; listed in 10-K filed 2026-05-22
+subsidiary:2k_vegas_inc,SUBSIDIARY,"2K Vegas, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:2ksports_inc,SUBSIDIARY,"2KSports, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:almost_there_entertainment_limited,SUBSIDIARY,Almost There Entertainment Limited,,ex21,official,jurisdiction: Ireland; listed in 10-K filed 2026-05-22
+subsidiary:anomotion_interactive_inc,SUBSIDIARY,Anomotion Interactive Inc.,,ex21,official,jurisdiction: British Columbia; listed in 10-K filed 2026-05-22
+subsidiary:big_dog_holdings_llc,SUBSIDIARY,Big Dog Holdings LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:blue_shift_inc,SUBSIDIARY,"Blue Shift, Inc.",,ex21,official,jurisdiction: California; listed in 10-K filed 2026-05-22
+subsidiary:bytetyper_yazilim_ticaret_anonim_sirketi,SUBSIDIARY,Bytetyper Yazilim Ticaret Anonim Sirketi,,ex21,official,jurisdiction: Turkey; listed in 10-K filed 2026-05-22
+subsidiary:cat_daddy_games_l_l_c,SUBSIDIARY,"Cat Daddy Games, L.L.C.",,ex21,official,jurisdiction: Washington; listed in 10-K filed 2026-05-22
+subsidiary:chartboost_b_v,SUBSIDIARY,Chartboost B.V.,,ex21,official,jurisdiction: Netherlands; listed in 10-K filed 2026-05-22
+subsidiary:chartboost_tech_s_l,SUBSIDIARY,"Chartboost Tech, S.L.",,ex21,official,jurisdiction: Spain; listed in 10-K filed 2026-05-22
+subsidiary:creasaur_teknoloji_ticaret_anonim_sirketi,SUBSIDIARY,Creasaur Teknoloji Ticaret Anonim Sirketi,,ex21,official,jurisdiction: Turkey; listed in 10-K filed 2026-05-22
+subsidiary:dhruva_interactive_private_limited,SUBSIDIARY,Dhruva Interactive Private Limited,,ex21,official,jurisdiction: India; listed in 10-K filed 2026-05-22
+subsidiary:dma_design_holdings_limited,SUBSIDIARY,DMA Design Holdings Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:double_take_llc,SUBSIDIARY,Double Take LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:dynamixyz_sas,SUBSIDIARY,Dynamixyz SAS,,ex21,official,jurisdiction: France; listed in 10-K filed 2026-05-22
+subsidiary:echtra_games_inc,SUBSIDIARY,"Echtra Games, Inc.",,ex21,official,jurisdiction: California; listed in 10-K filed 2026-05-22
+subsidiary:firaxis_games_inc,SUBSIDIARY,"Firaxis Games, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:frog_city_software_inc,SUBSIDIARY,"Frog City Software, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:gameclub_inc,SUBSIDIARY,GameClub Inc.,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:gathering_of_developers_inc,SUBSIDIARY,"Gathering of Developers, Inc.",,ex21,official,jurisdiction: Texas; listed in 10-K filed 2026-05-22
+subsidiary:gearbox_development_services_llc,SUBSIDIARY,"Gearbox Development Services, LLC",,ex21,official,jurisdiction: Texas; listed in 10-K filed 2026-05-22
+subsidiary:gearbox_enterprises_llc,SUBSIDIARY,"Gearbox Enterprises, LLC",,ex21,official,jurisdiction: Texas; listed in 10-K filed 2026-05-22
+subsidiary:gearbox_production_services_llc,SUBSIDIARY,"Gearbox Production Services, LLC",,ex21,official,jurisdiction: Texas; listed in 10-K filed 2026-05-22
+subsidiary:gearbox_productions_llc,SUBSIDIARY,"Gearbox Productions, LLC",,ex21,official,jurisdiction: Texas; listed in 10-K filed 2026-05-22
+subsidiary:gearbox_publishing_llc,SUBSIDIARY,"Gearbox Publishing, LLC",,ex21,official,jurisdiction: Texas; listed in 10-K filed 2026-05-22
+subsidiary:gearbox_software_llc,SUBSIDIARY,"Gearbox Software, LLC",,ex21,official,jurisdiction: Texas; listed in 10-K filed 2026-05-22
+subsidiary:gearbox_studio_quebec_inc,SUBSIDIARY,Gearbox Studio Quebec Inc.,,ex21,official,jurisdiction: Quebec; listed in 10-K filed 2026-05-22
+subsidiary:gearbox_studios_llc,SUBSIDIARY,"Gearbox Studios, LLC",,ex21,official,jurisdiction: Texas; listed in 10-K filed 2026-05-22
+subsidiary:gearbox_transmedia_services_llc,SUBSIDIARY,"Gearbox Transmedia Services, LLC",,ex21,official,jurisdiction: Texas; listed in 10-K filed 2026-05-22
+subsidiary:gearhead_entertainment_inc,SUBSIDIARY,"Gearhead Entertainment, Inc.",,ex21,official,jurisdiction: Pennsylvania; listed in 10-K filed 2026-05-22
+subsidiary:ghost_story_games_llc,SUBSIDIARY,"Ghost Story Games, LLC",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:glennco_games_llc,SUBSIDIARY,"Glennco Games, LLC",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:gram_games_limited,SUBSIDIARY,Gram Games Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:gram_games_teknoloji_a_s,SUBSIDIARY,Gram Games Teknoloji A.S.,,ex21,official,jurisdiction: Turkey; listed in 10-K filed 2026-05-22
+subsidiary:groundhog_1_llc,SUBSIDIARY,"Groundhog 1, LLC",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:groundhog_2_llc,SUBSIDIARY,"Groundhog 2, LLC",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:hangar_13_uk_limited,SUBSIDIARY,Hangar 13 UK Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:indie_built_inc,SUBSIDIARY,"Indie Built, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:inventory_management_systems_inc,SUBSIDIARY,"Inventory Management Systems, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:joytech_europe_limited,SUBSIDIARY,Joytech Europe Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:joytech_ltd,SUBSIDIARY,Joytech Ltd.,,ex21,official,jurisdiction: Hong Kong; listed in 10-K filed 2026-05-22
+subsidiary:kush_games_inc,SUBSIDIARY,"Kush Games, Inc.",,ex21,official,jurisdiction: California; listed in 10-K filed 2026-05-22
+subsidiary:lilw12th_inc,SUBSIDIARY,"LILW12TH, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:little_dog_domestic_holdings_llc,SUBSIDIARY,Little Dog Domestic Holdings LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:lvy_technology_limited,SUBSIDIARY,LVY Technology Limited,,ex21,official,jurisdiction: Hong Kong; listed in 10-K filed 2026-05-22
+subsidiary:nanotribe_gmbh,SUBSIDIARY,Nanotribe GmbH,,ex21,official,jurisdiction: Germany; listed in 10-K filed 2026-05-22
+subsidiary:naturalmotion_limited,SUBSIDIARY,NaturalMotion Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:naturalmotion_games_limited,SUBSIDIARY,NaturalMotion Games Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:naturalmotion_software_limited,SUBSIDIARY,NaturalMotion Software Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:nom_nom_nom_d_o_o_beograd,SUBSIDIARY,Nom Nom Nom d.o.o Beograd,,ex21,official,jurisdiction: Serbia; listed in 10-K filed 2026-05-22
+subsidiary:nordeus_d_o_o_beograd,SUBSIDIARY,Nordeus d.o.o Beograd,,ex21,official,jurisdiction: Serbia; listed in 10-K filed 2026-05-22
+subsidiary:nordeus_limited,SUBSIDIARY,Nordeus Limited,,ex21,official,jurisdiction: Ireland; listed in 10-K filed 2026-05-22
+subsidiary:parrot_games_s_l_u,SUBSIDIARY,"Parrot Games, S.L.U.",,ex21,official,jurisdiction: Spain; listed in 10-K filed 2026-05-22
+subsidiary:peak_oyun_yazilim_ve_pazarlama_anonim_irketi,SUBSIDIARY,Peak Oyun Yazilim ve Pazarlama Anonim Şirketi,,ex21,official,jurisdiction: Turkey; listed in 10-K filed 2026-05-22
+subsidiary:playdots_llc,SUBSIDIARY,"Playdots, LLC",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:popcore_gmbh,SUBSIDIARY,Popcore GmbH,,ex21,official,jurisdiction: Germany; listed in 10-K filed 2026-05-22
+subsidiary:popcore_s_l,SUBSIDIARY,Popcore S.L.,,ex21,official,jurisdiction: Spain; listed in 10-K filed 2026-05-22
+subsidiary:rdip_limited,SUBSIDIARY,RDIP Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:rockstar_dundee_limited,SUBSIDIARY,Rockstar Dundee Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:rockstar_events_inc,SUBSIDIARY,Rockstar Events Inc.,,ex21,official,jurisdiction: New York; listed in 10-K filed 2026-05-22
+subsidiary:rockstar_games_inc,SUBSIDIARY,"Rockstar Games, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:rockstar_games_songs_llc,SUBSIDIARY,Rockstar Games Songs LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:rockstar_games_sounds_llc,SUBSIDIARY,Rockstar Games Sounds LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:rockstar_games_toronto_ulc,SUBSIDIARY,Rockstar Games Toronto ULC,,ex21,official,jurisdiction: British Columbia; listed in 10-K filed 2026-05-22
+subsidiary:rockstar_games_tunes_llc,SUBSIDIARY,Rockstar Games Tunes LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:rockstar_games_uk_limited,SUBSIDIARY,Rockstar Games UK Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:rockstar_interactive_india_llp,SUBSIDIARY,Rockstar Interactive India LLP,,ex21,official,jurisdiction: India; listed in 10-K filed 2026-05-22
+subsidiary:rockstar_international_limited,SUBSIDIARY,Rockstar International Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:rockstar_london_limited,SUBSIDIARY,Rockstar London Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:rockstar_new_england_inc,SUBSIDIARY,"Rockstar New England, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:rockstar_records_llc,SUBSIDIARY,"Rockstar Records, LLC",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:rockstar_san_diego_inc,SUBSIDIARY,"Rockstar San Diego, Inc.",,ex21,official,jurisdiction: Virginia; listed in 10-K filed 2026-05-22
+subsidiary:rollic_games_germany_gmbh,SUBSIDIARY,Rollic Games Germany GmbH,,ex21,official,jurisdiction: Germany; listed in 10-K filed 2026-05-22
+subsidiary:rollic_games_oyun_yazilim_ve_pazarlama_anonim_irketi,SUBSIDIARY,Rollic Games Oyun Yazilim ve Pazarlama Anonim Şirketi,,ex21,official,jurisdiction: Turkey; listed in 10-K filed 2026-05-22
+subsidiary:rollingmedia_limited,SUBSIDIARY,Rollingmedia Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:small_giant_games_oy,SUBSIDIARY,Small Giant Games Oy,,ex21,official,jurisdiction: Finland; listed in 10-K filed 2026-05-22
+subsidiary:social_point_s_l,SUBSIDIARY,"Social Point, S.L.",,ex21,official,jurisdiction: Spain; listed in 10-K filed 2026-05-22
+subsidiary:storemaven_ltd,SUBSIDIARY,Storemaven Ltd,,ex21,official,jurisdiction: Israel; listed in 10-K filed 2026-05-22
+subsidiary:t2_developer_inc,SUBSIDIARY,"T2 Developer, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:take_2_interactive_software_pty_ltd,SUBSIDIARY,Take 2 Interactive Software Pty. Ltd.,,ex21,official,jurisdiction: Australia; listed in 10-K filed 2026-05-22
+subsidiary:take_2_productions_inc,SUBSIDIARY,"Take 2 Productions, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:take_two_asia_pte_ltd,SUBSIDIARY,Take-Two Asia Pte. Ltd.,,ex21,official,jurisdiction: Singapore; listed in 10-K filed 2026-05-22
+subsidiary:take_two_australia_development_pty_ltd_t_a_rockstar_australia,SUBSIDIARY,Take-Two Australia Development Pty Ltd t/a Rockstar Australia,,ex21,official,jurisdiction: Australia; listed in 10-K filed 2026-05-22
+subsidiary:take_two_chile_spa,SUBSIDIARY,Take-Two Chile SpA,,ex21,official,jurisdiction: Chile; listed in 10-K filed 2026-05-22
+subsidiary:take_two_contracting_llc,SUBSIDIARY,"Take-Two Contracting, LLC",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:take_two_esports_holdings_llc,SUBSIDIARY,"Take-Two Esports Holdings, LLC",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:take_two_games_songs_llc,SUBSIDIARY,Take-Two Games Songs LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:take_two_games_sounds_llc,SUBSIDIARY,Take-Two Games Sounds LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:take_two_games_tunes_llc,SUBSIDIARY,Take-Two Games Tunes LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:take_two_holdings_iii_llc,SUBSIDIARY,Take-Two Holdings III LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:take_two_holdings_ii_llc,SUBSIDIARY,Take-Two Holdings II LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:take_two_holdings_llc,SUBSIDIARY,Take Two Holdings LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:take_two_hong_kong_limited,SUBSIDIARY,Take-Two Hong Kong Limited,,ex21,official,jurisdiction: Hong Kong; listed in 10-K filed 2026-05-22
+subsidiary:take_two_interactive_benelux_b_v,SUBSIDIARY,Take-Two Interactive Benelux B.V.,,ex21,official,jurisdiction: Netherlands; listed in 10-K filed 2026-05-22
+subsidiary:take_two_interactive_canada_holdings_inc,SUBSIDIARY,"Take-Two Interactive Canada Holdings, Inc.",,ex21,official,jurisdiction: Ontario; listed in 10-K filed 2026-05-22
+subsidiary:take_two_interactive_canada_inc,SUBSIDIARY,"Take-Two Interactive Canada, Inc.",,ex21,official,jurisdiction: Ontario; listed in 10-K filed 2026-05-22
+subsidiary:take_two_interactive_espana_s_l,SUBSIDIARY,Take-Two Interactive Espana S.L.,,ex21,official,jurisdiction: Spain; listed in 10-K filed 2026-05-22
+subsidiary:take_two_interactive_france_sas,SUBSIDIARY,Take-Two Interactive France SAS,,ex21,official,jurisdiction: France; listed in 10-K filed 2026-05-22
+subsidiary:take_two_interactive_gmbh,SUBSIDIARY,Take-Two Interactive GmbH,,ex21,official,jurisdiction: Germany; listed in 10-K filed 2026-05-22
+subsidiary:take_two_interactive_korea_ltd,SUBSIDIARY,Take-Two Interactive Korea Ltd.,,ex21,official,jurisdiction: South Korea; listed in 10-K filed 2026-05-22
+subsidiary:take_two_interactive_india_private_limited,SUBSIDIARY,Take-Two Interactive India Private Limited,,ex21,official,jurisdiction: India; listed in 10-K filed 2026-05-22
+subsidiary:take_two_interactive_software_europe_limited,SUBSIDIARY,Take-Two Interactive Software Europe Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:take_two_interactive_software_ireland_limited,SUBSIDIARY,Take-Two Interactive Software Ireland Limited,,ex21,official,jurisdiction: Ireland; listed in 10-K filed 2026-05-22
+subsidiary:take_two_interactive_software_me_limited,SUBSIDIARY,Take-Two Interactive Software ME Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:take_two_interactive_software_uk_limited,SUBSIDIARY,Take-Two Interactive Software UK Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:take_two_interactive_software_vancouver_ulc_dba_visual_concepts_blue_shift,SUBSIDIARY,Take-Two Interactive Software Vancouver ULC dba Visual Concepts Blue Shift,,ex21,official,jurisdiction: British Columbia; listed in 10-K filed 2026-05-22
+subsidiary:take_two_international_b_v,SUBSIDIARY,Take-Two International B.V.,,ex21,official,jurisdiction: Netherlands; listed in 10-K filed 2026-05-22
+subsidiary:take_two_international_gmbh,SUBSIDIARY,Take Two International GmbH,,ex21,official,jurisdiction: Switzerland; listed in 10-K filed 2026-05-22
+subsidiary:take_two_talent_llc,SUBSIDIARY,"Take-Two Talent, LLC",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:take_two_uk_holdings_limited,SUBSIDIARY,Take-Two UK Holdings Limited,,ex21,official,jurisdiction: United Kingdom; listed in 10-K filed 2026-05-22
+subsidiary:take_two_vegas_llc,SUBSIDIARY,"Take-Two Vegas, LLC",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:talonsoft_inc,SUBSIDIARY,"Talonsoft, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:techcorp_ltd,SUBSIDIARY,Techcorp Ltd.,,ex21,official,jurisdiction: Hong Kong; listed in 10-K filed 2026-05-22
+subsidiary:the_gearbox_entertainment_company_inc,SUBSIDIARY,"The Gearbox Entertainment Company, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:venues_i_llc,SUBSIDIARY,"Venues I, LLC",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:visual_concepts_china_co_ltd,SUBSIDIARY,"Visual Concepts China Co., Ltd.",,ex21,official,jurisdiction: China; listed in 10-K filed 2026-05-22
+subsidiary:vlm_entertainment_group_inc,SUBSIDIARY,"VLM Entertainment Group, Inc.",,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:wc_holdco_inc,SUBSIDIARY,"WC Holdco, Inc.",,ex21,official,jurisdiction: New York; listed in 10-K filed 2026-05-22
+subsidiary:zero_sum_teknoloji_yazilim_ve_pazarlama_anonim_sirketi,SUBSIDIARY,Zero Sum Teknoloji Yazilim ve Pazarlama Anonim Sirketi,,ex21,official,jurisdiction: Turkey; listed in 10-K filed 2026-05-22
+subsidiary:zint_holdings_llc,SUBSIDIARY,ZINT HOLDINGS LLC,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:zynga_finland_oy,SUBSIDIARY,Zynga Finland Oy,,ex21,official,jurisdiction: Finland; listed in 10-K filed 2026-05-22
+subsidiary:zynga_game_canada_ltd,SUBSIDIARY,Zynga Game Canada Ltd.,,ex21,official,jurisdiction: British Columbia; listed in 10-K filed 2026-05-22
+subsidiary:zynga_game_ireland_limited,SUBSIDIARY,Zynga Game Ireland Limited,,ex21,official,jurisdiction: Ireland; listed in 10-K filed 2026-05-22
+subsidiary:zynga_game_network_india_private_limited,SUBSIDIARY,Zynga Game Network India Private Limited,,ex21,official,jurisdiction: India; listed in 10-K filed 2026-05-22
+subsidiary:zynga_inc,SUBSIDIARY,Zynga Inc.,,ex21,official,jurisdiction: Delaware; listed in 10-K filed 2026-05-22
+subsidiary:zynga_israel_ltd,SUBSIDIARY,Zynga Israel Ltd,,ex21,official,jurisdiction: Israel; listed in 10-K filed 2026-05-22
+subsidiary:zynga_turkey_oyun_anonim_sirketi,SUBSIDIARY,Zynga Turkey Oyun Anonim Sirketi,,ex21,official,jurisdiction: Turkey; listed in 10-K filed 2026-05-22

@@ -1,0 +1,27 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13787.71it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 11293.20it/s]
+1/19 Q002 answered               0 steps   7.2s | 'Take-Two’s GAAP net revenue in Q2 FY2027 was $1.5 billion, down 15.4% year-over-year [2][5'
+2/19 Q003 answered               0 steps   3.2s | '$54 million [1][3].'
+3/19 Q005 abstained              0 steps   7.4s | 'I cannot answer this reliably from the documents.'
+4/19 Q017 answered               0 steps   4.3s | 'Take-Two Interactive Software’s principal executive offices are located at 110 West 44th S'
+5/19 Q021 answered               0 steps   4.8s | 'Rockstar Games, Inc. is incorporated in Delaware [1][2][3].'
+6/19 Q023 answered               0 steps   3.7s | '2K publishes Borderlands 4 and it was planned for release on PS5, Xbox Series X|S, and PC '
+7/19 Q026 answered_after_retry   0 steps  13.4s | 'The planned release date of GTA VI has been pushed back multiple times [1][2][3]. Initiall'
+8/19 Q030 answered               0 steps   4.0s | 'Take-Two’s Net Bookings in Q4 fiscal 2025 were $1.582 billion, up 13% year-over-year [1][4'
+9/19 Q033 abstained              0 steps  13.5s | 'I cannot answer this reliably from the documents.'
+10/19 Q040 answered_after_retry   0 steps  11.6s | 'GTA VI’s first-day sales of $3.79 billion significantly surpass GTA V’s first 24 hours sal'
+11/19 Q041 abstained              0 steps  13.8s | 'I cannot answer this reliably from the documents.'
+12/19 Q046 answered               0 steps   3.4s | '9%, 9%, 9% [2][3][4].'
+13/19 Q049 answered_after_retry   0 steps   7.7s | 'Take-Two’s stock initially fell but then turned higher [1][7].'
+14/19 Q050 answered               0 steps   3.8s | 'Yes, GTA 6 achieved a day-one revenue of $3.79 billion [1]. Earlier information indicated '
+15/19 Q054 answered               0 steps   3.8s | 'Total Net Bookings* grew 17% to $1.58 billion, as compared to $1.35 billion during last ye'
+16/19 Q061 abstained              0 steps  15.0s | 'I cannot answer this reliably from the documents.'
+17/19 Q064 answered_after_retry   0 steps   9.3s | 'According to passage, “NBA 2K27,” released on Sept. 4, was a big seller for Take-Two in fi'
+18/19 Q067 abstained              0 steps   6.7s | 'I cannot answer this reliably from the documents.'
+19/19 Q069 abstained              0 steps  10.8s | 'I cannot answer this reliably from the documents.'
+pipeline (live)                      {'number_recall_all': 0.411, 'all_numbers_right': 0.188, 'term_recall_all': 0.35, 'false_abstention_rate': 0.278, 'correct_declines': '1/1', 'median_seconds': 7.2, 'answerable_shown': '13/18', 'shown_all_numbers': 3, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.599}
+pipeline: TriGate balanced           {'number_recall_all': 0.431, 'all_numbers_right': 0.294, 'term_recall_all': 0.314, 'false_abstention_rate': 0.333, 'correct_declines': '1/1', 'median_seconds': 5.18, 'answerable_shown': '12/18', 'shown_all_numbers': 5, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.667}
+pipeline: draft, no gate             {'number_recall_all': 0.683, 'all_numbers_right': 0.467, 'term_recall_all': 0.434, 'false_abstention_rate': 0, 'correct_declines': '0/1', 'median_seconds': 2.11, 'answerable_shown': '18/18', 'shown_all_numbers': 7, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.683}
+pipeline: old verifier + short fix   {'number_recall_all': 0.51, 'all_numbers_right': 0.312, 'term_recall_all': 0.32, 'false_abstention_rate': 0.167, 'correct_declines': '0/1', 'median_seconds': 4.01, 'answerable_shown': '15/18', 'shown_all_numbers': 5, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.628}
+agent: warm start, no PoolRank       {'number_recall_all': 0.344, 'all_numbers_right': 0.2, 'term_recall_all': 0.272, 'false_abstention_rate': 0.389, 'correct_declines': '1/1', 'median_seconds': 9.4, 'answerable_shown': '11/18', 'shown_all_numbers': 3, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.646}
+agent actions: {'stage1': 19, 'stage2': 10} | status: {'answered': 9, 'abstained': 6, 'answered_after_retry': 4} | mean tool steps: 0.0

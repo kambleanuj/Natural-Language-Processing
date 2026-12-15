@@ -1,0 +1,24 @@
+1/19 Q002 answered               2 steps  30.6s | "Take-Two's GAAP net revenue in Q2 FY2027 was $1.50 billion [1][2][3]. This is a decrease c"
+2/19 Q003 answered               2 steps  37.8s | 'Take-Two reported a GAAP net loss of $54.0 million [1][2][3]. This is an improvement from '
+3/19 Q005 answered               1 steps  20.2s | 'Take-Two expects Net Bookings of $3.35 billion to $3.5 billion for Q3 fiscal 2027 [1]. Gam'
+4/19 Q017 answered               6 steps  51.8s | "Take-Two's principal executive offices are located at 110 West 44th Street (also known as "
+5/19 Q021 answered               2 steps  21.4s | 'Rockstar Games, Inc. is incorporated in Delaware [1][2][3].'
+6/19 Q023 answered               4 steps  38.2s | '2K and Gearbox Software publish Borderlands 4 [1][3][4]. Borderlands 4 was planned for rel'
+7/19 Q026 answered               1 steps  27.3s | 'Initially, GTA 6 was slated to release in 2025 [1]. Then, Rockstar Games announced a relea'
+8/19 Q030 answered_after_retry   5 steps  87.3s | "Take-Two's Net Bookings in the fourth quarter of fiscal year 2025 were $1.58 billion [1][3"
+9/19 Q033 answered_after_retry   4 steps  72.8s | "NBA 2K27 had a successful launch but fell below Take-Two's forecast for the period [1]. Th"
+10/19 Q040 answered_after_retry   4 steps  79.8s | "GTA VI's first-day sales outperformed GTA V's by nearly five times [3]. GTA V achieved sal"
+11/19 Q041 abstained              2 steps  41.7s | 'I cannot answer this reliably from the documents.'
+12/19 Q046 answered               1 steps  23.5s | 'Recurrent consumer spending decreased 5% according to passage, but decreased 9% according '
+13/19 Q049 declined_by_agent      3 steps  28.1s | 'I cannot answer this from the documents. stock price change around Q2 FY2027 report'
+14/19 Q050 answered               1 steps  24.5s | 'Take-Two Interactive reported $3.79 billion in day-one retail sales [1]. The group calls t'
+15/19 Q054 answered               4 steps  50.8s | "Take-Two's Net Bookings grew 17% from Q4 fiscal year 2024 to Q4 fiscal year 2025 [1][2][3]"
+16/19 Q061 abstained              2 steps  37.9s | 'I cannot answer this reliably from the documents.'
+17/19 Q064 abstained              3 steps  57.6s | 'I cannot answer this reliably from the documents.'
+18/19 Q067 abstained              6 steps  83.4s | 'I cannot answer this reliably from the documents.'
+19/19 Q069 abstained              2 steps  60.4s | 'I cannot answer this reliably from the documents.'
+agent                                {'number_recall_all': 0.474, 'all_numbers_right': 0.312, 'term_recall_all': 0.355, 'false_abstention_rate': 0.278, 'correct_declines': '1/1', 'median_seconds': 38.2, 'answerable_shown': '13/18', 'shown_all_numbers': 5, 'shown_no_numbers': 0, 'mean_number_recall_among_shown': 0.689}
+pipeline: TriGate balanced           {'number_recall_all': 0.525, 'all_numbers_right': 0.353, 'term_recall_all': 0.436, 'false_abstention_rate': 0.278, 'correct_declines': '1/1', 'median_seconds': 22.2, 'answerable_shown': '13/18', 'shown_all_numbers': 6, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.743}
+pipeline: draft, no gate             {'number_recall_all': 0.844, 'all_numbers_right': 0.6, 'term_recall_all': 0.595, 'false_abstention_rate': 0, 'correct_declines': '0/1', 'median_seconds': 7.49, 'answerable_shown': '18/18', 'shown_all_numbers': 9, 'shown_no_numbers': 0, 'mean_number_recall_among_shown': 0.844}
+pipeline: old verifier + short fix   {'number_recall_all': 0.627, 'all_numbers_right': 0.412, 'term_recall_all': 0.529, 'false_abstention_rate': 0.222, 'correct_declines': '1/1', 'median_seconds': 16.21, 'answerable_shown': '14/18', 'shown_all_numbers': 7, 'shown_no_numbers': 0, 'mean_number_recall_among_shown': 0.821}
+agent actions: {'search': 33, 'calculate': 5, 'answer': 24, 'read': 12, 'investigate': 4, 'compare': 1, 'decline': 3} | status: {'answered': 10, 'answered_after_retry': 3, 'abstained': 5, 'declined_by_agent': 1} | mean tool steps: 2.89

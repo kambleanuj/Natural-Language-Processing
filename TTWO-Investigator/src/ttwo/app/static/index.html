@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TTWO Investigator</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div id="app" data-theme="paper">
+  <nav class="rail" aria-label="Sections">
+    <div class="logo">TI</div>
+    <button data-go="desk" title="Ask a question"><svg viewBox="0 0 24 24"><path d="M3 10h18M5 10v9M19 10v9M7 5h10v5H7z"/></svg><span>Desk</span></button>
+    <button data-go="case" title="The current case"><svg viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8zM14 3v5h5M9 13h6M9 17h6"/></svg><span>Case</span></button>
+    <button data-go="compare" title="Compare retrieval strategies"><svg viewBox="0 0 24 24"><path d="M4 4h4v16H4zM10 4h4v16h-4zM16 4h4v16h-4z"/></svg><span>Compare</span></button>
+    <button data-go="contra" title="Contradictions"><svg viewBox="0 0 24 24"><path d="M7 4L3 8l4 4M3 8h11M17 12l4 4-4 4M21 16H10"/></svg><span>Contra&shy;dictions</span></button>
+    <button data-go="intake" title="Upload documents"><svg viewBox="0 0 24 24"><path d="M3 13h5l1.5 3h5L16 13h5M3 13l3-8h12l3 8v6H3z"/></svg><span>Intake</span></button>
+    <button data-go="lab" title="Measured results"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 18.5A1.5 1.5 0 0 0 5.8 21h12.4a1.5 1.5 0 0 0 1.3-2.5L14 9V3M7 15h10"/></svg><span>Lab</span></button>
+    <div class="grow"></div>
+    <button class="kbd" data-go="desk" title="Open the question line (Cmd/Ctrl+K)">⌘K</button>
+  </nav>
+  <div class="main">
+    <header class="top">
+      <div class="brand"><span class="name">TTWO Investigator</span><span class="sub">The Evidence Desk</span></div>
+      <span class="caseno" id="caseno"></span>
+      <div class="grow"></div>
+      <div class="seg" role="group" aria-label="View">
+        <button id="m-brief" aria-pressed="true">Briefing</button><button id="m-analyst" aria-pressed="false">Analyst</button>
+      </div>
+      <button class="ghost" id="theme">Night</button>
+      <span class="stamp-snap" id="snap"></span>
+    </header>
+    <div class="strip" id="strip"></div>
+    <main id="view"></main>
+  </div>
+  <div id="drawer-wrap"></div>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

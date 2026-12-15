@@ -1,0 +1,920 @@
+{
+ "tag": "nonatural_s3",
+ "config": {
+  "tag": "nonatural_s3",
+  "tags": true,
+  "canon": true,
+  "natural": false,
+  "alpha": 0.5,
+  "beta": 0.2,
+  "margin": 1.0,
+  "smooth": 0.1,
+  "epochs": 4,
+  "groups_per_batch": 3,
+  "lr": 3e-05,
+  "max_len": 192,
+  "seed": 3,
+  "zero_shot": false,
+  "save": false
+ },
+ "device": "mps",
+ "n_train": 4108,
+ "n_heldout": 407,
+ "data_stats": {
+  "seed": 20261212,
+  "holdout_periods": [
+   "Q3 FY2025"
+  ],
+  "anchors": 739,
+  "train_anchors": 672,
+  "excluded_blind_or_draft_sentences": 145,
+  "train": 4527,
+  "heldout": 407,
+  "train_labels": {
+   "consistent": 465,
+   "contradiction": 653,
+   "different_period": 1091,
+   "terminology": 444,
+   "different_scope": 530,
+   "different_entity": 672,
+   "unrelated": 672
+  },
+  "heldout_labels": {
+   "consistent": 42,
+   "contradiction": 65,
+   "different_period": 67,
+   "terminology": 45,
+   "different_scope": 54,
+   "different_entity": 67,
+   "unrelated": 67
+  },
+  "train_kinds": {
+   "consistent/edit": 230,
+   "contradiction/edit": 424,
+   "different_period/edit": 437,
+   "terminology/edit": 282,
+   "different_scope/edit": 295,
+   "different_entity/edit": 437,
+   "unrelated/edit": 672,
+   "different_period/natural": 419,
+   "consistent/claim": 235,
+   "contradiction/claim": 229,
+   "different_period/claim": 235,
+   "different_scope/claim": 235,
+   "different_entity/claim": 235,
+   "terminology/claim": 162
+  }
+ },
+ "log": [
+  {
+   "epoch": 1,
+   "ce": 1.4989,
+   "margin": 0.1026,
+   "period": 0.0804,
+   "heldout_acc": 0.784,
+   "sec": 115
+  },
+  {
+   "epoch": 2,
+   "ce": 0.8025,
+   "margin": 0.0184,
+   "period": 0.0302,
+   "heldout_acc": 0.943,
+   "sec": 231
+  },
+  {
+   "epoch": 3,
+   "ce": 0.5787,
+   "margin": 0.0167,
+   "period": 0.0161,
+   "heldout_acc": 0.983,
+   "sec": 347
+  },
+  {
+   "epoch": 4,
+   "ce": 0.5167,
+   "margin": 0.0105,
+   "period": 0.0147,
+   "heldout_acc": 0.983,
+   "sec": 461
+  }
+ ],
+ "train_seconds": 461.1,
+ "eval": {
+  "heldout": {
+   "rules": {
+    "n": 407,
+    "accuracy": 0.715,
+    "macro_f1": 0.691,
+    "f1": {
+     "consistent": 0.659,
+     "contradiction": 0.819,
+     "different_entity": 0.954,
+     "different_period": 0.564,
+     "different_scope": 0.712,
+     "terminology": 0.968,
+     "unrelated": 0.162
+    },
+    "contradiction_P": 0.747,
+    "contradiction_R": 0.908,
+    "lookalike_called_contradiction": 0.052,
+    "confusion": {
+     "consistent->consistent": 28,
+     "contradiction->contradiction": 59,
+     "different_period->contradiction": 10,
+     "terminology->terminology": 45,
+     "different_scope->different_scope": 47,
+     "different_entity->different_entity": 62,
+     "unrelated->different_period": 45,
+     "different_period->different_period": 44,
+     "unrelated->terminology": 3,
+     "consistent->contradiction": 8,
+     "unrelated->unrelated": 6,
+     "consistent->different_scope": 5,
+     "different_period->different_scope": 5,
+     "different_entity->different_scope": 5,
+     "unrelated->different_scope": 12,
+     "contradiction->different_scope": 4,
+     "different_period->consistent": 8,
+     "consistent->unrelated": 1,
+     "different_scope->consistent": 5,
+     "different_scope->contradiction": 2,
+     "contradiction->consistent": 2,
+     "unrelated->different_entity": 1
+    }
+   },
+   "model": {
+    "n": 407,
+    "accuracy": 0.983,
+    "macro_f1": 0.981,
+    "f1": {
+     "consistent": 0.943,
+     "contradiction": 0.984,
+     "different_entity": 1.0,
+     "different_period": 0.971,
+     "different_scope": 0.971,
+     "terminology": 1.0,
+     "unrelated": 1.0
+    },
+    "contradiction_P": 1.0,
+    "contradiction_R": 0.969,
+    "lookalike_called_contradiction": 0.0,
+    "confusion": {
+     "consistent->consistent": 41,
+     "contradiction->contradiction": 63,
+     "different_period->different_period": 66,
+     "terminology->terminology": 45,
+     "different_scope->different_scope": 51,
+     "different_entity->different_entity": 67,
+     "unrelated->unrelated": 67,
+     "different_period->consistent": 1,
+     "different_scope->consistent": 2,
+     "contradiction->consistent": 1,
+     "consistent->different_period": 1,
+     "contradiction->different_period": 1,
+     "different_scope->different_period": 1
+    }
+   },
+   "rules_then_model": {
+    "n": 407,
+    "accuracy": 0.717,
+    "macro_f1": 0.694,
+    "f1": {
+     "consistent": 0.674,
+     "contradiction": 0.819,
+     "different_entity": 0.954,
+     "different_period": 0.564,
+     "different_scope": 0.712,
+     "terminology": 0.968,
+     "unrelated": 0.164
+    },
+    "contradiction_P": 0.747,
+    "contradiction_R": 0.908,
+    "lookalike_called_contradiction": 0.052,
+    "confusion": {
+     "consistent->consistent": 29,
+     "contradiction->contradiction": 59,
+     "different_period->contradiction": 10,
+     "terminology->terminology": 45,
+     "different_scope->different_scope": 47,
+     "different_entity->different_entity": 62,
+     "unrelated->different_period": 45,
+     "different_period->different_period": 44,
+     "unrelated->terminology": 3,
+     "consistent->contradiction": 8,
+     "unrelated->unrelated": 6,
+     "consistent->different_scope": 5,
+     "different_period->different_scope": 5,
+     "different_entity->different_scope": 5,
+     "unrelated->different_scope": 12,
+     "contradiction->different_scope": 4,
+     "different_period->consistent": 8,
+     "different_scope->consistent": 5,
+     "different_scope->contradiction": 2,
+     "contradiction->consistent": 2,
+     "unrelated->different_entity": 1
+    }
+   },
+   "model_with_gate": {
+    "n": 407,
+    "accuracy": 0.912,
+    "macro_f1": 0.908,
+    "f1": {
+     "consistent": 0.739,
+     "contradiction": 0.851,
+     "different_entity": 1.0,
+     "different_period": 0.845,
+     "different_scope": 0.92,
+     "terminology": 1.0,
+     "unrelated": 1.0
+    },
+    "contradiction_P": 0.759,
+    "contradiction_R": 0.969,
+    "lookalike_called_contradiction": 0.052,
+    "confusion": {
+     "consistent->consistent": 34,
+     "contradiction->contradiction": 63,
+     "different_period->contradiction": 10,
+     "terminology->terminology": 45,
+     "different_scope->different_scope": 46,
+     "different_entity->different_entity": 67,
+     "unrelated->unrelated": 67,
+     "different_period->different_period": 49,
+     "consistent->contradiction": 8,
+     "different_period->consistent": 8,
+     "different_scope->consistent": 6,
+     "different_scope->contradiction": 2,
+     "contradiction->consistent": 2
+    }
+   },
+   "rows": null
+  },
+  "draft21": {
+   "rules": {
+    "n": 21,
+    "accuracy": 0.857,
+    "macro_f1": 0.94,
+    "f1": {
+     "consistent": 0.75,
+     "contradiction": 0.889,
+     "different_entity": 1.0,
+     "different_period": 1.0,
+     "different_scope": 1.0,
+     "terminology": 1.0,
+     "unrelated": 0.0
+    },
+    "contradiction_P": 1.0,
+    "contradiction_R": 0.8,
+    "lookalike_called_contradiction": 0.0,
+    "confusion": {
+     "contradiction->unrelated": 1,
+     "contradiction->contradiction": 4,
+     "consistent->consistent": 3,
+     "terminology->terminology": 3,
+     "consistent->unrelated": 2,
+     "different_scope->different_scope": 3,
+     "different_period->different_period": 3,
+     "different_entity->different_entity": 2
+    }
+   },
+   "model": {
+    "n": 21,
+    "accuracy": 0.333,
+    "macro_f1": 0.333,
+    "f1": {
+     "consistent": 0.333,
+     "contradiction": 0.5,
+     "different_entity": 0.0,
+     "different_period": 0.0,
+     "different_scope": 0.5,
+     "terminology": 0.667,
+     "unrelated": 0.0
+    },
+    "contradiction_P": 0.667,
+    "contradiction_R": 0.4,
+    "lookalike_called_contradiction": 0.091,
+    "confusion": {
+     "contradiction->different_period": 3,
+     "consistent->different_period": 2,
+     "terminology->terminology": 3,
+     "different_scope->different_scope": 1,
+     "different_scope->unrelated": 2,
+     "different_period->contradiction": 1,
+     "different_entity->unrelated": 2,
+     "different_period->terminology": 2,
+     "consistent->consistent": 1,
+     "contradiction->contradiction": 2,
+     "consistent->unrelated": 1,
+     "consistent->terminology": 1
+    }
+   },
+   "rules_then_model": {
+    "n": 21,
+    "accuracy": 0.857,
+    "macro_f1": 0.898,
+    "f1": {
+     "consistent": 0.75,
+     "contradiction": 0.889,
+     "different_entity": 1.0,
+     "different_period": 0.75,
+     "different_scope": 1.0,
+     "terminology": 1.0,
+     "unrelated": 0.0
+    },
+    "contradiction_P": 1.0,
+    "contradiction_R": 0.8,
+    "lookalike_called_contradiction": 0.0,
+    "confusion": {
+     "contradiction->different_period": 1,
+     "contradiction->contradiction": 4,
+     "consistent->consistent": 3,
+     "terminology->terminology": 3,
+     "consistent->different_period": 1,
+     "different_scope->different_scope": 3,
+     "different_period->different_period": 3,
+     "different_entity->different_entity": 2,
+     "consistent->unrelated": 1
+    }
+   },
+   "model_with_gate": {
+    "n": 21,
+    "accuracy": 0.524,
+    "macro_f1": 0.467,
+    "f1": {
+     "consistent": 0.75,
+     "contradiction": 0.8,
+     "different_entity": 0.0,
+     "different_period": 0.0,
+     "different_scope": 0.5,
+     "terminology": 0.75,
+     "unrelated": 0.0
+    },
+    "contradiction_P": 0.8,
+    "contradiction_R": 0.8,
+    "lookalike_called_contradiction": 0.091,
+    "confusion": {
+     "contradiction->different_period": 1,
+     "contradiction->contradiction": 4,
+     "consistent->consistent": 3,
+     "terminology->terminology": 3,
+     "consistent->different_period": 1,
+     "different_scope->different_scope": 1,
+     "different_scope->unrelated": 2,
+     "different_period->contradiction": 1,
+     "different_entity->unrelated": 2,
+     "different_period->terminology": 2,
+     "consistent->unrelated": 1
+    }
+   },
+   "rows": [
+    {
+     "gold": "contradiction",
+     "rule": "unrelated",
+     "model": "different_period"
+    },
+    {
+     "gold": "contradiction",
+     "rule": "contradiction",
+     "model": "different_period"
+    },
+    {
+     "gold": "consistent",
+     "rule": "consistent",
+     "model": "different_period"
+    },
+    {
+     "gold": "contradiction",
+     "rule": "contradiction",
+     "model": "different_period"
+    },
+    {
+     "gold": "terminology",
+     "rule": "terminology",
+     "model": "terminology"
+    },
+    {
+     "gold": "consistent",
+     "rule": "unrelated",
+     "model": "different_period"
+    },
+    {
+     "gold": "different_scope",
+     "rule": "different_scope",
+     "model": "different_scope"
+    },
+    {
+     "gold": "different_scope",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_period",
+     "model": "contradiction"
+    },
+    {
+     "gold": "terminology",
+     "rule": "terminology",
+     "model": "terminology"
+    },
+    {
+     "gold": "different_entity",
+     "rule": "different_entity",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_entity",
+     "rule": "different_entity",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_period",
+     "model": "terminology"
+    },
+    {
+     "gold": "consistent",
+     "rule": "consistent",
+     "model": "consistent"
+    },
+    {
+     "gold": "contradiction",
+     "rule": "contradiction",
+     "model": "contradiction"
+    },
+    {
+     "gold": "terminology",
+     "rule": "terminology",
+     "model": "terminology"
+    },
+    {
+     "gold": "contradiction",
+     "rule": "contradiction",
+     "model": "contradiction"
+    },
+    {
+     "gold": "different_scope",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_period",
+     "model": "terminology"
+    },
+    {
+     "gold": "consistent",
+     "rule": "unrelated",
+     "model": "unrelated"
+    },
+    {
+     "gold": "consistent",
+     "rule": "consistent",
+     "model": "terminology"
+    }
+   ]
+  },
+  "blind60": {
+   "rules": {
+    "n": 60,
+    "accuracy": 0.083,
+    "macro_f1": 0.042,
+    "f1": {
+     "consistent": 0.0,
+     "contradiction": 0.0,
+     "different_entity": 0.0,
+     "different_period": 0.25,
+     "different_scope": 0.0,
+     "terminology": 0.0,
+     "unrelated": 0.0
+    },
+    "contradiction_P": 0.0,
+    "contradiction_R": null,
+    "lookalike_called_contradiction": 0.108,
+    "confusion": {
+     "different_period->different_scope": 18,
+     "unrelated->terminology": 4,
+     "consistent->different_scope": 9,
+     "unrelated->different_period": 2,
+     "different_period->consistent": 1,
+     "unrelated->different_scope": 3,
+     "different_scope->unrelated": 1,
+     "consistent->terminology": 1,
+     "different_period->different_period": 5,
+     "different_entity->terminology": 1,
+     "different_period->terminology": 4,
+     "different_period->contradiction": 4,
+     "terminology->consistent": 1,
+     "consistent->contradiction": 4,
+     "terminology->different_scope": 1,
+     "different_period->unrelated": 1
+    }
+   },
+   "model": {
+    "n": 60,
+    "accuracy": 0.267,
+    "macro_f1": 0.143,
+    "f1": {
+     "consistent": 0.133,
+     "contradiction": 0.0,
+     "different_entity": 0.0,
+     "different_period": 0.273,
+     "different_scope": 0.0,
+     "terminology": 0.0,
+     "unrelated": 0.45
+    },
+    "contradiction_P": 0.0,
+    "contradiction_R": null,
+    "lookalike_called_contradiction": 0.135,
+    "confusion": {
+     "different_period->contradiction": 5,
+     "unrelated->unrelated": 9,
+     "consistent->different_period": 4,
+     "consistent->terminology": 1,
+     "different_period->unrelated": 16,
+     "consistent->unrelated": 5,
+     "different_period->different_period": 6,
+     "different_scope->unrelated": 1,
+     "consistent->different_scope": 2,
+     "different_entity->terminology": 1,
+     "different_period->terminology": 4,
+     "terminology->different_period": 1,
+     "consistent->contradiction": 1,
+     "different_period->different_scope": 2,
+     "terminology->different_scope": 1,
+     "consistent->consistent": 1
+    }
+   },
+   "rules_then_model": {
+    "n": 60,
+    "accuracy": 0.083,
+    "macro_f1": 0.042,
+    "f1": {
+     "consistent": 0.0,
+     "contradiction": 0.0,
+     "different_entity": 0.0,
+     "different_period": 0.25,
+     "different_scope": 0.0,
+     "terminology": 0.0,
+     "unrelated": 0.0
+    },
+    "contradiction_P": 0.0,
+    "contradiction_R": null,
+    "lookalike_called_contradiction": 0.135,
+    "confusion": {
+     "different_period->different_scope": 18,
+     "unrelated->terminology": 4,
+     "consistent->different_scope": 9,
+     "unrelated->different_period": 2,
+     "different_period->consistent": 1,
+     "unrelated->different_scope": 3,
+     "different_scope->unrelated": 1,
+     "consistent->terminology": 1,
+     "different_period->different_period": 5,
+     "different_entity->terminology": 1,
+     "different_period->terminology": 4,
+     "different_period->contradiction": 5,
+     "terminology->consistent": 1,
+     "consistent->contradiction": 4,
+     "terminology->different_scope": 1
+    }
+   },
+   "model_with_gate": {
+    "n": 60,
+    "accuracy": 0.233,
+    "macro_f1": 0.122,
+    "f1": {
+     "consistent": 0.0,
+     "contradiction": 0.0,
+     "different_entity": 0.0,
+     "different_period": 0.244,
+     "different_scope": 0.0,
+     "terminology": 0.0,
+     "unrelated": 0.486
+    },
+    "contradiction_P": 0.0,
+    "contradiction_R": null,
+    "lookalike_called_contradiction": 0.216,
+    "confusion": {
+     "different_period->contradiction": 8,
+     "unrelated->unrelated": 9,
+     "consistent->different_period": 3,
+     "consistent->terminology": 1,
+     "different_period->unrelated": 15,
+     "consistent->unrelated": 3,
+     "different_period->different_period": 5,
+     "different_period->consistent": 1,
+     "different_scope->unrelated": 1,
+     "consistent->different_scope": 2,
+     "different_entity->terminology": 1,
+     "different_period->terminology": 4,
+     "terminology->consistent": 1,
+     "consistent->contradiction": 5,
+     "terminology->different_scope": 1
+    }
+   },
+   "rows": [
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "contradiction"
+    },
+    {
+     "gold": "unrelated",
+     "rule": "terminology",
+     "model": "unrelated"
+    },
+    {
+     "gold": "consistent",
+     "rule": "different_scope",
+     "model": "different_period"
+    },
+    {
+     "gold": "unrelated",
+     "rule": "different_period",
+     "model": "unrelated"
+    },
+    {
+     "gold": "unrelated",
+     "rule": "terminology",
+     "model": "unrelated"
+    },
+    {
+     "gold": "consistent",
+     "rule": "different_scope",
+     "model": "terminology"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "consistent",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "different_period"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "different_period"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "consistent",
+     "model": "different_period"
+    },
+    {
+     "gold": "unrelated",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_scope",
+     "rule": "unrelated",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "consistent",
+     "rule": "terminology",
+     "model": "different_scope"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "consistent",
+     "rule": "different_scope",
+     "model": "different_period"
+    },
+    {
+     "gold": "consistent",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_period",
+     "model": "different_period"
+    },
+    {
+     "gold": "different_entity",
+     "rule": "terminology",
+     "model": "terminology"
+    },
+    {
+     "gold": "different_period",
+     "rule": "terminology",
+     "model": "terminology"
+    },
+    {
+     "gold": "unrelated",
+     "rule": "terminology",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "contradiction",
+     "model": "unrelated"
+    },
+    {
+     "gold": "unrelated",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_period",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "contradiction"
+    },
+    {
+     "gold": "different_period",
+     "rule": "terminology",
+     "model": "unrelated"
+    },
+    {
+     "gold": "terminology",
+     "rule": "consistent",
+     "model": "different_period"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_period",
+     "model": "unrelated"
+    },
+    {
+     "gold": "consistent",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "consistent",
+     "rule": "different_scope",
+     "model": "different_period"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_period",
+     "model": "different_period"
+    },
+    {
+     "gold": "consistent",
+     "rule": "contradiction",
+     "model": "different_period"
+    },
+    {
+     "gold": "consistent",
+     "rule": "contradiction",
+     "model": "unrelated"
+    },
+    {
+     "gold": "unrelated",
+     "rule": "terminology",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "contradiction",
+     "model": "contradiction"
+    },
+    {
+     "gold": "consistent",
+     "rule": "different_scope",
+     "model": "different_scope"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "contradiction"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "consistent",
+     "rule": "different_scope",
+     "model": "contradiction"
+    },
+    {
+     "gold": "consistent",
+     "rule": "contradiction",
+     "model": "unrelated"
+    },
+    {
+     "gold": "unrelated",
+     "rule": "different_period",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_period",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "terminology",
+     "model": "terminology"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "terminology"
+    },
+    {
+     "gold": "unrelated",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "terminology",
+     "model": "terminology"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "contradiction",
+     "model": "different_scope"
+    },
+    {
+     "gold": "terminology",
+     "rule": "different_scope",
+     "model": "different_scope"
+    },
+    {
+     "gold": "different_period",
+     "rule": "unrelated",
+     "model": "contradiction"
+    },
+    {
+     "gold": "consistent",
+     "rule": "contradiction",
+     "model": "consistent"
+    },
+    {
+     "gold": "different_period",
+     "rule": "contradiction",
+     "model": "different_scope"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "unrelated"
+    },
+    {
+     "gold": "different_period",
+     "rule": "different_scope",
+     "model": "different_period"
+    }
+   ]
+  }
+ }
+}

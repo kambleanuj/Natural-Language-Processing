@@ -1,0 +1,203 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 15348.78it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 12213.66it/s]
+1/160 B0003 qa          fixed R pool R accept   21.1s (21s avg)
+2/160 B0010 un_company  fixed - pool - abstain   5.4s (13s avg)
+3/160 B0014 un_removed  fixed - pool - abstain  20.1s (16s avg)
+4/160 B0015 un_future   fixed - pool - abstain   6.1s (13s avg)
+5/160 B0022 un_company  fixed - pool - abstain   8.1s (12s avg)
+6/160 B0027 un_past     fixed - pool - abstain   8.5s (12s avg)
+7/160 B0028 un_past     fixed - pool - abstain   5.4s (11s avg)
+8/160 B0031 un_company  fixed - pool - abstain   8.6s (10s avg)
+9/160 B0035 un_future   fixed - pool - abstain   7.6s (10s avg)
+10/160 B0041 xbrl        fixed - pool R accept   17.8s (11s avg)
+11/160 B0046 un_future   fixed - pool - abstain   6.9s (11s avg)
+12/160 B0052 xbrl        fixed - pool - abstain  12.2s (11s avg)
+13/160 B0053 un_removed  fixed R pool - abstain   8.0s (11s avg)
+14/160 B0056 xbrl        fixed - pool R abstain  16.0s (11s avg)
+15/160 B0061 xbrl        fixed - pool R accept   16.9s (11s avg)
+16/160 B0063 un_company  fixed - pool - abstain   5.4s (11s avg)
+17/160 B0065 un_future   fixed - pool - abstain   6.8s (11s avg)
+18/160 B0070 xbrl        fixed - pool - abstain  14.4s (11s avg)
+19/160 B0073 xbrl        fixed R pool R accept   17.0s (11s avg)
+20/160 B0076 qa          fixed - pool - abstain   5.2s (11s avg)
+21/160 B0078 un_past     fixed - pool - abstain   7.5s (11s avg)
+22/160 B0080 un_future   fixed - pool - abstain   8.5s (11s avg)
+23/160 B0082 un_removed  fixed - pool - abstain  16.7s (11s avg)
+24/160 B0085 un_past     fixed - pool - abstain  13.0s (11s avg)
+25/160 B0090 xbrl        fixed - pool - abstain   7.0s (11s avg)
+26/160 B0098 xbrl        fixed - pool R accept   17.9s (11s avg)
+27/160 B0100 un_removed  fixed - pool - accept   17.5s (11s avg)
+28/160 B0101 xbrl        fixed R pool R accept   25.3s (12s avg)
+29/160 B0120 un_removed  fixed - pool - abstain   9.1s (12s avg)
+30/160 B0121 un_company  fixed - pool - abstain   7.3s (12s avg)
+31/160 B0130 un_future   fixed - pool - abstain   6.9s (12s avg)
+32/160 B0137 xbrl        fixed - pool R accept   15.1s (12s avg)
+33/160 B0140 un_future   fixed - pool - abstain   9.4s (12s avg)
+34/160 B0145 un_future   fixed - pool - abstain   8.7s (11s avg)
+35/160 B0152 un_company  fixed - pool - abstain   7.5s (11s avg)
+36/160 B0154 xbrl        fixed - pool - abstain   6.9s (11s avg)
+37/160 B0155 un_removed  fixed - pool - abstain  17.7s (11s avg)
+38/160 B0164 un_removed  fixed - pool - abstain  14.0s (11s avg)
+39/160 B0165 xbrl        fixed - pool R accept   17.8s (12s avg)
+40/160 B0167 un_future   fixed - pool - abstain   7.2s (12s avg)
+41/160 B0168 qa          fixed R pool R accept   12.4s (12s avg)
+42/160 B0173 un_company  fixed - pool - abstain  22.4s (12s avg)
+43/160 B0177 xbrl        fixed - pool R accept   15.2s (12s avg)
+44/160 B0178 un_past     fixed - pool - abstain  22.1s (12s avg)
+45/160 B0185 un_past     fixed - pool - abstain   5.8s (12s avg)
+46/160 B0189 un_company  fixed - pool - abstain   7.8s (12s avg)
+47/160 B0193 un_past     fixed - pool - abstain   8.3s (12s avg)
+48/160 B0207 qa          fixed - pool - abstain   9.5s (12s avg)
+49/160 B0208 xbrl        fixed - pool R accept   21.1s (12s avg)
+50/160 B0209 xbrl        fixed - pool - abstain  17.8s (12s avg)
+51/160 B0212 un_company  fixed - pool - abstain   7.2s (12s avg)
+52/160 B0215 xbrl        fixed R pool R accept   21.1s (12s avg)
+53/160 B0220 un_future   fixed - pool - abstain  32.4s (13s avg)
+54/160 B0228 xbrl        fixed - pool - abstain  20.1s (13s avg)
+55/160 B0229 xbrl        fixed R pool R accept   20.5s (13s avg)
+56/160 B0230 xbrl        fixed - pool - abstain  18.3s (13s avg)
+57/160 B0234 xbrl        fixed - pool R accept   21.2s (13s avg)
+58/160 B0235 xbrl        fixed - pool - abstain  16.4s (13s avg)
+59/160 B0236 xbrl        fixed - pool - abstain  16.4s (13s avg)
+60/160 B0243 un_removed  fixed - pool - abstain   9.2s (13s avg)
+61/160 B0246 xbrl        fixed - pool - abstain  12.0s (13s avg)
+62/160 B0251 un_company  fixed - pool - abstain   6.2s (13s avg)
+63/160 B0254 un_company  fixed - pool - abstain   5.4s (13s avg)
+64/160 B0262 xbrl        fixed - pool - abstain  14.0s (13s avg)
+65/160 B0268 un_removed  fixed - pool - abstain  18.7s (13s avg)
+66/160 B0270 xbrl        fixed - pool R accept   16.2s (13s avg)
+67/160 B0279 xbrl        fixed R pool - accept   15.8s (13s avg)
+68/160 B0291 un_future   fixed - pool - abstain   8.7s (13s avg)
+69/160 B0294 un_past     fixed - pool - abstain   7.2s (13s avg)
+70/160 B0296 un_company  fixed - pool - abstain   5.3s (13s avg)
+71/160 B0300 xbrl        fixed - pool R accept   18.6s (13s avg)
+72/160 B0303 xbrl        fixed - pool - abstain   7.1s (13s avg)
+73/160 B0304 xbrl        fixed - pool - abstain  15.9s (13s avg)
+74/160 B0322 un_removed  fixed - pool - accept   18.5s (13s avg)
+75/160 B0327 qa          fixed - pool R accept   15.7s (13s avg)
+76/160 B0329 qa          fixed - pool - abstain  11.2s (13s avg)
+77/160 B0330 xbrl        fixed - pool - abstain   8.3s (13s avg)
+78/160 B0332 xbrl        fixed - pool R accept   18.5s (13s avg)
+79/160 B0337 xbrl        fixed - pool - abstain  16.1s (13s avg)
+80/160 B0338 xbrl        fixed R pool - abstain  18.3s (13s avg)
+81/160 B0344 un_company  fixed - pool - abstain   8.7s (13s avg)
+82/160 B0345 xbrl        fixed R pool R accept   14.5s (13s avg)
+83/160 B0349 xbrl        fixed - pool R accept   16.1s (13s avg)
+84/160 B0352 un_future   fixed - pool - abstain  15.0s (13s avg)
+85/160 B0353 qa          fixed R pool R accept   13.5s (13s avg)
+86/160 B0354 un_company  fixed - pool - abstain   7.9s (13s avg)
+87/160 B0355 xbrl        fixed R pool R accept   22.7s (13s avg)
+88/160 B0357 qa          fixed - pool - abstain  13.4s (13s avg)
+89/160 B0359 un_past     fixed - pool - abstain   7.9s (13s avg)
+90/160 B0362 un_company  fixed - pool - abstain   6.6s (13s avg)
+91/160 B0363 xbrl        fixed - pool - abstain  17.0s (13s avg)
+92/160 B0366 xbrl        fixed R pool R accept   17.4s (13s avg)
+93/160 B0368 xbrl        fixed - pool R accept   19.4s (13s avg)
+94/160 B0371 xbrl        fixed - pool - abstain   8.6s (13s avg)
+95/160 B0373 xbrl        fixed R pool R accept   16.3s (13s avg)
+96/160 B0374 xbrl        fixed - pool - abstain  18.4s (13s avg)
+97/160 B0379 un_past     fixed - pool - abstain   7.5s (13s avg)
+98/160 B0380 xbrl        fixed R pool - accept   18.2s (13s avg)
+99/160 B0383 un_future   fixed - pool - abstain   7.3s (13s avg)
+100/160 B0384 un_removed  fixed - pool - abstain   6.8s (13s avg)
+101/160 B0386 xbrl        fixed R pool R accept   21.1s (13s avg)
+102/160 B0389 un_company  fixed - pool - abstain   6.1s (13s avg)
+103/160 B0390 xbrl        fixed R pool - accept   21.9s (13s avg)
+104/160 B0393 xbrl        fixed - pool - abstain   6.8s (13s avg)
+105/160 B0394 un_company  fixed - pool - abstain   5.4s (13s avg)
+106/160 B0403 un_removed  fixed - pool - abstain  22.2s (13s avg)
+107/160 B0407 un_company  fixed - pool - abstain   5.5s (13s avg)
+108/160 B0408 un_future   fixed - pool - abstain   7.4s (13s avg)
+109/160 B1000 un_future   fixed - pool - abstain   5.8s (13s avg)
+110/160 B1004 xbrl        fixed - pool - abstain  11.6s (13s avg)
+111/160 B1006 un_removed  fixed - pool - abstain  18.4s (13s avg)
+112/160 B1016 un_future   fixed - pool - abstain   8.6s (13s avg)
+113/160 B1020 un_company  fixed - pool - abstain   6.2s (13s avg)
+114/160 B1021 xbrl        fixed - pool - accept   23.9s (13s avg)
+115/160 B1029 un_future   fixed - pool - abstain   7.6s (13s avg)
+116/160 B1031 xbrl        fixed - pool R accept   17.2s (13s avg)
+117/160 B1034 un_removed  fixed - pool - abstain  15.8s (13s avg)
+118/160 B1035 xbrl        fixed - pool - abstain   7.8s (13s avg)
+119/160 B1037 xbrl        fixed - pool - abstain  19.4s (13s avg)
+120/160 B1041 un_company  fixed - pool - abstain   6.4s (13s avg)
+121/160 B1042 xbrl        fixed R pool R accept   17.0s (13s avg)
+122/160 B1044 xbrl        fixed - pool R abstain  22.6s (13s avg)
+123/160 B1048 un_past     fixed - pool - abstain   8.0s (13s avg)
+124/160 B1050 xbrl        fixed - pool R accept   17.9s (13s avg)
+125/160 B1052 xbrl        fixed R pool R abstain  21.4s (13s avg)
+126/160 B1055 un_removed  fixed - pool - accept   13.3s (13s avg)
+127/160 B1057 un_company  fixed - pool - abstain   5.8s (13s avg)
+128/160 B1063 xbrl        fixed - pool R accept   16.4s (13s avg)
+129/160 B1065 xbrl        fixed - pool R accept   16.7s (13s avg)
+130/160 B1066 xbrl        fixed R pool R accept   16.8s (13s avg)
+131/160 B1067 un_company  fixed - pool - abstain   7.5s (13s avg)
+132/160 B1072 un_removed  fixed - pool - abstain  17.9s (13s avg)
+133/160 B1076 un_company  fixed - pool - abstain   8.4s (13s avg)
+134/160 B1079 un_removed  fixed - pool - abstain  13.5s (13s avg)
+135/160 B1084 un_future   fixed - pool - abstain  10.8s (13s avg)
+136/160 B1085 xbrl        fixed R pool R accept   17.9s (13s avg)
+137/160 B1088 un_removed  fixed - pool - abstain  17.8s (13s avg)
+138/160 B1089 un_company  fixed - pool - abstain   6.8s (13s avg)
+139/160 B1090 un_company  fixed - pool - abstain   5.8s (13s avg)
+140/160 B1092 un_future   fixed - pool - abstain   7.9s (13s avg)
+141/160 B1094 xbrl        fixed - pool R accept   17.9s (13s avg)
+142/160 B1095 xbrl        fixed - pool - accept   19.0s (13s avg)
+143/160 B1097 un_company  fixed - pool - abstain   7.2s (13s avg)
+144/160 B1103 xbrl        fixed R pool R abstain  21.7s (13s avg)
+145/160 B1116 xbrl        fixed - pool - abstain   7.0s (13s avg)
+146/160 B1121 xbrl        fixed - pool - abstain  15.8s (13s avg)
+147/160 B1123 xbrl        fixed - pool - abstain  20.1s (13s avg)
+148/160 B1135 xbrl        fixed - pool R accept   15.9s (13s avg)
+149/160 B1136 un_future   fixed - pool - abstain   9.7s (13s avg)
+150/160 B1137 un_company  fixed - pool - abstain   7.5s (13s avg)
+151/160 B1140 xbrl        fixed - pool R accept   16.6s (13s avg)
+152/160 B1146 xbrl        fixed - pool - abstain  14.2s (13s avg)
+153/160 B1148 xbrl        fixed - pool R accept   16.4s (13s avg)
+154/160 B1157 xbrl        fixed R pool R accept   17.2s (13s avg)
+155/160 B1159 xbrl        fixed - pool R accept   18.0s (13s avg)
+156/160 B1164 un_future   fixed - pool - abstain   6.5s (13s avg)
+157/160 B1166 xbrl        fixed - pool - abstain  15.8s (13s avg)
+158/160 B1168 xbrl        fixed R pool - accept   16.9s (13s avg)
+159/160 B1169 xbrl        fixed R pool R accept   18.3s (13s avg)
+160/160 B1171 un_future   fixed - pool - abstain   9.9s (13s avg)
+{
+ "label": "bank (automatic labels), NOT the evaluation questions",
+ "llm": "gemma3:12b",
+ "answerable": 82,
+ "unanswerable": 78,
+ "draft_correct": {
+  "fixed_second_search": 0.293,
+  "agent": 0.146,
+  "poolrank_second_stage": 0.537
+ },
+ "draft_gain_poolrank_minus_fixed": 0.244,
+ "draft_gain_ci95": [
+  0.122,
+  0.366
+ ],
+ "draft_pairs": {
+  "fixed R / pool R": 19,
+  "fixed - / pool R": 25,
+  "fixed - / pool -": 33,
+  "fixed R / pool -": 5
+ },
+ "shown_and_correct": {
+  "fixed_second_search": 0.268,
+  "agent": 0.122,
+  "poolrank_second_stage": 0.488
+ },
+ "shown_and_correct_gain_ci95": [
+  0.098,
+  0.341
+ ],
+ "shown_but_wrong (answerable)": {
+  "fixed_second_search": 4,
+  "poolrank_second_stage": 6
+ },
+ "unanswerable_declined": {
+  "fixed_second_search": 0.974,
+  "agent": 1.0,
+  "poolrank_second_stage": 0.962
+ },
+ "median_seconds_poolrank_stage": 14.0
+}

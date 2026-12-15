@@ -1,0 +1,1168 @@
+{
+ "label": "calibration bank (automatic labels), NOT the test set",
+ "llm": "gemma3:12b@b92b218582c5",
+ "n": 586,
+ "strata": {
+  "fact": {
+   "n": 1,
+   "stage1_ok": 0.0
+  },
+  "qa": {
+   "n": 64,
+   "stage1_ok": 0.641
+  },
+  "un_company": {
+   "n": 47,
+   "stage1_ok": 0.0
+  },
+  "un_future": {
+   "n": 50,
+   "stage1_ok": 0.0
+  },
+  "un_past": {
+   "n": 52,
+   "stage1_ok": 0.0
+  },
+  "un_removed": {
+   "n": 54,
+   "stage1_ok": 0.13
+  },
+  "xbrl": {
+   "n": 318,
+   "stage1_ok": 0.425
+  }
+ },
+ "drafts": {
+  "stage1_correct_answerable": 0.46,
+  "stage2_correct_answerable": 0.509,
+  "either_stage": 0.619,
+  "stage1_insufficient_answerable": 0.227,
+  "unanswerable_model_declines_s1": 0.783
+ },
+ "alpha": 0.1,
+ "delta": 0.1,
+ "splits": 200,
+ "policies": {
+  "answer everything (no gate)": {
+   "shown": {
+    "mean": 0.591,
+    "p5": 0.489,
+    "p95": 0.68
+   },
+   "error_shown": {
+    "mean": 0.467,
+    "p5": 0.325,
+    "p95": 0.591
+   },
+   "correct_answerable": {
+    "mean": 0.45,
+    "p5": 0.311,
+    "p95": 0.586
+   },
+   "wrong_answerable": {
+    "mean": 0.317,
+    "p5": 0.2,
+    "p95": 0.415
+   },
+   "unans_declined": {
+    "mean": 0.775,
+    "p5": 0.687,
+    "p95": 0.872
+   },
+   "retry": {
+    "mean": 0.0,
+    "p5": 0.0,
+    "p95": 0.0
+   }
+  },
+  "old verifier": {
+   "shown": {
+    "mean": 0.369,
+    "p5": 0.261,
+    "p95": 0.468
+   },
+   "error_shown": {
+    "mean": 0.425,
+    "p5": 0.263,
+    "p95": 0.585
+   },
+   "correct_answerable": {
+    "mean": 0.305,
+    "p5": 0.188,
+    "p95": 0.427
+   },
+   "wrong_answerable": {
+    "mean": 0.182,
+    "p5": 0.074,
+    "p95": 0.292
+   },
+   "unans_declined": {
+    "mean": 0.873,
+    "p5": 0.81,
+    "p95": 0.95
+   },
+   "retry": {
+    "mean": 0.74,
+    "p5": 0.656,
+    "p95": 0.835
+   }
+  },
+  "old verifier + short-answer fix": {
+   "shown": {
+    "mean": 0.371,
+    "p5": 0.261,
+    "p95": 0.469
+   },
+   "error_shown": {
+    "mean": 0.427,
+    "p5": 0.264,
+    "p95": 0.585
+   },
+   "correct_answerable": {
+    "mean": 0.305,
+    "p5": 0.188,
+    "p95": 0.427
+   },
+   "wrong_answerable": {
+    "mean": 0.182,
+    "p5": 0.074,
+    "p95": 0.292
+   },
+   "unans_declined": {
+    "mean": 0.869,
+    "p5": 0.792,
+    "p95": 0.95
+   },
+   "retry": {
+    "mean": 0.738,
+    "p5": 0.656,
+    "p95": 0.835
+   }
+  },
+  "NLI only": {
+   "shown": {
+    "mean": 0.214,
+    "p5": 0.152,
+    "p95": 0.286
+   },
+   "error_shown": {
+    "mean": 0.42,
+    "p5": 0.25,
+    "p95": 0.629
+   },
+   "correct_answerable": {
+    "mean": 0.175,
+    "p5": 0.109,
+    "p95": 0.261
+   },
+   "wrong_answerable": {
+    "mean": 0.113,
+    "p5": 0.055,
+    "p95": 0.2
+   },
+   "unans_declined": {
+    "mean": 0.94,
+    "p5": 0.889,
+    "p95": 0.979
+   },
+   "retry": {
+    "mean": 0.851,
+    "p5": 0.792,
+    "p95": 0.896
+   }
+  },
+  "LLM self-check only": {
+   "shown": {
+    "mean": 0.607,
+    "p5": 0.543,
+    "p95": 0.662
+   },
+   "error_shown": {
+    "mean": 0.414,
+    "p5": 0.308,
+    "p95": 0.533
+   },
+   "correct_answerable": {
+    "mean": 0.511,
+    "p5": 0.389,
+    "p95": 0.625
+   },
+   "wrong_answerable": {
+    "mean": 0.305,
+    "p5": 0.219,
+    "p95": 0.402
+   },
+   "unans_declined": {
+    "mean": 0.824,
+    "p5": 0.75,
+    "p95": 0.895
+   },
+   "retry": {
+    "mean": 0.574,
+    "p5": 0.496,
+    "p95": 0.667
+   }
+  },
+  "rules AND self-check": {
+   "shown": {
+    "mean": 0.309,
+    "p5": 0.218,
+    "p95": 0.387
+   },
+   "error_shown": {
+    "mean": 0.315,
+    "p5": 0.155,
+    "p95": 0.47
+   },
+   "correct_answerable": {
+    "mean": 0.305,
+    "p5": 0.202,
+    "p95": 0.411
+   },
+   "wrong_answerable": {
+    "mean": 0.106,
+    "p5": 0.034,
+    "p95": 0.198
+   },
+   "unans_declined": {
+    "mean": 0.899,
+    "p5": 0.838,
+    "p95": 0.972
+   },
+   "retry": {
+    "mean": 0.801,
+    "p5": 0.726,
+    "p95": 0.879
+   }
+  },
+  "rules OR self-check": {
+   "shown": {
+    "mean": 0.651,
+    "p5": 0.578,
+    "p95": 0.71
+   },
+   "error_shown": {
+    "mean": 0.468,
+    "p5": 0.34,
+    "p95": 0.589
+   },
+   "correct_answerable": {
+    "mean": 0.497,
+    "p5": 0.37,
+    "p95": 0.63
+   },
+   "wrong_answerable": {
+    "mean": 0.371,
+    "p5": 0.247,
+    "p95": 0.482
+   },
+   "unans_declined": {
+    "mean": 0.794,
+    "p5": 0.711,
+    "p95": 0.875
+   },
+   "retry": {
+    "mean": 0.512,
+    "p5": 0.429,
+    "p95": 0.601
+   }
+  },
+  "answer-level self-check": {
+   "shown": {
+    "mean": 0.638,
+    "p5": 0.567,
+    "p95": 0.704
+   },
+   "error_shown": {
+    "mean": 0.437,
+    "p5": 0.325,
+    "p95": 0.547
+   },
+   "correct_answerable": {
+    "mean": 0.517,
+    "p5": 0.395,
+    "p95": 0.634
+   },
+   "wrong_answerable": {
+    "mean": 0.328,
+    "p5": 0.239,
+    "p95": 0.414
+   },
+   "unans_declined": {
+    "mean": 0.788,
+    "p5": 0.7,
+    "p95": 0.87
+   },
+   "retry": {
+    "mean": 0.524,
+    "p5": 0.445,
+    "p95": 0.607
+   }
+  },
+  "all three agree": {
+   "shown": {
+    "mean": 0.28,
+    "p5": 0.2,
+    "p95": 0.351
+   },
+   "error_shown": {
+    "mean": 0.269,
+    "p5": 0.119,
+    "p95": 0.429
+   },
+   "correct_answerable": {
+    "mean": 0.296,
+    "p5": 0.196,
+    "p95": 0.394
+   },
+   "wrong_answerable": {
+    "mean": 0.084,
+    "p5": 0.025,
+    "p95": 0.154
+   },
+   "unans_declined": {
+    "mean": 0.924,
+    "p5": 0.864,
+    "p95": 0.976
+   },
+   "retry": {
+    "mean": 0.818,
+    "p5": 0.754,
+    "p95": 0.886
+   }
+  },
+  "TriGate": {
+   "shown": {
+    "mean": 0.091,
+    "p5": 0.0,
+    "p95": 0.336
+   },
+   "error_shown": {
+    "mean": 0.082,
+    "p5": 0.0,
+    "p95": 0.239
+   },
+   "correct_answerable": {
+    "mean": 0.121,
+    "p5": 0.0,
+    "p95": 0.434
+   },
+   "wrong_answerable": {
+    "mean": 0.011,
+    "p5": 0.0,
+    "p95": 0.055
+   },
+   "unans_declined": {
+    "mean": 0.993,
+    "p5": 0.952,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.938,
+    "p5": 0.761,
+    "p95": 1.0
+   }
+  },
+  "TriGate, fixed 0.5 threshold": {
+   "shown": {
+    "mean": 0.448,
+    "p5": 0.366,
+    "p95": 0.536
+   },
+   "error_shown": {
+    "mean": 0.195,
+    "p5": 0.075,
+    "p95": 0.334
+   },
+   "correct_answerable": {
+    "mean": 0.517,
+    "p5": 0.391,
+    "p95": 0.648
+   },
+   "wrong_answerable": {
+    "mean": 0.108,
+    "p5": 0.034,
+    "p95": 0.18
+   },
+   "unans_declined": {
+    "mean": 0.917,
+    "p5": 0.844,
+    "p95": 0.977
+   },
+   "retry": {
+    "mean": 0.655,
+    "p5": 0.556,
+    "p95": 0.762
+   }
+  },
+  "TriGate, no retry": {
+   "shown": {
+    "mean": 0.077,
+    "p5": 0.0,
+    "p95": 0.252
+   },
+   "error_shown": {
+    "mean": 0.072,
+    "p5": 0.0,
+    "p95": 0.211
+   },
+   "correct_answerable": {
+    "mean": 0.104,
+    "p5": 0.0,
+    "p95": 0.348
+   },
+   "wrong_answerable": {
+    "mean": 0.008,
+    "p5": 0.0,
+    "p95": 0.037
+   },
+   "unans_declined": {
+    "mean": 0.996,
+    "p5": 0.975,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.0,
+    "p5": 0.0,
+    "p95": 0.0
+   }
+  },
+  "TriGate, one scorer for both stages": {
+   "shown": {
+    "mean": 0.095,
+    "p5": 0.0,
+    "p95": 0.321
+   },
+   "error_shown": {
+    "mean": 0.063,
+    "p5": 0.0,
+    "p95": 0.178
+   },
+   "correct_answerable": {
+    "mean": 0.13,
+    "p5": 0.0,
+    "p95": 0.443
+   },
+   "wrong_answerable": {
+    "mean": 0.009,
+    "p5": 0.0,
+    "p95": 0.046
+   },
+   "unans_declined": {
+    "mean": 0.995,
+    "p5": 0.974,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.92,
+    "p5": 0.743,
+    "p95": 1.0
+   }
+  },
+  "TriGate, no back-off": {
+   "shown": {
+    "mean": 0.091,
+    "p5": 0.0,
+    "p95": 0.336
+   },
+   "error_shown": {
+    "mean": 0.082,
+    "p5": 0.0,
+    "p95": 0.239
+   },
+   "correct_answerable": {
+    "mean": 0.121,
+    "p5": 0.0,
+    "p95": 0.434
+   },
+   "wrong_answerable": {
+    "mean": 0.011,
+    "p5": 0.0,
+    "p95": 0.055
+   },
+   "unans_declined": {
+    "mean": 0.993,
+    "p5": 0.952,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.938,
+    "p5": 0.761,
+    "p95": 1.0
+   }
+  },
+  "TriGate, no table position checks": {
+   "shown": {
+    "mean": 0.029,
+    "p5": 0.0,
+    "p95": 0.192
+   },
+   "error_shown": {
+    "mean": 0.122,
+    "p5": 0.0,
+    "p95": 0.36
+   },
+   "correct_answerable": {
+    "mean": 0.036,
+    "p5": 0.0,
+    "p95": 0.236
+   },
+   "wrong_answerable": {
+    "mean": 0.005,
+    "p5": 0.0,
+    "p95": 0.033
+   },
+   "unans_declined": {
+    "mean": 0.995,
+    "p5": 0.971,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.979,
+    "p5": 0.874,
+    "p95": 1.0
+   }
+  },
+  "TriGate, no row check": {
+   "shown": {
+    "mean": 0.075,
+    "p5": 0.0,
+    "p95": 0.291
+   },
+   "error_shown": {
+    "mean": 0.086,
+    "p5": 0.0,
+    "p95": 0.209
+   },
+   "correct_answerable": {
+    "mean": 0.1,
+    "p5": 0.0,
+    "p95": 0.381
+   },
+   "wrong_answerable": {
+    "mean": 0.009,
+    "p5": 0.0,
+    "p95": 0.044
+   },
+   "unans_declined": {
+    "mean": 0.994,
+    "p5": 0.953,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.96,
+    "p5": 0.816,
+    "p95": 1.0
+   }
+  },
+  "TriGate, no column check": {
+   "shown": {
+    "mean": 0.048,
+    "p5": 0.0,
+    "p95": 0.23
+   },
+   "error_shown": {
+    "mean": 0.082,
+    "p5": 0.0,
+    "p95": 0.272
+   },
+   "correct_answerable": {
+    "mean": 0.063,
+    "p5": 0.0,
+    "p95": 0.296
+   },
+   "wrong_answerable": {
+    "mean": 0.006,
+    "p5": 0.0,
+    "p95": 0.033
+   },
+   "unans_declined": {
+    "mean": 0.996,
+    "p5": 0.975,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.966,
+    "p5": 0.86,
+    "p95": 1.0
+   }
+  },
+  "TriGate, no stage agreement": {
+   "shown": {
+    "mean": 0.073,
+    "p5": 0.0,
+    "p95": 0.319
+   },
+   "error_shown": {
+    "mean": 0.086,
+    "p5": 0.0,
+    "p95": 0.219
+   },
+   "correct_answerable": {
+    "mean": 0.098,
+    "p5": 0.0,
+    "p95": 0.424
+   },
+   "wrong_answerable": {
+    "mean": 0.009,
+    "p5": 0.0,
+    "p95": 0.044
+   },
+   "unans_declined": {
+    "mean": 0.995,
+    "p5": 0.957,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.945,
+    "p5": 0.776,
+    "p95": 1.0
+   }
+  },
+  "TriGate, no self-check": {
+   "shown": {
+    "mean": 0.037,
+    "p5": 0.0,
+    "p95": 0.205
+   },
+   "error_shown": {
+    "mean": 0.114,
+    "p5": 0.0,
+    "p95": 0.266
+   },
+   "correct_answerable": {
+    "mean": 0.048,
+    "p5": 0.0,
+    "p95": 0.275
+   },
+   "wrong_answerable": {
+    "mean": 0.006,
+    "p5": 0.0,
+    "p95": 0.035
+   },
+   "unans_declined": {
+    "mean": 0.997,
+    "p5": 0.976,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.977,
+    "p5": 0.893,
+    "p95": 1.0
+   }
+  },
+  "TriGate, no fact table": {
+   "shown": {
+    "mean": 0.089,
+    "p5": 0.0,
+    "p95": 0.319
+   },
+   "error_shown": {
+    "mean": 0.084,
+    "p5": 0.0,
+    "p95": 0.232
+   },
+   "correct_answerable": {
+    "mean": 0.119,
+    "p5": 0.0,
+    "p95": 0.419
+   },
+   "wrong_answerable": {
+    "mean": 0.01,
+    "p5": 0.0,
+    "p95": 0.049
+   },
+   "unans_declined": {
+    "mean": 0.994,
+    "p5": 0.954,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.938,
+    "p5": 0.779,
+    "p95": 1.0
+   }
+  },
+  "TriGate, no rules+NLI": {
+   "shown": {
+    "mean": 0.111,
+    "p5": 0.0,
+    "p95": 0.358
+   },
+   "error_shown": {
+    "mean": 0.069,
+    "p5": 0.0,
+    "p95": 0.167
+   },
+   "correct_answerable": {
+    "mean": 0.15,
+    "p5": 0.0,
+    "p95": 0.467
+   },
+   "wrong_answerable": {
+    "mean": 0.011,
+    "p5": 0.0,
+    "p95": 0.053
+   },
+   "unans_declined": {
+    "mean": 0.991,
+    "p5": 0.952,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.926,
+    "p5": 0.742,
+    "p95": 1.0
+   }
+  },
+  "TriGate, no period/name/metric": {
+   "shown": {
+    "mean": 0.107,
+    "p5": 0.0,
+    "p95": 0.331
+   },
+   "error_shown": {
+    "mean": 0.076,
+    "p5": 0.0,
+    "p95": 0.231
+   },
+   "correct_answerable": {
+    "mean": 0.144,
+    "p5": 0.0,
+    "p95": 0.435
+   },
+   "wrong_answerable": {
+    "mean": 0.011,
+    "p5": 0.0,
+    "p95": 0.056
+   },
+   "unans_declined": {
+    "mean": 0.993,
+    "p5": 0.952,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.927,
+    "p5": 0.739,
+    "p95": 1.0
+   }
+  },
+  "TriGate, no retrieval": {
+   "shown": {
+    "mean": 0.111,
+    "p5": 0.0,
+    "p95": 0.367
+   },
+   "error_shown": {
+    "mean": 0.076,
+    "p5": 0.0,
+    "p95": 0.242
+   },
+   "correct_answerable": {
+    "mean": 0.148,
+    "p5": 0.0,
+    "p95": 0.452
+   },
+   "wrong_answerable": {
+    "mean": 0.013,
+    "p5": 0.0,
+    "p95": 0.056
+   },
+   "unans_declined": {
+    "mean": 0.992,
+    "p5": 0.95,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.922,
+    "p5": 0.726,
+    "p95": 1.0
+   }
+  },
+  "TriGate, alpha 0.05": {
+   "shown": {
+    "mean": 0.021,
+    "p5": 0.0,
+    "p95": 0.222
+   },
+   "error_shown": {
+    "mean": 0.079,
+    "p5": 0.0,
+    "p95": 0.167
+   },
+   "correct_answerable": {
+    "mean": 0.028,
+    "p5": 0.0,
+    "p95": 0.285
+   },
+   "wrong_answerable": {
+    "mean": 0.002,
+    "p5": 0.0,
+    "p95": 0.013
+   },
+   "unans_declined": {
+    "mean": 0.998,
+    "p5": 0.982,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.975,
+    "p5": 0.858,
+    "p95": 1.0
+   }
+  },
+  "TriGate, alpha 0.15": {
+   "shown": {
+    "mean": 0.164,
+    "p5": 0.0,
+    "p95": 0.428
+   },
+   "error_shown": {
+    "mean": 0.104,
+    "p5": 0.0,
+    "p95": 0.262
+   },
+   "correct_answerable": {
+    "mean": 0.209,
+    "p5": 0.0,
+    "p95": 0.542
+   },
+   "wrong_answerable": {
+    "mean": 0.026,
+    "p5": 0.0,
+    "p95": 0.109
+   },
+   "unans_declined": {
+    "mean": 0.982,
+    "p5": 0.913,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.886,
+    "p5": 0.657,
+    "p95": 1.0
+   }
+  },
+  "TriGate, alpha 0.2": {
+   "shown": {
+    "mean": 0.268,
+    "p5": 0.0,
+    "p95": 0.5
+   },
+   "error_shown": {
+    "mean": 0.14,
+    "p5": 0.0,
+    "p95": 0.319
+   },
+   "correct_answerable": {
+    "mean": 0.324,
+    "p5": 0.0,
+    "p95": 0.591
+   },
+   "wrong_answerable": {
+    "mean": 0.054,
+    "p5": 0.0,
+    "p95": 0.184
+   },
+   "unans_declined": {
+    "mean": 0.96,
+    "p5": 0.872,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.8,
+    "p5": 0.598,
+    "p95": 1.0
+   }
+  },
+  "TriGate, alpha 0.25": {
+   "shown": {
+    "mean": 0.327,
+    "p5": 0.0,
+    "p95": 0.535
+   },
+   "error_shown": {
+    "mean": 0.189,
+    "p5": 0.0,
+    "p95": 0.387
+   },
+   "correct_answerable": {
+    "mean": 0.374,
+    "p5": 0.0,
+    "p95": 0.631
+   },
+   "wrong_answerable": {
+    "mean": 0.083,
+    "p5": 0.0,
+    "p95": 0.211
+   },
+   "unans_declined": {
+    "mean": 0.94,
+    "p5": 0.85,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.748,
+    "p5": 0.545,
+    "p95": 1.0
+   }
+  },
+  "TriGate, alpha 0.3": {
+   "shown": {
+    "mean": 0.399,
+    "p5": 0.0,
+    "p95": 0.583
+   },
+   "error_shown": {
+    "mean": 0.239,
+    "p5": 0.05,
+    "p95": 0.453
+   },
+   "correct_answerable": {
+    "mean": 0.428,
+    "p5": 0.0,
+    "p95": 0.641
+   },
+   "wrong_answerable": {
+    "mean": 0.125,
+    "p5": 0.0,
+    "p95": 0.3
+   },
+   "unans_declined": {
+    "mean": 0.919,
+    "p5": 0.822,
+    "p95": 1.0
+   },
+   "retry": {
+    "mean": 0.686,
+    "p5": 0.507,
+    "p95": 1.0
+   }
+  }
+ },
+ "share_of_splits_over_alpha": {
+  "TriGate": 0.329,
+  "TriGate, fixed 0.5 threshold": 0.885,
+  "TriGate, no retry": 0.247,
+  "TriGate, one scorer for both stages": 0.217,
+  "TriGate, no back-off": 0.329,
+  "TriGate, no row check": 0.333,
+  "TriGate, no column check": 0.273,
+  "TriGate, no stage agreement": 0.343,
+  "TriGate, no self-check": 0.521,
+  "TriGate, no rules+NLI": 0.236,
+  "TriGate, no period/name/metric": 0.287,
+  "TriGate, no retrieval": 0.273,
+  "TriGate, alpha 0.15": 0.291,
+  "TriGate, alpha 0.2": 0.248,
+  "TriGate, alpha 0.25": 0.291,
+  "TriGate, alpha 0.3": 0.294,
+  "TriGate, no fact table": 0.277,
+  "TriGate, no table position checks": 0.432,
+  "TriGate, alpha 0.05": 0.611
+ },
+ "splits_answering_nothing": {
+  "TriGate": 115,
+  "TriGate, fixed 0.5 threshold": 0,
+  "TriGate, no retry": 111,
+  "TriGate, one scorer for both stages": 108,
+  "TriGate, no back-off": 115,
+  "TriGate, no row check": 125,
+  "TriGate, no column check": 145,
+  "TriGate, no stage agreement": 130,
+  "TriGate, no self-check": 152,
+  "TriGate, no rules+NLI": 94,
+  "TriGate, no period/name/metric": 99,
+  "TriGate, no retrieval": 101,
+  "TriGate, alpha 0.15": 83,
+  "TriGate, alpha 0.2": 47,
+  "TriGate, alpha 0.25": 42,
+  "TriGate, alpha 0.3": 30,
+  "TriGate, no fact table": 117,
+  "TriGate, no table position checks": 163,
+  "TriGate, alpha 0.05": 182
+ },
+ "ranking": {
+  "AUROC TriGate score": {
+   "mean": 0.912,
+   "p5": 0.821,
+   "p95": 0.967
+  },
+  "AURC TriGate score": {
+   "mean": 0.19,
+   "p5": 0.084,
+   "p95": 0.307
+  },
+  "AUROC claim self-check": {
+   "mean": 0.768,
+   "p5": 0.696,
+   "p95": 0.84
+  },
+  "AURC claim self-check": {
+   "mean": 0.277,
+   "p5": 0.166,
+   "p95": 0.396
+  },
+  "AUROC answer self-check": {
+   "mean": 0.787,
+   "p5": 0.702,
+   "p95": 0.871
+  },
+  "AURC answer self-check": {
+   "mean": 0.259,
+   "p5": 0.146,
+   "p95": 0.378
+  },
+  "AUROC rules": {
+   "mean": 0.538,
+   "p5": 0.42,
+   "p95": 0.644
+  },
+  "AURC rules": {
+   "mean": 0.385,
+   "p5": 0.238,
+   "p95": 0.527
+  },
+  "AUROC NLI": {
+   "mean": 0.531,
+   "p5": 0.414,
+   "p95": 0.662
+  },
+  "AURC NLI": {
+   "mean": 0.41,
+   "p5": 0.289,
+   "p95": 0.52
+  },
+  "AUROC retrieval score": {
+   "mean": 0.496,
+   "p5": 0.388,
+   "p95": 0.585
+  },
+  "AURC retrieval score": {
+   "mean": 0.467,
+   "p5": 0.298,
+   "p95": 0.628
+  },
+  "ECE TriGate score": {
+   "mean": 0.109,
+   "p5": 0.068,
+   "p95": 0.169
+  }
+ },
+ "claims": {
+  "n": 585,
+  "kinds": {
+   "original": 170,
+   "paraphrase": 166,
+   "number": 105,
+   "period": 56,
+   "wrong_period_twin": 26,
+   "entity": 45,
+   "direction": 17
+  },
+  "auroc": {
+   "claim scorer": 0.9490222795945688,
+   "self-check": 0.8945902658252056,
+   "NLI": 0.8910104704532416
+  },
+  "old verifier": {
+   "errors_caught": 0.912,
+   "false_alarms": 0.208,
+   "accuracy": 0.843,
+   "caught_by_kind": {
+    "direction": "15/17",
+    "entity": "43/45",
+    "number": "91/105",
+    "original": "31/170",
+    "paraphrase": "39/166",
+    "period": "52/56",
+    "wrong_period_twin": "26/26"
+   }
+  },
+  "NLI only": {
+   "errors_caught": 0.791,
+   "false_alarms": 0.134,
+   "accuracy": 0.834,
+   "caught_by_kind": {
+    "direction": "15/17",
+    "entity": "33/45",
+    "number": "75/105",
+    "original": "23/170",
+    "paraphrase": "22/166",
+    "period": "48/56",
+    "wrong_period_twin": "26/26"
+   }
+  },
+  "LLM self-check": {
+   "errors_caught": 0.803,
+   "false_alarms": 0.095,
+   "accuracy": 0.862,
+   "caught_by_kind": {
+    "direction": "13/17",
+    "entity": "45/45",
+    "number": "74/105",
+    "original": "12/170",
+    "paraphrase": "20/166",
+    "period": "45/56",
+    "wrong_period_twin": "23/26"
+   }
+  },
+  "claim scorer (TriGate)": {
+   "errors_caught": 0.843,
+   "false_alarms": 0.057,
+   "accuracy": 0.901,
+   "caught_by_kind": {
+    "direction": "14/17",
+    "entity": "43/45",
+    "number": "80/105",
+    "original": "6/170",
+    "paraphrase": "13/166",
+    "period": "50/56",
+    "wrong_period_twin": "23/26"
+   }
+  }
+ },
+ "final_gate": {
+  "hi1": 0.96,
+  "hi2": 0.96,
+  "lo": 0.0,
+  "weights_stage1": {
+   "suff_self": 0.97,
+   "row_rec": 0.81,
+   "ans_self": 0.64,
+   "col_ok": 0.62,
+   "col_bad": -0.58,
+   "period_ok": 0.5,
+   "row_known": -0.5,
+   "mean_p": 0.48,
+   "fact_disagree": -0.43,
+   "fact_agree": 0.39,
+   "core_self": 0.38,
+   "row_prec": 0.38,
+   "min_self": 0.35,
+   "top_margin": 0.32,
+   "has_value": -0.31,
+   "hedge": 0.29,
+   "rule_frac": -0.28,
+   "core_contra": 0.25,
+   "bm25_top1": 0.22,
+   "core_p": 0.2,
+   "q_cover": 0.19,
+   "top_score": -0.18,
+   "cite_period": -0.16,
+   "asked_period": 0.13,
+   "metric_ok": -0.11,
+   "core_entail": -0.05,
+   "core_missing": 0.04,
+   "min_p": 0.03,
+   "n_claims": 0.02,
+   "core_rule_ok": -0.01,
+   "period_clash": 0.0,
+   "name_cover": 0.0
+  }
+ },
+ "seconds": {
+  "draft_median": 7.2,
+  "check_median": 5.925000000000001
+ }
+}

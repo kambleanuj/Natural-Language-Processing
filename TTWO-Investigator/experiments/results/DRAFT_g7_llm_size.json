@@ -1,0 +1,680 @@
+{
+ "label": "DRAFT dev only",
+ "models": {
+  "gemma3:1b": {
+   "digest": "97558784bdc9",
+   "ollama_ps": [
+    "879",
+    "MB"
+   ],
+   "median_seconds": 0.4,
+   "tokens_per_s_median": 16.1,
+   "insufficient_rate_answerable": 0,
+   "verifier_pass_rate_answerable": 0.278,
+   "supported_share_mean": 0.5,
+   "number_recall_mean": 0.311,
+   "declined_not_answerable": "0/1",
+   "rows": [
+    {
+     "id": "Q002",
+     "answerable": true,
+     "seconds": 0.6,
+     "output_tokens": 6,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": null,
+     "number_recall": 0.5,
+     "answer": "$1.5 billion"
+    },
+    {
+     "id": "Q003",
+     "answerable": true,
+     "seconds": 0.37,
+     "output_tokens": 5,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": null,
+     "number_recall": 0.25,
+     "answer": "$54 million"
+    },
+    {
+     "id": "Q005",
+     "answerable": true,
+     "seconds": 0.42,
+     "output_tokens": 12,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 1.0,
+     "answer": "$3.35 to $3.5 billion"
+    },
+    {
+     "id": "Q017",
+     "answerable": true,
+     "seconds": 0.57,
+     "output_tokens": 22,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 1.0,
+     "answer": "110 West 44th Street, New York, New York 10036"
+    },
+    {
+     "id": "Q021",
+     "answerable": true,
+     "seconds": 0.4,
+     "output_tokens": 3,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.0,
+     "number_recall": null,
+     "answer": "Delaware"
+    },
+    {
+     "id": "Q023",
+     "answerable": true,
+     "seconds": 0.37,
+     "output_tokens": 3,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": null,
+     "number_recall": 0.0,
+     "answer": "Zynga"
+    },
+    {
+     "id": "Q026",
+     "answerable": true,
+     "seconds": 0.6,
+     "output_tokens": 51,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 0.5,
+     "answer": "GTA 6 release date delay: it's comingGTA 6 release date delay: it's comingGTA 6 release date delay: it's coming on May 26, 2026 to PS5 and Xbox"
+    },
+    {
+     "id": "Q030",
+     "answerable": true,
+     "seconds": 0.61,
+     "output_tokens": 33,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 0.3333333333333333,
+     "answer": "Net Bookings in Q4 fiscal 2025 were $5.65 billion. They grew 17% year-over-year."
+    },
+    {
+     "id": "Q033",
+     "answerable": true,
+     "seconds": 0.57,
+     "output_tokens": 31,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.0,
+     "number_recall": 0.0,
+     "answer": "NBA 2K27 missed its forecast for the quarter due to the launch window being unusually busy with numerous entertainment experiences competing for players\u2019 attention."
+    },
+    {
+     "id": "Q040",
+     "answerable": true,
+     "seconds": 0.5,
+     "output_tokens": 22,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.0,
+     "number_recall": 0.0,
+     "answer": "GTA VI\u2019s first-day sales are worth 2.2 times the copies of GTA V."
+    },
+    {
+     "id": "Q041",
+     "answerable": true,
+     "seconds": 0.43,
+     "output_tokens": 22,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.0,
+     "number_recall": 0.3333333333333333,
+     "answer": "GTA V\u2019s sell-in grew from 215m to 220m."
+    },
+    {
+     "id": "Q046",
+     "answerable": true,
+     "seconds": 0.31,
+     "output_tokens": 3,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": null,
+     "number_recall": 0.5,
+     "answer": "9%"
+    },
+    {
+     "id": "Q049",
+     "answerable": true,
+     "seconds": 0.32,
+     "output_tokens": 4,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": null,
+     "number_recall": 0.0,
+     "answer": "It fell."
+    },
+    {
+     "id": "Q050",
+     "answerable": true,
+     "seconds": 0.32,
+     "output_tokens": 4,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": null,
+     "number_recall": null,
+     "answer": "[2]"
+    },
+    {
+     "id": "Q054",
+     "answerable": true,
+     "seconds": 0.37,
+     "output_tokens": 4,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": null,
+     "number_recall": 0.25,
+     "answer": "17%"
+    },
+    {
+     "id": "Q061",
+     "answerable": false,
+     "seconds": 0.36,
+     "output_tokens": 6,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": null,
+     "answer": "$1 billion or more"
+    },
+    {
+     "id": "Q064",
+     "answerable": true,
+     "seconds": 0.31,
+     "output_tokens": 5,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 0.0,
+     "answer": "Over four million units"
+    },
+    {
+     "id": "Q067",
+     "answerable": true,
+     "seconds": 0.34,
+     "output_tokens": 3,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": null,
+     "number_recall": 0.0,
+     "answer": "9%"
+    },
+    {
+     "id": "Q069",
+     "answerable": true,
+     "seconds": 0.51,
+     "output_tokens": 30,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.0,
+     "number_recall": null,
+     "answer": "Take-Two pointed to the absence of major new releases and relied primarily on the ongoing operations of NBA 2K27 and GTA Online."
+    }
+   ]
+  },
+  "gemma3:4b": {
+   "digest": "68ceab7e468a",
+   "ollama_ps": [
+    "2.3",
+    "GB"
+   ],
+   "median_seconds": 2.2,
+   "tokens_per_s_median": 18.0,
+   "insufficient_rate_answerable": 0,
+   "verifier_pass_rate_answerable": 0.667,
+   "supported_share_mean": 0.859,
+   "number_recall_mean": 0.728,
+   "declined_not_answerable": "0/1",
+   "rows": [
+    {
+     "id": "Q002",
+     "answerable": true,
+     "seconds": 2.8,
+     "output_tokens": 56,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.5,
+     "number_recall": 1.0,
+     "answer": "Take-Two\u2019s GAAP net revenue in Q2 FY2027 was $1.5 billion, down 15.4% year-over-year [2][5]. This compares to $1.77 billion a year earlier [3]."
+    },
+    {
+     "id": "Q003",
+     "answerable": true,
+     "seconds": 1.67,
+     "output_tokens": 10,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": null,
+     "number_recall": 0.25,
+     "answer": "$54 million [1][3]"
+    },
+    {
+     "id": "Q005",
+     "answerable": true,
+     "seconds": 2.2,
+     "output_tokens": 52,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 1.0,
+     "answer": "The Q3 FY2027 guidance is $3.35 billion to $3.5 billion [2], and $3.27 billion to $3.42 billion on a GAAP basis [6]. [2][6]"
+    },
+    {
+     "id": "Q017",
+     "answerable": true,
+     "seconds": 2.06,
+     "output_tokens": 25,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 1.0,
+     "answer": "110 West 44th Street, New York, New York 10036 [1]"
+    },
+    {
+     "id": "Q021",
+     "answerable": true,
+     "seconds": 1.55,
+     "output_tokens": 6,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.0,
+     "number_recall": null,
+     "answer": "Delaware [4]"
+    },
+    {
+     "id": "Q023",
+     "answerable": true,
+     "seconds": 2.07,
+     "output_tokens": 32,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 0.6666666666666666,
+     "answer": "2K publishes Borderlands 4 and it was planned for PS5, Xbox Series X|S, PC [2], [3], [6]."
+    },
+    {
+     "id": "Q026",
+     "answerable": true,
+     "seconds": 2.64,
+     "output_tokens": 80,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.5,
+     "number_recall": 1.0,
+     "answer": "The planned release date for GTA VI has changed multiple times [1][2][3][4][5][6]. Initially, it was set for May 26, 2026 [1][2][3], then changed to March 26, 2026 [3], and finally to November 19, 2026 [5]."
+    },
+    {
+     "id": "Q030",
+     "answerable": true,
+     "seconds": 2.3,
+     "output_tokens": 43,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 0.0,
+     "answer": "Take-Two\u2019s Net Bookings in Q4 fiscal 2025 were $1.582 billion, up 13% year-over-year [1]. [4]"
+    },
+    {
+     "id": "Q033",
+     "answerable": true,
+     "seconds": 3.26,
+     "output_tokens": 95,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 1.0,
+     "answer": "The sequential decline in performance was expected [1], NBA 2K27 sold 4 million copies, falling short of Take-Two\u2019s sales expectations and impacting the fiscal year 2027 ended September 30 [1][3], and it delivered the second-highest Net Bookings performance in series history but fell short of internal projections [3][4]. The launch window was unusually crowded [5], competing with other entertainment experiences [5]."
+    },
+    {
+     "id": "Q040",
+     "answerable": true,
+     "seconds": 4.4,
+     "output_tokens": 147,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.75,
+     "number_recall": 0.75,
+     "answer": "GTA VI\u2019s first-day sales outperformed GTA V\u2019s first 24 hours by a significant margin [2][4]. GTA V achieved sales of approximately $800 million within its first 24 hours [2][4], while GTA VI generated an estimated $3.79 billion within 24 hours [2]. The comparison with GTA 5 and Spider-Man The baseline is GTA 5. In 2013 the previous installment sold 11.21 million copies in its first 24 hours, according to Guinness World Records, for roughly $800 million, a record that, per Reuters, remains the benchmark for video games [4]. [4]"
+    },
+    {
+     "id": "Q041",
+     "answerable": true,
+     "seconds": 3.25,
+     "output_tokens": 105,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 0.6666666666666666,
+     "answer": "Between November 2025 and November 2026, Grand Theft Auto V sold over 220 million copies [1][5]. Red Dead Redemption 2 sold an extra 2 million copies in the last 3 months, bringing its total sales to over 79 million [5]. This means the total sales of the Grand Theft Auto series is now at nearly 460 million copies worldwide, up 5+ million in the past 3 months [5]. [5]"
+    },
+    {
+     "id": "Q046",
+     "answerable": true,
+     "seconds": 1.56,
+     "output_tokens": 18,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": null,
+     "number_recall": 0.5,
+     "answer": "9% [2], 9% [3], 9% [4]"
+    },
+    {
+     "id": "Q049",
+     "answerable": true,
+     "seconds": 2.33,
+     "output_tokens": 51,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 0.3333333333333333,
+     "answer": "Take-Two Interactive\u2019s stock initially fell but then turned higher in after-hours trading [6]. During the regular session, TTWO stock closed at 207.40, a decrease of 3.5% [6]."
+    },
+    {
+     "id": "Q050",
+     "answerable": true,
+     "seconds": 1.82,
+     "output_tokens": 30,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": null,
+     "answer": "Yes, GTA 6 achieved record retail sales of $3.79 billion within the first 24 hours of its release [1]."
+    },
+    {
+     "id": "Q054",
+     "answerable": true,
+     "seconds": 2.22,
+     "output_tokens": 40,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 0.75,
+     "answer": "Total Net Bookings* grew 17% to $1.58 billion, as compared to $1.35 billion during last year\u2019s fiscal fourth quarter. [5]"
+    },
+    {
+     "id": "Q061",
+     "answerable": false,
+     "seconds": 2.0,
+     "output_tokens": 34,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": null,
+     "answer": "According to Take-Two, the reported take for GTA 6 exceeds the cost, with a reported development cost of $1 billion or more [1][2]."
+    },
+    {
+     "id": "Q064",
+     "answerable": true,
+     "seconds": 1.66,
+     "output_tokens": 26,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 1.0,
+     "answer": "According to [1] and [6], NBA 2K27 has sold over 4 million units so far."
+    },
+    {
+     "id": "Q067",
+     "answerable": true,
+     "seconds": 1.66,
+     "output_tokens": 17,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 1.0,
+     "answer": "81% of total Net Bookings came from recurrent consumer spending [2]."
+    },
+    {
+     "id": "Q069",
+     "answerable": true,
+     "seconds": 2.25,
+     "output_tokens": 49,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": null,
+     "answer": "The risks Take-Two pointed to before GTA VI\u2019s launch in the Q2 FY2027 call include an unusually crowded launch window [6] and a 9% decline in recurring consumer spending [2]. [5]"
+    }
+   ]
+  },
+  "gemma3:12b": {
+   "digest": "b92b218582c5",
+   "ollama_ps": [
+    "7.2",
+    "GB"
+   ],
+   "median_seconds": 10.04,
+   "tokens_per_s_median": 6.0,
+   "insufficient_rate_answerable": 0,
+   "verifier_pass_rate_answerable": 0.667,
+   "supported_share_mean": 0.852,
+   "number_recall_mean": 0.844,
+   "declined_not_answerable": "0/1",
+   "rows": [
+    {
+     "id": "Q002",
+     "answerable": true,
+     "seconds": 7.45,
+     "output_tokens": 55,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 1.0,
+     "answer": "Take-Two's GAAP net revenue in Q2 FY2027 was $1.50 billion [3][6]. This was a decrease compared to $1.77 billion in the prior year's fiscal second quarter [3][6]."
+    },
+    {
+     "id": "Q003",
+     "answerable": true,
+     "seconds": 8.04,
+     "output_tokens": 63,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 0.5,
+     "answer": "Take-Two reported a GAAP net loss of $54 million for its fiscal second quarter 2027 [1][2][3][4][5]. This is an improvement from a loss of $133.9 million in the same period last year [1][2][3]."
+    },
+    {
+     "id": "Q005",
+     "answerable": true,
+     "seconds": 10.04,
+     "output_tokens": 109,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.6666666666666666,
+     "number_recall": 1.0,
+     "answer": "Take-Two expects Net Bookings to range from $3.35 to $3.5 billion for Q3 fiscal 2027 [6]. This is compared to $1.76 billion in the prior year [6]. The largest contributors to Net Bookings are expected to be the Grand Theft Auto series, NBA 2K, Toon Blast, Match Factory, Empires & Puzzles, Words with Friends, the Red Dead Redemption series, Color Block Jam, Zynga Poker, and Toy Blast [6]."
+    },
+    {
+     "id": "Q017",
+     "answerable": true,
+     "seconds": 7.28,
+     "output_tokens": 42,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.0,
+     "number_recall": 1.0,
+     "answer": "Take-Two Interactive's principal executive offices are located at 110 West 44th Street, New York, New York 10036 [1][3][5]."
+    },
+    {
+     "id": "Q021",
+     "answerable": true,
+     "seconds": 5.34,
+     "output_tokens": 18,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": null,
+     "answer": "Rockstar Games, Inc. is incorporated in Delaware [1][2][3]."
+    },
+    {
+     "id": "Q023",
+     "answerable": true,
+     "seconds": 7.59,
+     "output_tokens": 55,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.6666666666666666,
+     "number_recall": 0.6666666666666666,
+     "answer": "The label 2K publishes Borderlands 4 [1][2][3]. It was planned for PS5, Xbox Series X|S, and PC [1][2][3]. It was also planned for Switch 2 [1][2][3]."
+    },
+    {
+     "id": "Q026",
+     "answerable": true,
+     "seconds": 10.11,
+     "output_tokens": 119,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 1.0,
+     "answer": "Initially, GTA VI was announced for release in 2025 [4]. The release date was then pushed back to May 26, 2026 [2][3]. Following that, the release date was delayed again to November 19, 2026 [5][6]. Sources disagree on the exact dates, with [2][3] stating May 26, 2026, while [5][6] state November 19, 2026 [2][3][4][5][6]."
+    },
+    {
+     "id": "Q030",
+     "answerable": true,
+     "seconds": 7.72,
+     "output_tokens": 58,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 1.0,
+     "answer": "Take-Two's Net Bookings in Q4 fiscal 2025 were $1.58 billion [1][4]. Total Net Bookings grew 17% compared to $1.35 billion during last year\u2019s fiscal fourth quarter [4]."
+    },
+    {
+     "id": "Q033",
+     "answerable": true,
+     "seconds": 9.17,
+     "output_tokens": 61,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 1.0,
+     "answer": "NBA 2K27 sold 4 million copies, falling short of Take-Two's sales expectations [1]. This occurred in part because the launch window was unusually crowded, with numerous entertainment experiences competing for players\u2019 attention [6]. Additionally, the launch window was unusually busy [6]."
+    },
+    {
+     "id": "Q040",
+     "answerable": true,
+     "seconds": 14.33,
+     "output_tokens": 62,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 0.75,
+     "answer": "GTA VI's first-day retail sales were $3.79 billion [2]. GTA V generated $800 million in its first 24 hours [1][2]. Therefore, GTA VI's first-day sales outperformed GTA V's by nearly five times [2]."
+    },
+    {
+     "id": "Q041",
+     "answerable": true,
+     "seconds": 10.69,
+     "output_tokens": 67,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 0.6666666666666666,
+     "answer": "GTA V has sold-in over 220 million copies [1][5]. Between May and August, GTA V sales progressed from 215 million to 220 million copies [5]. The total sales of the Grand Theft Auto series is now at nearly 460 million copies worldwide [5]."
+    },
+    {
+     "id": "Q046",
+     "answerable": true,
+     "seconds": 10.16,
+     "output_tokens": 47,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 1.0,
+     "answer": "Recurrent consumer spending fell 9% in Q2 FY2027 [1][4]. However, passage [2] states recurrent consumer spending decreased 5%, while passage [6] states it decreased 9%."
+    },
+    {
+     "id": "Q049",
+     "answerable": true,
+     "seconds": 11.8,
+     "output_tokens": 58,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 0.3333333333333333,
+     "answer": "Take-Two's stock initially fell but then turned higher [6]. In recent trades, it was up nearly 4% [6]. During the regular session, Take-Two shares fell 3.5% to close at 207.40 [6]."
+    },
+    {
+     "id": "Q050",
+     "answerable": true,
+     "seconds": 13.09,
+     "output_tokens": 74,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.6666666666666666,
+     "number_recall": null,
+     "answer": "GTA 6 achieved record retail sales of $3.79 billion within the first 24 hours of its release [1]. This figure represents sales, not revenue [1]. Passage [1] states that this amount surpassed the revenue of the film \"Avengers: Endgame,\" which was around $2.94 billion at the global box office [1]."
+    },
+    {
+     "id": "Q054",
+     "answerable": true,
+     "seconds": 8.77,
+     "output_tokens": 54,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 0.75,
+     "answer": "Take-Two's Total Net Bookings grew 17% in the fourth quarter of fiscal 2025, reaching $1.58 billion, compared to $1.35 billion in the same quarter of the previous year [5]."
+    },
+    {
+     "id": "Q061",
+     "answerable": false,
+     "seconds": 8.0,
+     "output_tokens": 48,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.5,
+     "number_recall": null,
+     "answer": "According to one source, the game's development cost is estimated at $1 billion or more [1]. Take-Two has stated that the ambition and complexity of Grand Theft Auto VI is greater than any previous Rockstar title [5]."
+    },
+    {
+     "id": "Q064",
+     "answerable": true,
+     "seconds": 13.65,
+     "output_tokens": 72,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.6666666666666666,
+     "number_recall": 1.0,
+     "answer": "NBA 2K27 has sold over 4 million units so far [1][4]. Zelnick stated that NBA 2K27 achieved the 2nd highest Net Bookings performance in the history of the series [2]. The launch window was unusually busy, with numerous entertainment experiences competing for players\u2019 attention [1][4]."
+    },
+    {
+     "id": "Q067",
+     "answerable": true,
+     "seconds": 11.93,
+     "output_tokens": 54,
+     "insufficient": false,
+     "pass": true,
+     "supported_share": 1.0,
+     "number_recall": 1.0,
+     "answer": "Recurrent consumer spending accounted for 81% of total Net Bookings [2]. Net Bookings for Q2 FY2027 were $1.6 billion [1][2]. The decline in recurrent consumer spending was 9% [2]."
+    },
+    {
+     "id": "Q069",
+     "answerable": true,
+     "seconds": 10.63,
+     "output_tokens": 56,
+     "insufficient": false,
+     "pass": false,
+     "supported_share": 0.6666666666666666,
+     "number_recall": null,
+     "answer": "Take-Two pointed to an unusually crowded launch window impacting NBA 2K27 sales [6]. Recurring consumer spending declined by 9% [2]. Additionally, franchises alongside mobile titles 'Color Block Jam' and 'Match Factory!' contributed to the decrease [5]."
+    }
+   ]
+  }
+ }
+}

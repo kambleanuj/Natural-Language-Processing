@@ -1,0 +1,72 @@
+1/50 Q001 answered               1 steps  26.9s | "Take-Two's Net Bookings in the second quarter of fiscal 2027 were $1.60 billion [1][2][5]."
+2/50 Q004 abstained              6 steps  75.9s | 'I cannot answer this reliably from the documents.'
+3/50 Q006 answered               1 steps  27.1s | 'Take-Two Interactive recorded goodwill impairment charges of $3,545.2 in fiscal year 2025 '
+4/50 Q007 answered               2 steps  28.5s | 'Take-Two announced that Grand Theft Auto VI day one retail sales reached $3.79 billion [1]'
+5/50 Q008 abstained              3 steps  45.3s | 'I cannot answer this reliably from the documents.'
+6/50 Q009 declined_by_agent      3 steps  25.3s | 'I cannot answer this from the documents. Metacritic score for Grand Theft Auto VI at launc'
+7/50 Q010 abstained              2 steps  37.7s | 'I cannot answer this reliably from the documents.'
+8/50 Q011 answered               6 steps  64.8s | 'Net Bookings from recurrent consumer spending decreased 9% in Q2 FY2027 [8].'
+9/50 Q012 answered               1 steps  27.0s | "Take-Two's total Net Bookings for fiscal year 2025 were $5.648 billion and $5.65 billion ["
+10/50 Q013 answered               1 steps  29.1s | "Take-Two's Net Bookings for fiscal year 2026 were $6,721.0 [1][2]. This represents an incr"
+11/50 Q014 answered               2 steps  29.0s | "Take-Two's Net Bookings in Q1 fiscal 2027 were $1.39 billion [3][4]. This was slightly abo"
+12/50 Q015 answered               2 steps  27.5s | 'Take-Two plans approximately $290 million in capital expenditures for fiscal year 2027 [2]'
+13/50 Q016 abstained              6 steps  51.0s | 'I cannot answer this reliably from the documents.'
+14/50 Q018 abstained              6 steps  35.7s | 'I cannot answer this reliably from the documents.'
+15/50 Q019 answered               1 steps  20.0s | 'The Chairman and CEO of Take-Two Interactive, the company that owns Rockstar Games, is Str'
+16/50 Q020 answered               2 steps  30.5s | 'Take-Two agreed to purchase Gearbox from Embracer Group AB [1][7]. The base purchase price'
+17/50 Q022 abstained              6 steps  59.9s | 'I cannot answer this reliably from the documents.'
+18/50 Q024 answered               3 steps  40.2s | 'GTA VI was moved to May 26, 2026 in May 2025 [1][2][3]. Rockstar Games announced this dela'
+19/50 Q025 answered_after_retry   3 steps  70.2s | 'Take-Two Interactive said GTA VI would release on November 19, 2026 [1][2][4]. This is a d'
+Traceback (most recent call last):
+  File "/Users/anuj/Documents/Claude/ttwo-investigator/experiments/agent_eval.py", line 74, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/anuj/Documents/Claude/ttwo-investigator/experiments/agent_eval.py", line 40, in main
+    r = ag.run(q["query"])
+        ^^^^^^^^^^^^^^^^^^
+  File "/Users/anuj/Documents/Claude/ttwo-investigator/src/ttwo/agent/agent.py", line 244, in run
+    st = self.graph.invoke({"question": question, "ws": Workspace(), "trace": [], "attempts": [], "n_tools": 0, "pending": {}},
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/anuj/Documents/Claude/ttwo-investigator/.venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 4040, in invoke
+    for chunk in self.stream(
+                 ^^^^^^^^^^^^
+  File "/Users/anuj/Documents/Claude/ttwo-investigator/.venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 3132, in stream
+    raise GraphRecursionError(msg)
+langgraph.errors.GraphRecursionError: Recursion limit of 42 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT
+20/50 Q027 abstained              6 steps  66.0s | 'I cannot answer this reliably from the documents.'
+21/50 Q028 answered               4 steps  54.9s | 'Net Bookings in Q2 FY2026 were $1.96 billion [2][3][4]. Total Net Bookings grew 33% compar'
+22/50 Q029 answered               1 steps  23.6s | 'Grand Theft Auto VI development began in earnest in 2020 [5]. This followed the massive su'
+23/50 Q031 answered               1 steps  23.8s | 'Sid Meier’s Civilization VII was scheduled to launch on February 11th [1][2]. Passages and'
+24/50 Q032 answered               2 steps  29.1s | 'Rockstar postponed Grand Theft Auto VI to November 19, 2026, to allow for more time to fin'
+25/50 Q034 abstained              6 steps  86.1s | 'I cannot answer this reliably from the documents.'
+26/50 Q035 answered               1 steps  23.1s | 'Demand for GTA VI was described as "far in excess" of expectations [1]. Analyst firms esti'
+27/50 Q036 abstained              2 steps  34.8s | 'I cannot answer this reliably from the documents.'
+28/50 Q037 abstained              5 steps  88.1s | 'I cannot answer this reliably from the documents.'
+29/50 Q038 declined_by_agent      5 steps  50.2s | 'I cannot answer this from the documents. August 2026 guidance net bookings'
+30/50 Q039 abstained              5 steps  90.2s | 'I cannot answer this reliably from the documents.'
+31/50 Q042 abstained              6 steps  66.0s | 'I cannot answer this reliably from the documents.'
+32/50 Q043 answered               5 steps  64.9s | 'Take-Two held its Q4 fiscal 2025 earnings call on May 15, 2025 [1]. Sources,,, and all sta'
+33/50 Q044 answered               1 steps  24.6s | 'Outlets reported that the new GTA VI release date is May 26, 2026 [1][2][3]. This date is '
+34/50 Q045 abstained              3 steps  58.5s | 'I cannot answer this reliably from the documents.'
+35/50 Q047 abstained              3 steps  60.4s | 'I cannot answer this reliably from the documents.'
+36/50 Q048 answered               5 steps  62.2s | 'Take-Two exceeded its previous guidance for GAAP diluted net income per share, expecting 5'
+37/50 Q051 abstained              3 steps  67.7s | 'I cannot answer this reliably from the documents.'
+38/50 Q052 answered_after_retry   6 steps  81.4s | 'GTA 6 achieved record retail sales of $3.79 billion within the first 24 hours of its relea'
+39/50 Q053 abstained              5 steps  79.6s | 'I cannot answer this reliably from the documents.'
+40/50 Q055 abstained              6 steps  52.4s | 'I cannot answer this reliably from the documents.'
+41/50 Q056 abstained              5 steps  82.4s | 'I cannot answer this reliably from the documents.'
+42/50 Q057 answered               2 steps  33.7s | 'The GamesIndustry.biz report initially stated the release date was November 26, but it was'
+43/50 Q058 answered               5 steps  73.5s | 'Take-Two Interactive reported Q2 FY2027 Net Bookings of $1.60 billion [1][3][6]. GamesIndu'
+44/50 Q059 abstained              4 steps  64.4s | 'I cannot answer this reliably from the documents.'
+45/50 Q060 abstained              5 steps  53.6s | 'I cannot answer this reliably from the documents.'
+46/50 Q062 abstained              6 steps  64.9s | 'I cannot answer this reliably from the documents.'
+47/50 Q063 declined_by_agent      1 steps  12.4s | 'I cannot answer this from the documents. net bookings fiscal year 2028'
+48/50 Q065 answered               1 steps  25.9s | 'Take-Two’s stock price initially fell by nearly $30 per share in after-hours trading [1]. '
+49/50 Q066 declined_by_agent      3 steps  25.9s | 'I cannot answer this from the documents. GTA VI live stream viewership within 26 hours of '
+50/50 Q068 declined_by_agent      2 steps  15.6s | 'I cannot answer this from the documents. GTA VI Nordic market regulator ban December 2026'
+agent                                {'number_recall_all': 0.367, 'all_numbers_right': 0.268, 'term_recall_all': 0.314, 'false_abstention_rate': 0.467, 'correct_declines': '5/5', 'median_seconds': 47.75, 'answerable_shown': '24/45', 'shown_all_numbers': 11, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.753}
+pipeline: TriGate balanced           {'number_recall_all': 0.532, 'all_numbers_right': 0.41, 'term_recall_all': 0.429, 'false_abstention_rate': 0.244, 'correct_declines': '5/5', 'median_seconds': 16.34, 'answerable_shown': '34/45', 'shown_all_numbers': 16, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.74}
+pipeline: draft, no gate             {'number_recall_all': 0.612, 'all_numbers_right': 0.5, 'term_recall_all': 0.46, 'false_abstention_rate': 0.133, 'correct_declines': '4/5', 'median_seconds': 6.92, 'answerable_shown': '39/45', 'shown_all_numbers': 20, 'shown_no_numbers': 3, 'mean_number_recall_among_shown': 0.72}
+pipeline: old verifier + short fix   {'number_recall_all': 0.531, 'all_numbers_right': 0.439, 'term_recall_all': 0.414, 'false_abstention_rate': 0.289, 'correct_declines': '4/5', 'median_seconds': 16.73, 'answerable_shown': '32/45', 'shown_all_numbers': 18, 'shown_no_numbers': 1, 'mean_number_recall_among_shown': 0.777}
+agent actions: {'search': 105, 'answer': 62, 'read': 38, 'decline': 9, 'investigate': 9, 'calculate': 10, 'compare': 7} | status: {'answered': 22, 'abstained': 21, 'declined_by_agent': 5, 'answered_after_retry': 2} | mean tool steps: 3.44

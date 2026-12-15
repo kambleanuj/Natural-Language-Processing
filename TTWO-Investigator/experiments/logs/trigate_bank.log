@@ -1,0 +1,18 @@
+raw xbrl 380 fact 10
+qa pools {'sec': 1677, 'company_ir': 428, 'news': 73}
+{
+ "n": 494,
+ "strata": {
+  "qa": 189,
+  "un_removed": 46,
+  "un_past": 32,
+  "xbrl": 165,
+  "un_company": 30,
+  "un_future": 31,
+  "fact": 1
+ },
+ "groups": 150,
+ "seed": 20261213,
+ "llm": "gemma3:12b",
+ "excluded_eval_questions": 69
+}

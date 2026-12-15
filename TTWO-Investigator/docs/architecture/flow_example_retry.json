@@ -1,0 +1,205 @@
+{
+ "question": "when was gta 6 released",
+ "llm": "gemma3:12b",
+ "snapshot": "f8bea7c6d220",
+ "router": {
+  "features": {
+   "exact": false,
+   "semantic": false,
+   "relation": false,
+   "metric": false,
+   "temporal": false,
+   "n_entities": 1
+  },
+  "weights": {
+   "bm25": 1.0,
+   "dense": 1.0,
+   "lsa": 0.5,
+   "structured": 1.5
+  },
+  "reasons": [
+   "release/delay question about a game -> release_date facts used",
+   "no period in the question -> newer documents favoured (recency weight 0.25)"
+  ],
+  "entities": [
+   "game:grand_theft_auto_vi"
+  ],
+  "metrics": []
+ },
+ "time": {
+  "empty": true,
+  "latest": false,
+  "timeline": false
+ },
+ "decomposition": "single",
+ "top6": [
+  {
+   "rank": 1,
+   "publisher": "GamesIndustry.biz",
+   "date": "2025-11-06",
+   "from": {
+    "bm25": 7,
+    "dense": 3,
+    "lsa": 26,
+    "structured": 20
+   },
+   "text": "Also mentioned Rockstar Games \u00b7 Take-Two Interactive\n\"We are trying very hard to deliver the most extraordinary interactive\nentertainment experience ever create"
+  },
+  {
+   "rank": 2,
+   "publisher": "Pasquale Pillitteri",
+   "date": "2026-11-20",
+   "from": {
+    "bm25": 9,
+    "dense": 28,
+    "lsa": 38,
+    "structured": 25
+   },
+   "text": "Take-Two and Rockstar report $3.79 billion in GTA 6 retail sales on day one and 32.5 million units sold before launch, according to the November 20, 2026 press "
+  },
+  {
+   "rank": 3,
+   "publisher": "The Shortcut",
+   "date": "2025-05-02",
+   "from": {
+    "bm25": 16,
+    "dense": 1,
+    "lsa": 11,
+    "structured": 30
+   },
+   "text": "The GTA 6 release date is now March 26, 2026, according to Rockstar Games, breaking its\npromise to deliver the highly anticipated video game in 2025.\n\u201cGrand The"
+  },
+  {
+   "rank": 4,
+   "publisher": "heise online",
+   "date": "2025-05-02",
+   "from": {
+    "bm25": 3,
+    "dense": 21,
+    "lsa": 27,
+    "structured": 31
+   },
+   "text": "Rockstar Games: GTA VI delayed again and won't be released\nthis year\nFans of the open-world gangster saga must wait several more months, as developers require a"
+  },
+  {
+   "rank": 5,
+   "publisher": "Variety",
+   "date": "2025-11-06",
+   "from": {
+    "bm25": 41,
+    "dense": 18,
+    "lsa": 37,
+    "structured": 17
+   },
+   "text": "\u2018GTA 6\u2019 Release Delayed to November 2026\nRockstar Games\n\u201cGrand Theft Auto VI\u201d has been delayed again by Take-Two Interactive\u2019s Rockstar Games, this time pushed "
+  },
+  {
+   "rank": 6,
+   "publisher": "The Shortcut",
+   "date": "2025-05-02",
+   "from": {
+    "bm25": 34,
+    "dense": 9,
+    "lsa": 16,
+    "structured": 29
+   },
+   "text": "GTA 6 release date delay: it's comingGTA 6 release date delay: it's comingGTA 6 release date delay: it's coming\non May 26, 2026 to PS5 and Xboxon May 26, 2026 t"
+  }
+ ],
+ "pipeline": {
+  "status": "answered_after_retry",
+  "score": 0.55007429161587,
+  "answer": "GTA 6 was released on November 19, 2026 [7]. Earlier, it was expected to launch in Fall 2025, then May 26, 2026 [1][2][6].",
+  "seconds": 30.8,
+  "stages": [
+   {
+    "stage": 1,
+    "action": "retry",
+    "score": 0.282,
+    "draft": "GTA 6 was released on November 19, 2026 [5]. Earlier reports indicated release dates of May 26, 2026 [1][3][4][6] and March 26, 2026 [3].",
+    "passages": [
+     "GamesIndustry.biz 2025-11-06",
+     "Pasquale Pillitteri 2026-11-20",
+     "The Shortcut 2025-05-02",
+     "heise online 2025-05-02",
+     "Variety 2025-11-06",
+     "The Shortcut 2025-05-02"
+    ],
+    "checks": {
+     "rule_frac": 0.5,
+     "period_ok": 1,
+     "ans_self": 9.21024036697596,
+     "core_entail": 0.006
+    }
+   },
+   {
+    "stage": 2,
+    "action": "accept",
+    "score": 0.55,
+    "draft": "GTA 6 was released on November 19, 2026 [7]. Earlier, it was expected to launch in Fall 2025 [1], then May 26, 2026 [2][6][8].",
+    "passages": [
+     "GameSpot 2025-11-06",
+     "IGN 2025-05-02",
+     "RockstarINTEL 2025-11-06",
+     "TweakTown 2026-11-11",
+     "Take-Two Interactive (Investor Relations) 2026-08-07",
+     "GamesIndustry.biz 2025-11-06",
+     "Pasquale Pillitteri 2026-11-20",
+     "The Shortcut 2025-05-02"
+    ],
+    "checks": {
+     "rule_frac": 0.5,
+     "period_ok": 1,
+     "ans_self": 5.4638556392160575,
+     "core_entail": 0.007
+    }
+   }
+  ]
+ },
+ "agent": {
+  "status": "answered_after_retry",
+  "score": 0.6719267516062641,
+  "answer": "GTA 6 was released on November 19, 2026 [1][6][8].",
+  "seconds": 46.9,
+  "trace": [
+   {
+    "step": 1,
+    "thought": "Start from the pipeline's first search and draft.",
+    "action": "warm_start",
+    "args": {},
+    "observation": "pipeline first search: 6 passages\n  E1 (GamesIndustry.biz, 2025-11-06, news_article): Also mentioned Rockstar Games \u00b7 Take-Two Interactive \"We are trying very hard to deliver the most extraordinary interactive entertainment experience ever created. Rockstar and we are aligned on that, we're feeling really good about it,\" he said. \"As you know, ...\n  E2 (Pasquale Pillitteri, 2026-11-20, news_article): Take-Two and Rockstar report $3.79 billion in GTA 6 retail sales on day one and 32.5 million units sold before launch, according to the November 20, 2026 press release. The figures are company est",
+    "seconds": 13.92
+   },
+   {
+    "step": 2,
+    "thought": "The draft answer is incorrect because it states a release date of November 19, 2026, which isn't supported by any of the passages. I need to find the correct release date and reconcile the conflicting dates mentioned in the passages. I'll start by searching for 'release date' and 'GTA 6' to see if I can find a definitive answer.",
+    "action": "search",
+    "args": {
+     "query": "release date GTA 6",
+     "strategy": "auto"
+    },
+    "observation": "search[auto] 'release date GTA 6': 5 passages (router: release/delay question about a game -> release_date facts used; no period in the question -> newer documents favoured (recency weight 0.25))\n  E5 (Variety, 2025-11-06, news_article): (already found)\n  E3 (The Shortcut, 2025-05-02, news_article): (already found)\n  E7 (GameSpot, 2025-11-06, news_article): GTA 6 Delayed To November 2026, Take-Two Stock Tanks Rockstar's open-world action game has been delayed yet again. By Eddie Makuch on November 6, 2025 at 2:33PM PST GameSpot may receive revenue from affiliate and advertising partnerships fo",
+    "seconds": 9.37
+   },
+   {
+    "step": 3,
+    "thought": "E8 states the release date is November 19, 2026. This contradicts earlier reports of May 26, 2026 and March 26, 2026. I need to confirm this date and provide a concise answer.",
+    "action": "answer",
+    "args": {
+     "passages": [
+      8,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    "observation": "draft answer: GTA 6 was released on November 19, 2026 [1][6][8]. Earlier, it was planned for release on May 26, 2026 [4][5][7] and previously on March 26, 2026 [4].\nchecker (TriGate): P(correct) = 0.67 -> ACCEPT",
+    "seconds": 22.48
+   }
+  ]
+ }
+}

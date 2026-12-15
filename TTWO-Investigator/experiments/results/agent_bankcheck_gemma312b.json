@@ -1,0 +1,62 @@
+{
+ "label": "bank (automatic labels), NOT the evaluation questions",
+ "llm": "gemma3:12b",
+ "seed": 0,
+ "population_retry": {
+  "answerable": 248,
+  "unanswerable": 149
+ },
+ "sample": {
+  "answerable": 82,
+  "unanswerable": 78
+ },
+ "answerable_draft": {
+  "both": 8,
+  "only_fixed": 16,
+  "only_agent": 4,
+  "neither": 54
+ },
+ "answerable_shown": {
+  "both": 7,
+  "only_fixed": 15,
+  "only_agent": 3,
+  "neither": 57
+ },
+ "unanswerable_declined": {
+  "both": 76,
+  "only_fixed": 0,
+  "only_agent": 2,
+  "neither": 0
+ },
+ "answerable_rates": {
+  "fixed_draft_correct": 0.293,
+  "agent_draft_correct": 0.146,
+  "either_correct (perfect picker)": 0.341,
+  "pick_by_trigate_score (indicative: gate fitted on this bank)": 0.317,
+  "disagreement_rate": 0.244,
+  "disagreement_rate_ci95": [
+   0.159,
+   0.341
+  ],
+  "perfect_picker_gain_over_best_single": 0.049,
+  "perfect_picker_gain_ci95": [
+   0.012,
+   0.098
+  ]
+ },
+ "agent_status": {
+  "answered_after_retry": 12,
+  "abstained": 148
+ },
+ "agent_actions": {
+  "warm_start": 160,
+  "search": 246,
+  "answer": 70,
+  "decline": 95,
+  "investigate": 20,
+  "read": 78,
+  "calculate": 9,
+  "compare": 1
+ },
+ "median_agent_seconds": 27.3
+}

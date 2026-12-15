@@ -1,0 +1,27 @@
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 17259.10it/s]
+{'epoch': 1, 'ce': 1.4068, 'margin': 0.0928, 'period': 0.039, 'heldout_acc': 0.853, 'sec': 147}
+{'epoch': 2, 'ce': 0.6245, 'margin': 0.0276, 'period': 0.0126, 'heldout_acc': 0.975, 'sec': 394}
+{'epoch': 3, 'ce': 0.5149, 'margin': 0.0156, 'period': 0.0077, 'heldout_acc': 0.983, 'sec': 652}
+{'epoch': 4, 'ce': 0.4881, 'margin': 0.0135, 'period': 0.0115, 'heldout_acc': 0.983, 'sec': 896}
+heldout  rules             acc 0.715 macroF1 0.691 contraP 0.747 R 0.908 lookalike->contra 0.052
+heldout  model             acc 0.983 macroF1 0.981 contraP 1.0 R 0.969 lookalike->contra 0.0
+heldout  rules_then_model  acc 0.717 macroF1 0.694 contraP 0.747 R 0.908 lookalike->contra 0.052
+heldout  model_with_gate   acc 0.912 macroF1 0.908 contraP 0.759 R 0.969 lookalike->contra 0.052
+draft21  rules             acc 0.857 macroF1 0.940 contraP 1.0 R 0.8 lookalike->contra 0.0
+draft21  model             acc 0.333 macroF1 0.385 contraP 0.5 R 0.2 lookalike->contra 0.0
+draft21  rules_then_model  acc 0.857 macroF1 0.898 contraP 1.0 R 0.8 lookalike->contra 0.0
+draft21  model_with_gate   acc 0.571 macroF1 0.573 contraP 1.0 R 0.8 lookalike->contra 0.0
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 8618.05it/s]
+{'epoch': 1, 'ce': 1.3185, 'heldout_acc': 0.634, 'sec': 85}
+{'epoch': 2, 'ce': 0.4493, 'heldout_acc': 0.737, 'sec': 173}
+{'epoch': 3, 'ce': 0.2623, 'heldout_acc': 0.899, 'sec': 260}
+{'epoch': 4, 'ce': 0.1571, 'heldout_acc': 0.909, 'sec': 348}
+heldout  rules             acc 0.715 macroF1 0.691 contraP 0.747 R 0.908 lookalike->contra 0.052
+heldout  model             acc 0.909 macroF1 0.911 contraP 0.869 R 0.815 lookalike->contra 0.034
+heldout  rules_then_model  acc 0.717 macroF1 0.694 contraP 0.747 R 0.908 lookalike->contra 0.052
+heldout  model_with_gate   acc 0.882 macroF1 0.878 contraP 0.697 R 0.954 lookalike->contra 0.082
+draft21  rules             acc 0.857 macroF1 0.940 contraP 1.0 R 0.8 lookalike->contra 0.0
+draft21  model             acc 0.333 macroF1 0.323 contraP 0.333 R 0.2 lookalike->contra 0.091
+draft21  rules_then_model  acc 0.857 macroF1 0.916 contraP 1.0 R 0.8 lookalike->contra 0.0
+draft21  model_with_gate   acc 0.571 macroF1 0.517 contraP 0.8 R 0.8 lookalike->contra 0.091
+ALL_DONE

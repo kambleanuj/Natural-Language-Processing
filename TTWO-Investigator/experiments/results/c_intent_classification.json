@@ -1,0 +1,699 @@
+{
+ "config": {
+  "n_per_intent": 250,
+  "data_seed": 0,
+  "heldout_templates_per_intent": 5,
+  "split_seed": 1,
+  "leakage_threshold": 0.6,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "fractions": [
+   0.1,
+   0.25,
+   0.5,
+   1.0
+  ],
+  "ft": {
+   "base": "BAAI/bge-small-en-v1.5@5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+   "lr": 5e-05,
+   "epochs": 4,
+   "batch_size": 32,
+   "max_len": 48,
+   "warmup_frac": 0.1,
+   "weight_decay": 0.01
+  },
+  "lr_baseline": {
+   "C": 10.0,
+   "max_iter": 3000
+  }
+ },
+ "device": "mps",
+ "n_train": 1298,
+ "n_test_heldout_templates": 452,
+ "n_ood": 64,
+ "ood_label_status": "DRAFT (types drafted by Claude, not yet checked)",
+ "leakage_dropped": 0,
+ "results": {
+  "majority": {
+   "test": {
+    "macro_f1": 0.032,
+    "accuracy": 0.1261
+   },
+   "ood": {
+    "macro_f1": 0.0245,
+    "accuracy": 0.0938
+   }
+  },
+  "rules": {
+   "test": {
+    "macro_f1": 0.933,
+    "accuracy": 0.9314
+   },
+   "ood": {
+    "macro_f1": 0.6148,
+    "accuracy": 0.625
+   }
+  }
+ },
+ "ood_confusion_seed0": {
+  "labels": [
+   "exact_lookup",
+   "numeric_metric",
+   "temporal",
+   "relationship",
+   "semantic_explain",
+   "comparison_multi",
+   "contradiction_check"
+  ],
+  "matrix": [
+   [
+    2,
+    0,
+    3,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    10,
+    3,
+    0,
+    1,
+    2,
+    0
+   ],
+   [
+    0,
+    2,
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    5,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    0,
+    5,
+    0
+   ],
+   [
+    1,
+    8,
+    2,
+    0,
+    0,
+    3,
+    2
+   ]
+  ]
+ },
+ "ood_errors_seed0": [
+  {
+   "q": "What was Take-Two's GAAP net revenue in Q2 FY2027, and how did it compare with a year earlier?",
+   "true": "numeric_metric",
+   "pred": "comparison_multi"
+  },
+  {
+   "q": "What day-one retail sales did Take-Two announce for Grand Theft Auto VI?",
+   "true": "numeric_metric",
+   "pred": "temporal"
+  },
+  {
+   "q": "How many units of GTA VI were sold before release according to Take-Two?",
+   "true": "numeric_metric",
+   "pred": "temporal"
+  },
+  {
+   "q": "What were Take-Two's Net Bookings in Q1 fiscal 2027 compared with guidance?",
+   "true": "numeric_metric",
+   "pred": "comparison_multi"
+  },
+  {
+   "q": "How much capital expenditure did Take-Two plan for fiscal 2027 and why was it raised?",
+   "true": "numeric_metric",
+   "pred": "semantic_explain"
+  },
+  {
+   "q": "How many full-time employees did Take-Two have as of March 31, 2026?",
+   "true": "exact_lookup",
+   "pred": "temporal"
+  },
+  {
+   "q": "In which jurisdiction is Rockstar Games, Inc. incorporated?",
+   "true": "relationship",
+   "pred": "exact_lookup"
+  },
+  {
+   "q": "What were Net Bookings in Q2 FY2026, the year before the Q2 FY2027 decline?",
+   "true": "temporal",
+   "pred": "numeric_metric"
+  },
+  {
+   "q": "What were Take-Two's Net Bookings in Q4 fiscal 2025 and how much did they grow?",
+   "true": "temporal",
+   "pred": "numeric_metric"
+  },
+  {
+   "q": "How was demand for GTA VI described before launch in November 2026?",
+   "true": "semantic_explain",
+   "pred": "temporal"
+  },
+  {
+   "q": "How did GTA V's sell-in grow between November 2025 and November 2026?",
+   "true": "comparison_multi",
+   "pred": "temporal"
+  },
+  {
+   "q": "On what day did Take-Two hold its Q4 fiscal 2025 earnings call, and do sources agree?",
+   "true": "contradiction_check",
+   "pred": "temporal"
+  },
+  {
+   "q": "What new GTA VI release date did outlets report on May 2, 2025?",
+   "true": "contradiction_check",
+   "pred": "temporal"
+  },
+  {
+   "q": "How much did Take-Two's GAAP net revenue fall in Q2 FY2027 in percent?",
+   "true": "contradiction_check",
+   "pred": "numeric_metric"
+  },
+  {
+   "q": "Did recurrent consumer spending fall 5% or 9% in Q2 FY2027?",
+   "true": "contradiction_check",
+   "pred": "numeric_metric"
+  },
+  {
+   "q": "Did recurrent consumer spending grow or shrink at Take-Two in Q2 FY2027?",
+   "true": "contradiction_check",
+   "pred": "numeric_metric"
+  },
+  {
+   "q": "Did Take-Two beat or miss expectations in Q2 FY2027?",
+   "true": "contradiction_check",
+   "pred": "comparison_multi"
+  },
+  {
+   "q": "Did Take-Two's stock fall or rise around the Q2 FY2027 report?",
+   "true": "contradiction_check",
+   "pred": "comparison_multi"
+  },
+  {
+   "q": "Was GTA VI's $3.79 billion day-one figure revenue?",
+   "true": "contradiction_check",
+   "pred": "comparison_multi"
+  },
+  {
+   "q": "How many GTA VI pre-orders or pre-release units were there?",
+   "true": "contradiction_check",
+   "pred": "exact_lookup"
+  },
+  {
+   "q": "How much did GTA VI make: $3.79 billion or $5 billion?",
+   "true": "contradiction_check",
+   "pred": "numeric_metric"
+  },
+  {
+   "q": "What capital expenditures did Take-Two expect for fiscal 2027?",
+   "true": "contradiction_check",
+   "pred": "numeric_metric"
+  },
+  {
+   "q": "By what percentage did Take-Two's Net Bookings grow in Q4 fiscal 2025?",
+   "true": "contradiction_check",
+   "pred": "numeric_metric"
+  },
+  {
+   "q": "How much had GTA VI pre-orders earned on PlayStation versus in total by mid-November 2026?",
+   "true": "contradiction_check",
+   "pred": "numeric_metric"
+  },
+  {
+   "q": "How many copies has GTA V sold: 220 million or 235 million?",
+   "true": "contradiction_check",
+   "pred": "numeric_metric"
+  },
+  {
+   "q": "How many units did NBA 2K27 sell in its launch period, according to Zelnick?",
+   "true": "exact_lookup",
+   "pred": "temporal"
+  },
+  {
+   "q": "What did Take-Two's stock do immediately after the November 2025 GTA VI delay?",
+   "true": "exact_lookup",
+   "pred": "semantic_explain"
+  },
+  {
+   "q": "How many hours of GTA VI live streams were watched within 26 hours of release?",
+   "true": "numeric_metric",
+   "pred": "temporal"
+  },
+  {
+   "q": "Which Nordic market regulator banned GTA VI in December 2026?",
+   "true": "exact_lookup",
+   "pred": "temporal"
+  }
+ ],
+ "learning_curve": {
+  "tfidf_lr": {
+   "0.1": {
+    "runs": [
+     {
+      "seed": 0,
+      "n": 129,
+      "test": {
+       "macro_f1": 0.4291,
+       "accuracy": 0.4602
+      },
+      "ood": {
+       "macro_f1": 0.3826,
+       "accuracy": 0.4531
+      },
+      "seconds": 0.0
+     },
+     {
+      "seed": 1,
+      "n": 129,
+      "test": {
+       "macro_f1": 0.4185,
+       "accuracy": 0.4403
+      },
+      "ood": {
+       "macro_f1": 0.5111,
+       "accuracy": 0.5156
+      },
+      "seconds": 0.0
+     },
+     {
+      "seed": 2,
+      "n": 129,
+      "test": {
+       "macro_f1": 0.3898,
+       "accuracy": 0.4181
+      },
+      "ood": {
+       "macro_f1": 0.417,
+       "accuracy": 0.4375
+      },
+      "seconds": 0.0
+     }
+    ],
+    "test_macro_f1": [
+     0.4125,
+     0.0166
+    ],
+    "ood_macro_f1": [
+     0.4369,
+     0.0543
+    ]
+   },
+   "0.25": {
+    "runs": [
+     {
+      "seed": 0,
+      "n": 324,
+      "test": {
+       "macro_f1": 0.4474,
+       "accuracy": 0.4956
+      },
+      "ood": {
+       "macro_f1": 0.5473,
+       "accuracy": 0.5469
+      },
+      "seconds": 0.1
+     },
+     {
+      "seed": 1,
+      "n": 324,
+      "test": {
+       "macro_f1": 0.4215,
+       "accuracy": 0.4668
+      },
+      "ood": {
+       "macro_f1": 0.5101,
+       "accuracy": 0.5156
+      },
+      "seconds": 0.1
+     },
+     {
+      "seed": 2,
+      "n": 324,
+      "test": {
+       "macro_f1": 0.4867,
+       "accuracy": 0.5155
+      },
+      "ood": {
+       "macro_f1": 0.4607,
+       "accuracy": 0.5
+      },
+      "seconds": 0.1
+     }
+    ],
+    "test_macro_f1": [
+     0.4519,
+     0.0268
+    ],
+    "ood_macro_f1": [
+     0.506,
+     0.0355
+    ]
+   },
+   "0.5": {
+    "runs": [
+     {
+      "seed": 0,
+      "n": 649,
+      "test": {
+       "macro_f1": 0.4894,
+       "accuracy": 0.5376
+      },
+      "ood": {
+       "macro_f1": 0.4586,
+       "accuracy": 0.5
+      },
+      "seconds": 0.1
+     },
+     {
+      "seed": 1,
+      "n": 649,
+      "test": {
+       "macro_f1": 0.5526,
+       "accuracy": 0.5841
+      },
+      "ood": {
+       "macro_f1": 0.5082,
+       "accuracy": 0.5156
+      },
+      "seconds": 0.1
+     },
+     {
+      "seed": 2,
+      "n": 649,
+      "test": {
+       "macro_f1": 0.5162,
+       "accuracy": 0.5398
+      },
+      "ood": {
+       "macro_f1": 0.4657,
+       "accuracy": 0.5
+      },
+      "seconds": 0.1
+     }
+    ],
+    "test_macro_f1": [
+     0.5194,
+     0.0259
+    ],
+    "ood_macro_f1": [
+     0.4775,
+     0.0219
+    ]
+   },
+   "1.0": {
+    "runs": [
+     {
+      "seed": 0,
+      "n": 1298,
+      "test": {
+       "macro_f1": 0.5452,
+       "accuracy": 0.5752
+      },
+      "ood": {
+       "macro_f1": 0.4559,
+       "accuracy": 0.5
+      },
+      "seconds": 0.1
+     },
+     {
+      "seed": 1,
+      "n": 1298,
+      "test": {
+       "macro_f1": 0.5452,
+       "accuracy": 0.5752
+      },
+      "ood": {
+       "macro_f1": 0.4559,
+       "accuracy": 0.5
+      },
+      "seconds": 0.1
+     },
+     {
+      "seed": 2,
+      "n": 1298,
+      "test": {
+       "macro_f1": 0.5452,
+       "accuracy": 0.5752
+      },
+      "ood": {
+       "macro_f1": 0.4559,
+       "accuracy": 0.5
+      },
+      "seconds": 0.1
+     }
+    ],
+    "test_macro_f1": [
+     0.5452,
+     0.0
+    ],
+    "ood_macro_f1": [
+     0.4559,
+     0.0
+    ]
+   }
+  },
+  "finetuned_bge_small": {
+   "0.1": {
+    "runs": [
+     {
+      "seed": 0,
+      "n": 129,
+      "test": {
+       "macro_f1": 0.3995,
+       "accuracy": 0.5155
+      },
+      "ood": {
+       "macro_f1": 0.2897,
+       "accuracy": 0.4062
+      },
+      "seconds": 5.8
+     },
+     {
+      "seed": 1,
+      "n": 129,
+      "test": {
+       "macro_f1": 0.2125,
+       "accuracy": 0.2832
+      },
+      "ood": {
+       "macro_f1": 0.1508,
+       "accuracy": 0.1719
+      },
+      "seconds": 1.6
+     },
+     {
+      "seed": 2,
+      "n": 129,
+      "test": {
+       "macro_f1": 0.2444,
+       "accuracy": 0.2898
+      },
+      "ood": {
+       "macro_f1": 0.1079,
+       "accuracy": 0.1562
+      },
+      "seconds": 1.5
+     }
+    ],
+    "test_macro_f1": [
+     0.2855,
+     0.0817
+    ],
+    "ood_macro_f1": [
+     0.1828,
+     0.0776
+    ]
+   },
+   "0.25": {
+    "runs": [
+     {
+      "seed": 0,
+      "n": 324,
+      "test": {
+       "macro_f1": 0.4937,
+       "accuracy": 0.5553
+      },
+      "ood": {
+       "macro_f1": 0.3546,
+       "accuracy": 0.4531
+      },
+      "seconds": 3.2
+     },
+     {
+      "seed": 1,
+      "n": 324,
+      "test": {
+       "macro_f1": 0.609,
+       "accuracy": 0.6416
+      },
+      "ood": {
+       "macro_f1": 0.496,
+       "accuracy": 0.4844
+      },
+      "seconds": 3.2
+     },
+     {
+      "seed": 2,
+      "n": 324,
+      "test": {
+       "macro_f1": 0.6332,
+       "accuracy": 0.6504
+      },
+      "ood": {
+       "macro_f1": 0.4684,
+       "accuracy": 0.4688
+      },
+      "seconds": 2.9
+     }
+    ],
+    "test_macro_f1": [
+     0.5786,
+     0.0609
+    ],
+    "ood_macro_f1": [
+     0.4397,
+     0.0612
+    ]
+   },
+   "0.5": {
+    "runs": [
+     {
+      "seed": 0,
+      "n": 649,
+      "test": {
+       "macro_f1": 0.7869,
+       "accuracy": 0.8075
+      },
+      "ood": {
+       "macro_f1": 0.5348,
+       "accuracy": 0.5312
+      },
+      "seconds": 5.8
+     },
+     {
+      "seed": 1,
+      "n": 649,
+      "test": {
+       "macro_f1": 0.7909,
+       "accuracy": 0.8075
+      },
+      "ood": {
+       "macro_f1": 0.5694,
+       "accuracy": 0.5625
+      },
+      "seconds": 5.6
+     },
+     {
+      "seed": 2,
+      "n": 649,
+      "test": {
+       "macro_f1": 0.768,
+       "accuracy": 0.7832
+      },
+      "ood": {
+       "macro_f1": 0.5039,
+       "accuracy": 0.4844
+      },
+      "seconds": 5.5
+     }
+    ],
+    "test_macro_f1": [
+     0.7819,
+     0.01
+    ],
+    "ood_macro_f1": [
+     0.536,
+     0.0268
+    ]
+   },
+   "1.0": {
+    "runs": [
+     {
+      "seed": 0,
+      "n": 1298,
+      "test": {
+       "macro_f1": 0.8167,
+       "accuracy": 0.823
+      },
+      "ood": {
+       "macro_f1": 0.5687,
+       "accuracy": 0.5469
+      },
+      "seconds": 10.7
+     },
+     {
+      "seed": 1,
+      "n": 1298,
+      "test": {
+       "macro_f1": 0.8393,
+       "accuracy": 0.8473
+      },
+      "ood": {
+       "macro_f1": 0.5885,
+       "accuracy": 0.5781
+      },
+      "seconds": 10.8
+     },
+     {
+      "seed": 2,
+      "n": 1298,
+      "test": {
+       "macro_f1": 0.8305,
+       "accuracy": 0.8385
+      },
+      "ood": {
+       "macro_f1": 0.5516,
+       "accuracy": 0.5625
+      },
+      "seconds": 10.7
+     }
+    ],
+    "test_macro_f1": [
+     0.8288,
+     0.0093
+    ],
+    "ood_macro_f1": [
+     0.5696,
+     0.0151
+    ]
+   }
+  }
+ },
+ "total_minutes": 1.1
+}

@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 13152.78it/s]
+result | split=test | items 253: {('A', 'original'): 45, ('A', 'number'): 37, ('B', 'original'): 53, ('B', 'number'): 39, ('B', 'period'): 15, ('B', 'entity'): 20, ('A', 'period'): 11, ('A', 'entity'): 12, ('A', 'direction'): 12, ('B', 'direction'): 9}
+--- set A (reference-answer notes)
+verifier        P 0.79 R 0.86 F1 0.83 | acc 0.78 [0.70,0.85] | caught {'number': '32/37', 'period': '10/11', 'entity': '11/12', 'direction': '9/12'} | false alarms 16/45
+nli_only        P 0.74 R 0.92 F1 0.82 | acc 0.75 [0.68,0.83] | caught {'number': '33/37', 'period': '11/11', 'entity': '10/12', 'direction': '12/12'} | false alarms 23/45
+numbers_only    P 0.83 R 0.60 F1 0.69 | acc 0.68 [0.59,0.76] | caught {'number': '30/37', 'period': '9/11', 'entity': '3/12', 'direction': '1/12'} | false alarms 9/45
+llm_selfcheck   P 0.96 R 0.68 F1 0.80 | acc 0.79 [0.71,0.85] | caught {'number': '26/37', 'period': '5/11', 'entity': '7/12', 'direction': '11/12'} | false alarms 2/45
+--- set B (verbatim document sentences)
+verifier        P 0.93 R 0.94 F1 0.93 | acc 0.92 [0.88,0.96] | caught {'number': '37/39', 'period': '14/15', 'entity': '19/20', 'direction': '8/9'} | false alarms 6/53
+nli_only        P 0.88 R 0.92 F1 0.90 | acc 0.88 [0.82,0.93] | caught {'number': '37/39', 'period': '14/15', 'entity': '17/20', 'direction': '8/9'} | false alarms 10/53
+numbers_only    P 0.94 R 0.58 F1 0.72 | acc 0.72 [0.64,0.79] | caught {'number': '33/39', 'period': '9/15', 'entity': '5/20', 'direction': '1/9'} | false alarms 3/53
+llm_selfcheck   P 0.98 R 0.98 F1 0.98 | acc 0.97 [0.94,0.99] | caught {'number': '38/39', 'period': '14/15', 'entity': '20/20', 'direction': '9/9'} | false alarms 2/53
+--- set all (both)
+verifier        P 0.86 R 0.90 F1 0.88 | acc 0.85 [0.81,0.89] | caught {'number': '69/76', 'period': '24/26', 'entity': '30/32', 'direction': '17/21'} | false alarms 22/98
+nli_only        P 0.81 R 0.92 F1 0.86 | acc 0.82 [0.77,0.87] | caught {'number': '70/76', 'period': '25/26', 'entity': '27/32', 'direction': '20/21'} | false alarms 33/98
+numbers_only    P 0.88 R 0.59 F1 0.71 | acc 0.70 [0.64,0.75] | caught {'number': '63/76', 'period': '18/26', 'entity': '8/32', 'direction': '2/21'} | false alarms 12/98
+llm_selfcheck   P 0.97 R 0.84 F1 0.90 | acc 0.89 [0.85,0.92] | caught {'number': '64/76', 'period': '19/26', 'entity': '27/32', 'direction': '20/21'} | false alarms 4/98
+ALL_DONE
