@@ -15,7 +15,7 @@ System"). Everything runs locally on a 16 GB Apple-silicon Mac; no cloud service
 | What happens when a user asks a question | [`docs/architecture/query_flow.pdf`](docs/architecture/query_flow.pdf) |
 | Code tour (every block → file and line) | [`docs/CODE_TOUR.md`](docs/CODE_TOUR.md) |
 | Requirement-by-requirement check | [`docs/Requirements_check.md`](docs/Requirements_check.md) |
-| AI usage log (tools, prompts, verification, corrections) | [`docs/AI_USAGE_LOG.md`](docs/AI_USAGE_LOG.md) |
+| **AI usage declaration** | [`docs/AI_USAGE_DECLARATION.pdf`](docs/AI_USAGE_DECLARATION.pdf) |
 | Dataset: sources, preprocessing, access | [`DATASET.md`](DATASET.md) |
 
 ---
@@ -110,7 +110,7 @@ frozen by sha256 before dev/test runs (`experiments/frozen/`). Evaluation questi
 
 | requirement | command | result file(s) | summary |
 |---|---|---|---|
-| A classification | `python experiments/a_doc_classification.py` | `a_doc_classification_*.json` | [AI log](docs/AI_USAGE_LOG.md) |
+| A classification | `python experiments/a_doc_classification.py` | `a_doc_classification_*.json` | [Technical report](docs/TECHNICAL_REPORT.pdf) |
 | B retrieval (+ ablation `--no-expand`, `--chunks w400`) | `python experiments/b_retrieval_eval.py --split test` | `b_retrieval_test_*.json` | [Final_test_results](docs/Final_test_results.md) |
 | C intent classifier | `python experiments/c_intent.py` | `c_intent_classification.json` | |
 | C ScopeTwin (contradiction NLI) | `bash experiments/scopetwin_runs.sh` then `python experiments/scopetwin_summary.py` | `scopetwin_*.json` | [ScopeTwin_results](docs/ScopeTwin_results.md) |
@@ -155,7 +155,7 @@ src/ttwo/app/         FastAPI server, evidence ledger view, live upload, Lab, we
 experiments/          one script per result; results/, logs/, frozen/ (code hashes)
 eval/                 evaluation questions and ground truth, grading sheets, blind contradiction pairs
 configs/              source link lists, gazetteer, cleaning corrections
-docs/                 architecture, code tour, results, requirement check, AI usage log
+docs/                 architecture, code tour, results, requirement check, AI usage declaration
 tests/                offline tests
 scripts/              setup and low-memory Ollama
 ```
@@ -164,7 +164,7 @@ There are no notebooks: training ran as Python scripts on the Mac's Apple GPU (M
 ## 8. AI usage and honesty notes
 This project was developed with substantial help from an AI coding assistant (Claude, Anthropic) and uses local
 LLMs (gemma3 via Ollama). Every significant AI-generated component, the prompts behind it, how it was verified and
-what was corrected is logged in [`docs/AI_USAGE_LOG.md`](docs/AI_USAGE_LOG.md). Evaluation questions were drafted
+what was corrected is summarised in the [AI usage declaration](docs/AI_USAGE_DECLARATION.pdf). Evaluation questions were drafted
 with AI help and **checked by the author against the source documents**; answer grades, relation checks and
 contradiction labels were done by the author. No result in this repository was produced without a script.
 
