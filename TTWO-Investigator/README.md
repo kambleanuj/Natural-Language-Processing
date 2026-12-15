@@ -11,7 +11,6 @@ System"). Everything runs locally on a 16 GB Apple-silicon Mac; no cloud service
 | | |
 |---|---|
 | **Technical report** | [`docs/TECHNICAL_REPORT.pdf`](docs/TECHNICAL_REPORT.pdf) (source: [`.md`](docs/TECHNICAL_REPORT.md)) |
-| **AI usage declaration** | [`docs/AI_USAGE_DECLARATION.pdf`](docs/AI_USAGE_DECLARATION.pdf) (source: [`.md`](docs/AI_USAGE_DECLARATION.md)) |
 | System architecture | [`docs/architecture/architecture.pdf`](docs/architecture/architecture.pdf) |
 | What happens when a user asks a question | [`docs/architecture/query_flow.pdf`](docs/architecture/query_flow.pdf) |
 | Code tour (every block → file and line) | [`docs/CODE_TOUR.md`](docs/CODE_TOUR.md) |

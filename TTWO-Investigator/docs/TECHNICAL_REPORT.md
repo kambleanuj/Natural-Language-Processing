@@ -459,5 +459,4 @@ Requirement-by-requirement evidence: `docs/Requirements_check.md`. Code map: `do
 
 ## Appendix B. AI usage
 The project was developed with substantial help from an AI coding assistant. Tools, significant prompts, generated
-components, verification steps and corrections are documented in `docs/AI_USAGE_LOG.md` and summarised in
-`docs/AI_USAGE_DECLARATION.md`.
+components, verification steps and corrections are documented in `docs/AI_USAGE_LOG.md`.
